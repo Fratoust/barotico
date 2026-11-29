@@ -579,11 +579,12 @@
   {
    "slug": "austria",
    "key": "austria",
-   "status": "doing",
-   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "status": "done",
+   "note": "10 propositions clés : 5 partis sur 5 (FPÖ d’après la présentation officielle, le PDF de fpoe.at étant fermé à la lecture automatique) ; lien de programme FPÖ ajouté",
    "kind": "prog",
    "since": "2026-11-29T09:21Z",
-   "by": "session_01K5LCGoFx24"
+   "by": "session_01K5LCGoFx24",
+   "done": "2026-11-29T09:55Z"
   },
   {
    "slug": "romania",
