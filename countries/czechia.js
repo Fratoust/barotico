@@ -791,7 +791,7 @@ BAROTICO.add("czechia", {
              n: L3("No published breakdown by source was found for the movement's 2025 accounts. Although it won no seats, its 4.3% entitled it to a one-off state contribution of CZK 24.2 million for election costs, paid in 2026.",
                    "Aucune ventilation par source n'a été trouvée pour les comptes 2025 du mouvement. Bien qu'il n'ait obtenu aucun siège, ses 4,3 % lui ont ouvert droit à une contribution publique ponctuelle de 24,2 millions de couronnes pour frais électoraux, versée en 2026.",
                    "No se encontró desglose por fuentes de las cuentas de 2025 del movimiento. Aunque no obtuvo escaños, su 4,3 % le dio derecho a una contribución pública única de 24,2 millones de coronas por gastos electorales, pagada en 2026.") },
-      prog: [] }
+      prog: [["10 kroků · plateforme, non datée", "https://stacilo.cz/10-kroku-pro-lepsi-republiku/"]] }
   ],
 
   media: {

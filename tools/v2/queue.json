@@ -649,11 +649,13 @@
   {
    "slug": "czechia",
    "key": "czechia",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-11-29T09:56Z",
-   "by": "tâche planifiée (session_01K5LCGpoHwx, 2e passage)"
+   "by": "tâche planifiée (session_01K5LCGpoHwx, 2e passage)",
+   "done": "2026-11-29T09:59Z",
+   "result": "prog : 1 lien (Stačilo!, plateforme non datée) ; 10 propositions : Stačilo! ajouté, 8 partis sur 9 (STAN sans bloc : priorités sans mesure, version détaillée lisible seulement jusqu’au chapitre 3)"
   },
   {
    "slug": "portugal",
