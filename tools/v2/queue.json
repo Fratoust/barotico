@@ -538,8 +538,11 @@
   {
    "slug": "hungary",
    "key": "hungary",
-   "status": "prog",
-   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+   "status": "doing",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-29T09:21Z",
+   "by": "tâche planifiée (passage du 29/11, session K5LCGqTA2U)"
   },
   {
    "slug": "austria",
