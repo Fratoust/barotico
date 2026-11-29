@@ -106,7 +106,7 @@
    "slug": "spain",
    "key": "spain",
    "status": "todo",
-   "skip": "Élections générales le 29/11/2026 (jour du scrutin) : à reprendre après les résultats officiels (passages du 26/11, du 27/11 et du 29/11, dernier contrôle 29/11 09:18Z)."
+   "skip": "Élections générales le 29/11/2026 (jour du passage) : résultats officiels pas encore proclamés. À reprendre après les résultats officiels (dernier contrôle 29/11 09:20Z)."
   },
   {
    "slug": "portugal",
@@ -593,11 +593,12 @@
   {
    "slug": "romania",
    "key": "romania",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-11-29T09:18Z",
-   "by": "tâche planifiée (session_01K5LCGpax4L)"
+   "by": "tâche planifiée (session_01K5LCGpax4L)",
+   "done": "2026-11-29T09:40Z"
   },
   {
    "slug": "ireland",
