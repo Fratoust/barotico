@@ -638,11 +638,13 @@
   {
    "slug": "united-kingdom",
    "key": "uk",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-11-29T09:47Z",
-   "by": "tâche planifiée (session_01K5LCGpWHzx, 2e passage)"
+   "by": "tâche planifiée (session_01K5LCGpWHzx, 2e passage)",
+   "done": "2026-11-29T09:53Z",
+   "note2": "10 propositions clés : Reform UK (1 alerte, sortie de la CEDH), Sinn Féin, Verts ajoutés ; 9 partis sur 9"
   },
   {
    "slug": "czechia",
