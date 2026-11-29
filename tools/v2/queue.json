@@ -511,8 +511,11 @@
   {
    "slug": "italy",
    "key": "italy",
-   "status": "prog",
-   "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits"
+   "status": "doing",
+   "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits",
+   "kind": "prog",
+   "since": "2026-11-29T09:20Z",
+   "by": "tâche planifiée (passage du 29/11 09:20Z, b)"
   },
   {
    "slug": "poland",
