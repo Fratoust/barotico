@@ -620,11 +620,13 @@
   {
    "slug": "netherlands",
    "key": "netherlands",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-11-29T09:23Z",
-   "by": "tâche planifiée (session_01K5LCGq6ofd)"
+   "by": "tâche planifiée (session_01K5LCGq6ofd)",
+   "date": "2026-11-29",
+   "done": "2026-11-29T10:05Z"
   },
   {
    "slug": "united-kingdom",
