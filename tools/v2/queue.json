@@ -16,7 +16,7 @@
    "kind": "prog",
    "since": "2026-11-29T09:25Z",
    "by": "tâche planifiée (session_01K5LCGpoHwx)",
-   "done": "2026-11-29T10:40Z",
+   "done": "2026-11-29T09:52Z",
    "result": "10 propositions : pp, psoe, vox ; sans bloc : sumar (Frente Amplio : site et PDF non vérifiables), podemos (PDF officiel inaccessible)"
   },
   {
@@ -649,8 +649,11 @@
   {
    "slug": "czechia",
    "key": "czechia",
-   "status": "prog",
-   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+   "status": "doing",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-29T09:56Z",
+   "by": "tâche planifiée (session_01K5LCGpoHwx, 2e passage)"
   },
   {
    "slug": "portugal",
