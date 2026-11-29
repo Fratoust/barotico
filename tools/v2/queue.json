@@ -4,7 +4,7 @@
   {
    "slug": "spain",
    "key": "espagne",
-   "status": "prog",
+   "status": "doing",
    "parties": [
     "pp",
     "psoe",
@@ -12,7 +12,10 @@
     "sumar",
     "podemos"
    ],
-   "note": "Espagne en priorité (demande de François) : seulement l'étape 4c, seulement pour les partis du champ parties ; le bloc espagne:{} existe déjà dans V2PROP, ajoute les entrées dedans"
+   "note": "Espagne en priorité (demande de François) : seulement l'étape 4c, seulement pour les partis du champ parties ; le bloc espagne:{} existe déjà dans V2PROP, ajoute les entrées dedans",
+   "kind": "prog",
+   "since": "2026-11-29T09:25Z",
+   "by": "tâche planifiée (session_01K5LCGpoHwx)"
   },
   {
    "slug": "spain",
