@@ -606,11 +606,12 @@
   {
    "slug": "switzerland",
    "key": "switzerland",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-11-29T09:19Z",
-   "by": "tâche planifiée (session_01K5LCGrQtsh)"
+   "by": "tâche planifiée (session_01K5LCGrQtsh)",
+   "done": "2026-11-29T09:28Z"
   },
   {
    "slug": "netherlands",
