@@ -533,11 +533,12 @@
   {
    "slug": "germany",
    "key": "germany",
-   "status": "doing",
-   "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits",
+   "status": "done",
+   "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits — 10 propositions clés : 6 partis sur 7 (BSW : site officiel inaccessible)",
    "kind": "prog",
    "since": "2026-11-29T09:18Z",
-   "by": "tâche planifiée (passage du 29/11 09:18Z)"
+   "by": "tâche planifiée (passage du 29/11 09:18Z)",
+   "done": "2026-11-29T10:05Z"
   },
   {
    "slug": "italy",
