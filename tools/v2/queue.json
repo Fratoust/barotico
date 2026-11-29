@@ -551,11 +551,12 @@
   {
    "slug": "poland",
    "key": "poland",
-   "status": "doing",
-   "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits",
+   "status": "done",
+   "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits ; 29/11 : 10 propositions clés pour 5 partis sur 9 (KO, PSL, Lewica, Konfederacja, Polska 2050)",
    "kind": "prog",
    "since": "2026-11-29T09:18Z",
-   "by": "tâche planifiée (session_01K5LCGrVDpB)"
+   "by": "tâche planifiée (session_01K5LCGrVDpB)",
+   "done": "2026-11-29T09:34Z"
   },
   {
    "slug": "greece",
