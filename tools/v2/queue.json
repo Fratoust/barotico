@@ -569,11 +569,12 @@
   {
    "slug": "hungary",
    "key": "hungary",
-   "status": "doing",
-   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c) — Tisza ajouté (présentation officielle, PDF inaccessible) ; Fidesz-KDNP sans programme écrit depuis 2010",
    "kind": "prog",
    "since": "2026-11-29T09:21Z",
-   "by": "tâche planifiée (passage du 29/11, session K5LCGqTA2U)"
+   "by": "tâche planifiée (passage du 29/11, session K5LCGqTA2U)",
+   "done": "2026-11-29T09:50Z"
   },
   {
    "slug": "austria",
