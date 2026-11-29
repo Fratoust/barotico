@@ -520,8 +520,11 @@
   {
    "slug": "poland",
    "key": "poland",
-   "status": "prog",
-   "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits"
+   "status": "doing",
+   "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits",
+   "kind": "prog",
+   "since": "2026-11-29T09:18Z",
+   "by": "tâche planifiée (session_01K5LCGrVDpB)"
   },
   {
    "slug": "greece",
