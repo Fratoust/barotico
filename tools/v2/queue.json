@@ -2,6 +2,31 @@
  "note": "Phase 2 V2: one country per run (10 runs per weekday, hourly). A run claims the first country with status \"todo\" (sets \"doing\" and pushes at once), works on preview-v2 only, then sets \"done\" and the date. A \"doing\" older than 3 hours can be taken again. Entries with status \"prog\" are countries already published that only need their party programme links filled (step 4b); a run takes them like \"todo\" entries, in queue order, and sets \"done\" afterwards.",
  "queue": [
   {
+   "slug": "spain",
+   "key": "espagne",
+   "status": "prog",
+   "parties": [
+    "pp",
+    "psoe",
+    "vox",
+    "sumar",
+    "podemos"
+   ],
+   "note": "Espagne en priorité (demande de François) : seulement l'étape 4c, seulement pour les partis du champ parties ; le bloc espagne:{} existe déjà dans V2PROP, ajoute les entrées dedans"
+  },
+  {
+   "slug": "spain",
+   "key": "espagne",
+   "status": "prog",
+   "parties": [
+    "erc",
+    "junts",
+    "bildu",
+    "pnv"
+   ],
+   "note": "Espagne en priorité (demande de François) : seulement l'étape 4c, seulement pour les partis du champ parties ; le bloc espagne:{} existe déjà dans V2PROP, ajoute les entrées dedans"
+  },
+  {
    "slug": "russia",
    "key": "russia",
    "status": "done",
