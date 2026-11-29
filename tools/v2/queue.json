@@ -547,8 +547,11 @@
   {
    "slug": "austria",
    "key": "austria",
-   "status": "prog",
-   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+   "status": "doing",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-29T09:21Z",
+   "by": "session_01K5LCGoFx24"
   },
   {
    "slug": "romania",
