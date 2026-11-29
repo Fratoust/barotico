@@ -597,11 +597,12 @@
   {
    "slug": "ireland",
    "key": "ireland",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-11-29T09:18Z",
-   "by": "tâche planifiée (session_01K5LCGoYJmo)"
+   "by": "tâche planifiée (session_01K5LCGoYJmo)",
+   "done": "2026-11-29T10:05Z"
   },
   {
    "slug": "switzerland",
