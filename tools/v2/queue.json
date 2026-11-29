@@ -20,7 +20,7 @@
   {
    "slug": "spain",
    "key": "espagne",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "erc",
     "junts",
@@ -30,7 +30,9 @@
    "note": "Espagne en priorité (demande de François) : seulement l'étape 4c, seulement pour les partis du champ parties ; le bloc espagne:{} existe déjà dans V2PROP, ajoute les entrées dedans",
    "kind": "prog",
    "since": "2026-11-29T09:26Z",
-   "by": "tâche planifiée (session_01K5LCGpWHzx)"
+   "by": "tâche planifiée (session_01K5LCGpWHzx)",
+   "done": "2026-11-29T09:42Z",
+   "note2": "10 propositions clés : 4 partis sur 4 (ERC, Junts, EH Bildu, PNV) ; liens de programme 2026 ajoutés pour Junts et EH Bildu (sans lien, le bloc ne s’affichait pas)"
   },
   {
    "slug": "russia",
@@ -538,7 +540,7 @@
    "kind": "prog",
    "since": "2026-11-29T09:18Z",
    "by": "tâche planifiée (passage du 29/11 09:18Z)",
-   "done": "2026-11-29T10:05Z"
+   "done": "2026-11-29T09:42Z"
   },
   {
    "slug": "italy",
@@ -629,7 +631,7 @@
    "since": "2026-11-29T09:23Z",
    "by": "tâche planifiée (session_01K5LCGq6ofd)",
    "date": "2026-11-29",
-   "done": "2026-11-29T10:05Z"
+   "done": "2026-11-29T09:42Z"
   },
   {
    "slug": "united-kingdom",
