@@ -297,7 +297,7 @@ BAROTICO.add("italy", {
              n: L3("No income breakdown found. Audited accounts are filed with Parliament's commission on party accounts. Through the 2x1000 in 2025, FdI received about €1 million more than the year before; the PD stayed first (ANSA).",
                    "Aucune ventilation des recettes trouvée. Les comptes certifiés sont déposés auprès de la commission parlementaire de contrôle des partis. Via le 2 pour mille en 2025, FdI a reçu environ 1 million d'euros de plus que l'année précédente ; le PD reste en tête (ANSA).",
                    "No se encontró desglose de ingresos. Las cuentas auditadas se presentan a la comisión parlamentaria de control de partidos. Mediante el 2 por mil en 2025, FdI recibió cerca de 1 millón de euros más que el año anterior; el PD siguió en cabeza (ANSA).") },
-      prog: [] },
+      prog: [["2022 (Per l'Italia, centrodestra)", "https://www.fratelli-italia.it/programmacentrodestra/"]] },
 
     { id: "pd", born: {"y": 2007, "m": 10, "gov": "lead", "u": "https://tg24.sky.it/politica/approfondimenti/pd-storia-partito"}, name: "PD", full: "Partito Democratico", leader: "Elly Schlein",
       seats: L3("68 of 400 deputies (Chamber group, November 2026); 69 deputies and 40 senators of 200 elected in 2022",
@@ -528,7 +528,7 @@ BAROTICO.add("italy", {
             "El 23 de febrero de 2012 la Gran Sala del Tribunal Europeo de Derechos Humanos (Hirsi Jamaa y otros c. Italia) declaró que la devolución a Libia de migrantes interceptados en alta mar, sin examen individual, vulneraba la prohibición de tratos inhumanos (art. 3), la prohibición de expulsiones colectivas (art. 4 del Protocolo 4) y el derecho a un recurso efectivo (art. 13). El programa no precisa en qué se diferenciarían sus devoluciones; no se encontró ninguna declaración de Forza Italia sobre la sentencia."),
          U.bonetti, 6, [U.hirsi]]
       ],
-      prog: [] },
+      prog: [["2024 (europee)", "https://forzaitalia.it/wp-content/uploads/2024/04/programma-fi-con-noi-al-centro-dell-europa.pdf"]] },
 
     { id: "m5s", born: {"y": 2009, "m": 10, "gov": "lead", "u": "https://tg24.sky.it/politica/2019/10/03/m5s-10-anni-fotostoria"}, name: "M5S", full: "Movimento 5 Stelle", leader: "Giuseppe Conte",
       seats: L3("48 of 400 deputies (Chamber group, November 2026); 52 deputies and 28 senators of 200 elected in 2022",
