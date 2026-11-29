@@ -562,11 +562,12 @@
   {
    "slug": "greece",
    "key": "greece",
-   "status": "doing",
-   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c) — passage du 29/11 : 10 propositions clés 5 partis sur 8, 3 liens de programme ajoutés",
    "kind": "prog",
    "since": "2026-11-29T09:18Z",
-   "by": "tâche planifiée (session_01K5LCGqGCNh)"
+   "by": "tâche planifiée (session_01K5LCGqGCNh)",
+   "done": "2026-11-29T09:36Z"
   },
   {
    "slug": "hungary",
