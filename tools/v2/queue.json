@@ -683,11 +683,13 @@
   {
    "slug": "sweden",
    "key": "sweden",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-11-30T08:40Z",
-   "by": "tâche planifiée (session_01K5LCGs7HEs)"
+   "by": "tâche planifiée (session_01K5LCGs7HEs)",
+   "done": "2026-11-30T08:48Z",
+   "result": "10 propositions : 8 partis sur 8 (s, m, sd, v, c, kd, mp, l) ; liens de programme déjà présents"
   },
   {
    "slug": "ukraine",
