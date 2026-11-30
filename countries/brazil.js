@@ -283,7 +283,7 @@ BAROTICO.add("brazil", {
         n: L3("R$881m from the public Electoral Fund for the 2026 campaign, the largest share. Brazilian parties live mainly on public money (the yearly Party Fund and the Electoral Fund); companies may not donate. No breakdown of total income by source was found.",
               "881 M R$ du Fonds électoral public pour la campagne 2026, la plus grosse part. Les partis brésiliens vivent surtout d'argent public (Fonds partisan annuel et Fonds électoral) ; les entreprises ne peuvent pas donner. Aucune répartition des recettes totales par source n'a été trouvée.",
               "881 millones de reales del Fondo Electoral público para la campaña de 2026, la mayor parte. Los partidos brasileños viven sobre todo de dinero público (Fondo Partidario anual y Fondo Electoral); las empresas no pueden donar. No se encontró un desglose de los ingresos totales por fuente.") },
-      prog: [] },
+      prog: [["2026 · Plano de governo de Flávio Bolsonaro", "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/propostas-de-governo-dos-candidatos-ao-cargo-de-presidente-da-republica-eleicoes-2026/flavio-bolsonaro"]] },
 
     { id: "pt", born: {"y": 1982, "m": 2, "gov": "lead", "u": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse/partido-dos-trabalhadores"}, name: "PT", full: "Partido dos Trabalhadores", leader: "Edinho Silva",
       seats: L3("70 of 513 deputies (69 in 2022); 88 with its federation partners PCdoB and PV · 9 senators from Feb. 2027 (projection)",
@@ -355,7 +355,7 @@ BAROTICO.add("brazil", {
         n: L3("R$615m from the public Electoral Fund for the 2026 campaign. Parties live mainly on public money (yearly Party Fund and Electoral Fund); companies may not donate. No breakdown of total income by source was found.",
               "615 M R$ du Fonds électoral public pour la campagne 2026. Les partis vivent surtout d'argent public (Fonds partisan annuel et Fonds électoral) ; les entreprises ne peuvent pas donner. Aucune répartition des recettes totales par source n'a été trouvée.",
               "615 millones de reales del Fondo Electoral público para la campaña de 2026. Los partidos viven sobre todo de dinero público (Fondo Partidario anual y Fondo Electoral); las empresas no pueden donar. No se encontró un desglose de los ingresos totales por fuente.") },
-      prog: [] },
+      prog: [["2026 · Plano de governo de Lula, coligação Brasil Pronto pra Mais (PT, PCdoB, PV, PSOL, Rede, PDT, PSB)", "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/propostas-de-governo-dos-candidatos-ao-cargo-de-presidente-da-republica-eleicoes-2026/lula-propostas-de-governo"]] },
 
     { id: "uniao", born: {"y": 2022, "m": 2, "gov": "partner", "u": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse/uniao-brasil"}, name: "União Brasil", full: "União Brasil", leader: "Antonio Rueda",
       seats: L3("46 of 513 deputies; 87 with its federation partner PP (União Progressista) · 5 senators from Feb. 2027 (projection)",
@@ -491,7 +491,7 @@ BAROTICO.add("brazil", {
         n: L3("R$421m from the public Electoral Fund for the 2026 campaign. Parties live mainly on public money; companies may not donate. No breakdown of total income by source was found.",
               "421 M R$ du Fonds électoral public pour la campagne 2026. Les partis vivent surtout d'argent public ; les entreprises ne peuvent pas donner. Aucune répartition des recettes par source n'a été trouvée.",
               "421 millones de reales del Fondo Electoral público para la campaña de 2026. Los partidos viven sobre todo de dinero público; las empresas no pueden donar. No se encontró un desglose de ingresos por fuente.") },
-      prog: [] },
+      prog: [["2026 · Plano de governo de Ronaldo Caiado", "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/propostas-de-governo-dos-candidatos-ao-cargo-de-presidente-da-republica-eleicoes-2026/ronaldo-caiado-propostas-de-governo"]] },
 
     { id: "pp", born: {"y": 1995, "m": 11, "old": "PPB, then PP", "re": 2018, "gov": "partner", "u": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse/partido-progressista"}, name: "PP", full: "Progressistas", leader: "Ciro Nogueira",
       seats: L3("41 of 513 deputies; 87 with its federation partner União Brasil · 6 senators from Feb. 2027 (projection)",
@@ -823,7 +823,7 @@ BAROTICO.add("brazil", {
         n: L3("R$152m from the public Electoral Fund for the 2026 campaign. Parties live mainly on public money; companies may not donate. No breakdown of total income by source was found.",
               "152 M R$ du Fonds électoral public pour la campagne 2026. Les partis vivent surtout d'argent public ; les entreprises ne peuvent pas donner. Aucune répartition des recettes par source n'a été trouvée.",
               "152 millones de reales del Fondo Electoral público para la campaña de 2026. Los partidos viven sobre todo de dinero público; las empresas no pueden donar. No se encontró un desglose de ingresos por fuente.") },
-      prog: [] }
+      prog: [["2026 · Plano de governo de Lula, coligação Brasil Pronto pra Mais (PT, PCdoB, PV, PSOL, Rede, PDT, PSB)", "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/propostas-de-governo-dos-candidatos-ao-cargo-de-presidente-da-republica-eleicoes-2026/lula-propostas-de-governo"]] }
   ],
 
   media: {
