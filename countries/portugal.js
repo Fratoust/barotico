@@ -300,7 +300,7 @@ BAROTICO.add("portugal", {
              n: L3("€5.23 million in \"subsidies, donations and bequests\" plus about €10 million of \"other income\" not broken down in the reports; surplus of €1.36 million in 2025.",
                    "5,23 millions d'euros de « subventions, dons et legs » et environ 10 millions d'« autres revenus » non détaillés ; excédent de 1,36 million en 2025.",
                    "5,23 millones de euros en «subvenciones, donaciones y legados» y unos 10 millones de «otros ingresos» sin desglosar; superávit de 1,36 millones en 2025.") },
-      prog: [] },
+      prog: [["2025", "https://pub.portalchega.pt/programaeleitoral/"]] },
 
     { id: "ps", born: {"y": 1973, "m": 4, "gov": "lead", "u": "https://www.dnoticias.pt/2023/11/20/383795-antonio-costa-presta-agradecimento-e-tributo-na-alemanha-aos-fundadores-do-ps/"}, name: "PS", full: "Partido Socialista", leader: "José Luís Carneiro",
       seats: L3("58 seats of 230 (2025)", "58 sièges sur 230 (2025)", "58 escaños de 230 (2025)"),
