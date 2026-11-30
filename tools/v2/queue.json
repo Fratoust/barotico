@@ -5,7 +5,8 @@
    "slug": "spain",
    "key": "espagne",
    "status": "todo",
-   "note": "Mise à jour après les élections du 29/11 (demande de François, 30/11) : rapport claude/veille/2026-11-30-election-espagne.md"
+   "note": "Mise à jour après les élections du 29/11 (demande de François, 30/11) : rapport claude/veille/2026-11-30-election-espagne.md",
+   "skip": "Passage du 2026-11-30T08:23Z : élections générales du 29/11/2026, décompte provisoire seulement (vote CERA et escrutinio general des juntes électorales en cours). La règle de la tâche impose d'attendre les résultats officiels ; la note de François (30/11) demande la mise à jour : à confirmer par François si la règle doit être levée."
   },
   {
    "slug": "spain",
@@ -671,9 +672,11 @@
   {
    "slug": "belgium",
    "key": "belgium",
-   "status": "prog",
+   "status": "doing",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
-   "skip": "Passage du 2026-11-30T07:44Z interrompu : toutes les lectures de programmes (WebFetch) ont été refusées (PROVENANCE_REQUIRED : demande d'autorisation non traitée, session sans surveillance). Aucune source lue, rien modifié. À reprendre quand la lecture web sera autorisée."
+   "kind": "prog",
+   "since": "2026-11-30T08:23Z",
+   "by": "tâche planifiée (session_01K5LCGs7HEs)"
   },
   {
    "slug": "sweden",
