@@ -110,7 +110,7 @@
    "slug": "spain",
    "key": "spain",
    "status": "todo",
-   "skip": "Élections générales le 29/11/2026 (jour du passage) : résultats officiels pas encore proclamés. À reprendre après les résultats officiels (dernier contrôle 29/11 09:20Z)."
+   "skip": "Élections générales du 29/11/2026 : résultats provisoires seulement, proclamation officielle par la Junta Electoral Central pas encore faite. À reprendre après les résultats officiels (dernier contrôle 2026-11-30T06:45Z)."
   },
   {
    "slug": "portugal",
@@ -660,8 +660,11 @@
   {
    "slug": "portugal",
    "key": "portugal",
-   "status": "prog",
-   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+   "status": "doing",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-30T06:45Z",
+   "by": "tâche planifiée (session_01K5LCGrGCPg)"
   },
   {
    "slug": "belgium",
