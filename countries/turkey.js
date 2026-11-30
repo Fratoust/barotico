@@ -480,7 +480,7 @@ BAROTICO.add("turkey", {
         n: L3("Receives 631.7 million lira of treasury aid in 2026 as one of the five parties above the 7% threshold in 2023. We found no published breakdown of its other income.",
               "Reçoit 631,7 millions de livres d'aide du Trésor en 2026, comme l'un des cinq partis au-dessus du seuil de 7 % en 2023. Nous n'avons trouvé aucune ventilation publiée de ses autres ressources.",
               "Recibe 631,7 millones de liras de ayuda del Tesoro en 2026 como uno de los cinco partidos por encima del umbral del 7 % en 2023. No encontramos un desglose publicado de sus otros ingresos.") },
-      prog: [] },
+      prog: [["2023 · Yeşil Sol Parti", "https://hdp.org.tr/Images/UserFiles/Documents/Editor/2023/yesil-sol-parti-2023-sbildirgesi.pdf"]] },
 
     { id: "mhp", born: {"y": 1983, "old": "Muhafazakâr Parti, then Milliyetçi Çalışma Partisi (MÇP)", "re": 1993, "gov": "partner", "u": "https://www.memurlar.net/haber/807963/mhp-siyasette-yarim-asri-devirdi.html"}, name: "MHP", full: "Milliyetçi Hareket Partisi (Nationalist Movement Party)", leader: "Devlet Bahçeli",
       seats: L3("46 seats of 600 (October 2026); 50 won in 2023 with 10.07%", "46 sièges sur 600 (octobre 2026) ; 50 obtenus en 2023 avec 10,07 %", "46 escaños de 600 (octubre de 2026); 50 obtenidos en 2023 con el 10,07 %"),
@@ -535,7 +535,7 @@ BAROTICO.add("turkey", {
         n: L3("Receives 721.5 million lira of treasury aid in 2026. We found no published breakdown of its dues and donations.",
               "Reçoit 721,5 millions de livres d'aide du Trésor en 2026. Nous n'avons trouvé aucune ventilation publiée de ses cotisations et dons.",
               "Recibe 721,5 millones de liras de ayuda del Tesoro en 2026. No encontramos un desglose publicado de sus cuotas y donaciones.") },
-      prog: [] },
+      prog: [["2023", "https://www.mhp.org.tr/usr_img/_mhp2007/kitaplar/beyanname_14_mayis_2023_opt.pdf"]] },
 
     { id: "chp", born: {"y": 1923, "m": 9, "gov": "lead", "u": "https://www.sozcu.com.tr/kapatilan-chp-11-yil-sonra-boyle-acildi-wp7798173"}, name: "CHP", full: "Cumhuriyet Halk Partisi (Republican People's Party)", leader: "Kemal Kılıçdaroğlu (reinstated by an appeals court ruling of 21 May 2026, not yet final)",
       seats: L3("44 seats of 600 (October 2026); 169 won in 2023 with 25.35%; 91 deputies left for YENİ Parti in July 2026", "44 sièges sur 600 (octobre 2026) ; 169 obtenus en 2023 avec 25,35 % ; 91 députés partis pour YENİ Parti en juillet 2026", "44 escaños de 600 (octubre de 2026); 169 obtenidos en 2023 con el 25,35 %; 91 diputados se fueron a YENİ Parti en julio de 2026"),
@@ -589,7 +589,7 @@ BAROTICO.add("turkey", {
         n: L3("Receives 1.8155 billion lira of treasury aid in 2026, calculated on its 2023 vote, although 91 of its 135 deputies left in July 2026. We found no published breakdown of its other income.",
               "Reçoit 1,8155 milliard de livres d'aide du Trésor en 2026, calculée sur son vote de 2023, alors que 91 de ses 135 députés sont partis en juillet 2026. Nous n'avons trouvé aucune ventilation publiée de ses autres ressources.",
               "Recibe 1.815,5 millones de liras de ayuda del Tesoro en 2026, calculada sobre su voto de 2023, aunque 91 de sus 135 diputados se fueron en julio de 2026. No encontramos un desglose publicado de sus otros ingresos.") },
-      prog: [] },
+      prog: [["2023 · programme commun (Millet İttifakı)", "https://chp.org.tr/yayin/ortak-politikalar-mutabakat-metni/Open"]] },
 
     { id: "iyi", born: {"y": 2017, "m": 10, "gov": "never", "u": "https://www.memurlar.net/haber/703012/aksener-partiyi-resmen-kurdu-yeni-seyler-soylemek-lazim.html"}, name: "İYİ Parti", full: "İYİ Parti (Good Party)", leader: "Müsavat Dervişoğlu",
       seats: L3("27 seats of 600 (October 2026); 43 won in 2023 with 9.69%", "27 sièges sur 600 (octobre 2026) ; 43 obtenus en 2023 avec 9,69 %", "27 escaños de 600 (octubre de 2026); 43 obtenidos en 2023 con el 9,69 %"),
@@ -638,7 +638,7 @@ BAROTICO.add("turkey", {
         n: L3("Receives 693.9 million lira of treasury aid in 2026, calculated on its 2023 vote. We found no published breakdown of its other income.",
               "Reçoit 693,9 millions de livres d'aide du Trésor en 2026, calculée sur son vote de 2023. Nous n'avons trouvé aucune ventilation publiée de ses autres ressources.",
               "Recibe 693,9 millones de liras de ayuda del Tesoro en 2026, calculada sobre su voto de 2023. No encontramos un desglose publicado de sus otros ingresos.") },
-      prog: [] },
+      prog: [["2023 · programme commun (Millet İttifakı)", "https://chp.org.tr/yayin/ortak-politikalar-mutabakat-metni/Open"]] },
 
     { id: "yeniyol", born: {"y": 2025, "m": 1, "gov": "never", "u": "https://www.diken.com.tr/?p=1520422"}, name: "Yeni Yol", full: "Yeni Yol Partisi (New Path: umbrella party for the parliamentary group of DEVA and Saadet deputies and former Gelecek deputies)", leader: "Celal Mümtaz Akıncı (chairman, former Constitutional Court member)",
       seats: L3("20 seats of 600 (October 2026), the minimum for a parliamentary group; 24 at its creation", "20 sièges sur 600 (octobre 2026), le minimum pour un groupe parlementaire ; 24 à sa création", "20 escaños de 600 (octubre de 2026), el mínimo para un grupo parlamentario; 24 al crearse"),
