@@ -400,7 +400,7 @@ BAROTICO.add("argentina", {
         n: L3("No national breakdown of the alliance's income was found. Argentine campaigns mix public funds (shared equally and by votes) with capped private donations declared to the Cámara Nacional Electoral; specialists say much spending goes undeclared.",
               "Aucune répartition nationale des recettes de l'alliance n'a été trouvée. Les campagnes argentines mêlent fonds publics (répartis à parts égales et selon les voix) et dons privés plafonnés déclarés à la Cámara Nacional Electoral ; selon les spécialistes, une grande part des dépenses n'est pas déclarée.",
               "No se encontró un desglose nacional de los ingresos de la alianza. Las campañas argentinas combinan fondos públicos (repartidos en partes iguales y según votos) y aportes privados con tope declarados ante la Cámara Nacional Electoral; según especialistas, buena parte del gasto no se declara.") },
-      prog: [] },
+      prog: [["2025 · Plataforma electoral de la alianza Provincias Unidas (Cámara Nacional Electoral)", "https://old.pjn.gov.ar/cne/secelec/document/plataformas/2692-13-PLATAFORMA%20ELECTORAL.pdf"]] },
 
     { id: "pro", born: {"y":2003,"old":"Compromiso para el Cambio","re":2005,"gov":"lead","u":"https://www.cronista.com/economia-politica/secretos-y-anecdotas-del-primer-partido-de-macri-a-20-anos-de-su-fundacion"}, name: "PRO", full: "Propuesta Republicana", leader: "Mauricio Macri",
       seats: L3("12 of 257 deputies and 3 of 72 senators (Dec. 2025)", "12 députés sur 257 et 3 sénateurs sur 72 (déc. 2025)", "12 de 257 diputados y 3 de 72 senadores (dic. 2025)"),

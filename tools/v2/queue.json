@@ -727,11 +727,13 @@
   {
    "slug": "argentina",
    "key": "argentina",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-11-30T11:45Z",
-   "by": "tâche planifiée (session_01K5LCGpvGkW)"
+   "by": "tâche planifiée (session_01K5LCGpvGkW)",
+   "done": "2026-11-30T11:53Z",
+   "result": "prog : 1 lien (Provincias Unidas, plateforme 2025 déposée à la Cámara Nacional Electoral) ; 10 propositions : 1 parti sur 6 (pu) ; sans bloc : lla, uxp, pro, ucr, fitu (pas de programme national officiel lisible : dépôts de la CNE refusés à la lecture automatique, plateformes 2025 de LLA et Fuerza Patria introuvables en ligne, textes FIT-U seulement dans le quotidien du PTS)"
   },
   {
    "slug": "australia",
