@@ -749,11 +749,13 @@
   {
    "slug": "south-korea",
    "key": "southkorea",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-11-30T13:45Z",
-   "by": "tâche planifiée (session_01K5LCGr8U9j)"
+   "by": "tâche planifiée (session_01K5LCGr8U9j)",
+   "done": "2026-11-30T13:56Z",
+   "result": "prog : 2 liens (PD et PPP, politiques déposées à la NEC pour la présidentielle 2025) ; 10 propositions : dp, ppp, reform, 3 partis sur 4 (rkp sans bloc : document officiel de la NEC sans adresse lisible, site du parti introuvable par recherche)"
   },
   {
    "slug": "south-africa",

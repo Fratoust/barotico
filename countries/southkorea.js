@@ -55,7 +55,9 @@ var U = {
   naboPension: "https://www.nabo.go.kr/ko/notice/releasesView.do?idx=8755",
   ytnRefFound: "https://www.ytn.co.kr/_ln/0101_202401202003117183",
   ytnRefQuit: "https://www.ytn.co.kr/_ln/0101_202608270745259144",
-  refProg: "https://files-scs.pstatic.net/2025/05/13/y8Fh7AwIbK/20250603_개혁신당_정당정책.pdf"
+  refProg: "https://files-scs.pstatic.net/2025/05/13/y8Fh7AwIbK/20250603_개혁신당_정당정책.pdf",
+  refProgDp: "https://files-scs.pstatic.net/2025/05/13/BYl7hiTd0r/20250603_더불어민주당_정당정책.pdf",
+  refProgPpp: "https://files-scs.pstatic.net/2025/05/14/Bmg099Unaj/20250603_국민의힘_정당정책.pdf"
 };
 
 BAROTICO.add("southkorea", {
@@ -206,7 +208,7 @@ BAROTICO.add("southkorea", {
                   "Si estás pensando en votar al Partido Democrático, conviene mirar más allá de los eslóganes.\n\nPrometía vivienda estable para las familias corrientes. En otoño de 2026, la política de vivienda se convirtió en el primer motivo para desaprobar al gobierno que encabeza, y la aprobación presidencial bajó por primera vez del 40 %.\n\nPrometía culminar la reforma de la fiscalía, y su mayoría reformó el Código Procesal Penal. La oposición señala que la nueva cláusula de sobreseimiento convive con los juicios del propio presidente, sin vistas desde que asumió el cargo.\n\nPara ser justos, Freedom House subió la puntuación del país de 81 a 83 en 2026: un gobierno que volvió a funcionar con normalidad y protestas sin restricciones indebidas tras la ley marcial."),
       fin: { y: "2025", s: "National Election Commission, party accounts (정당 회계보고)", src: U.nec, p: null,
              n: L3("Parties file annual accounts with the National Election Commission and receive state subsidies; the breakdown could not be opened in this review, so no shares are shown.","Les partis déposent leurs comptes annuels auprès de la Commission électorale nationale et reçoivent des subventions publiques ; la ventilation n’a pas pu être consultée lors de cette revue, donc aucune part n’est affichée.","Los partidos presentan sus cuentas anuales ante la Comisión Electoral Nacional y reciben subvenciones públicas; el desglose no pudo consultarse en esta revisión, así que no se muestran porcentajes.") },
-      prog: [] },
+      prog: [["2025", U.refProgDp]] },
 
     { id: "ppp", name: "People Power Party", full: "국민의힘 (Gungminui Him)", leader: "Jang Dong-hyuk",
       born: { y: 2020, m: 2, old: "미래통합당 (United Future Party)", re: 2020, gov: "lead", u: U.nec },
@@ -257,7 +259,7 @@ BAROTICO.add("southkorea", {
                   "Si estás pensando en votar al Partido del Poder Popular, conviene mirar más allá de los eslóganes.\n\nSu proposición de 2024 culpa al sistema electoral de los partidos satélite. Dos meses antes había obtenido unos 109 escaños con su propia lista satélite.\n\nHace campaña contra el control de la Asamblea por un solo partido. En junio de 2026 respondió al pleno demócrata en las presidencias de comisión no participando en la votación de la primera ministra, aprobada entonces por 166 a cero.\n\nEn el contador de promesas, sus tres proposiciones de reforma están sin probar: duermen en comisión.\n\nPara ser justos, firmó el acuerdo de pensiones de marzo de 2025: las cotizaciones suben al 13 %, y la Oficina de Presupuesto de la Asamblea prevé ahora que el fondo dure hasta 2065 en lugar de 2057."),
       fin: { y: "2025", s: "National Election Commission, party accounts (정당 회계보고)", src: U.nec, p: null,
              n: L3("Parties file annual accounts with the National Election Commission and receive state subsidies; the breakdown could not be opened in this review, so no shares are shown.","Les partis déposent leurs comptes annuels auprès de la Commission électorale nationale et reçoivent des subventions publiques ; la ventilation n’a pas pu être consultée lors de cette revue, donc aucune part n’est affichée.","Los partidos presentan sus cuentas anuales ante la Comisión Electoral Nacional y reciben subvenciones públicas; el desglose no pudo consultarse en esta revisión, así que no se muestran porcentajes.") },
-      prog: [] },
+      prog: [["2025", U.refProgPpp]] },
 
     { id: "rkp", name: "Rebuilding Korea Party", full: "조국혁신당 (Joguk Hyeoksindang)", leader: "Shin Jang-sik",
       born: { y: 2024, m: 3, gov: "never", u: U.ytnRKPfound },
