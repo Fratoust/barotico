@@ -779,11 +779,13 @@
   {
    "slug": "israel",
    "key": "israel",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-11-30T15:45Z",
-   "by": "tâche planifiée (session_01K5LCGpiWiU)"
+   "by": "tâche planifiée (session_01K5LCGpiWiU)",
+   "done": "2026-11-30T16:25Z",
+   "result": "prog : 2 liens (Liste commune, Israël Beitenou) ; 10 propositions : yashar, together, jointlist, yisraelbeitenu (4 partis sur 11) ; sans bloc : likud, otzma, utj, shas (aucun programme 2026), democrats (plans chargés en JavaScript, illisibles), raam (site du parti non lisible, copie IDI vide), rzp (page du programme non lisible, pas de programme 2026)"
   },
   {
    "slug": "colombia",

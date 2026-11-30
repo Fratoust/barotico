@@ -1,6 +1,8 @@
 /* Barotico, Israel. 22 Nov 2026. Core of the profile (system, vote, government, figures, watch, media).
    Sources checked 22 Nov 2026. */
 var U = {
+  jlPlat26: "https://jointlist.org.il/assets/files/platform-2026-he.pdf",
+  ybPlat26: "https://beytenu.org.il/party-platform/",
   n12InquiryNoWar: "https://www.mako.co.il/news-n12_magazine/2026_q3/Article-2470cd225e96f91027.htm",
   n12Liberman: "https://www.mako.co.il/news-n12_magazine/eb54fba84b900a10/Article-49d5e7dba23f1a1026.htm",
   n12Budget21First: "https://www.mako.co.il/news-money/2021_q3/Article-62a52f62ab7ab71027.htm",
@@ -514,7 +516,7 @@ BAROTICO.add("israel", {
               "Si estás pensando en votar a la Lista Conjunta, conviene mirar más allá de los eslóganes.\n\nNunca ha gobernado: sus promesas sobre igualdad y crimen no se han probado en el poder.\n\nEn enero de 2026 firmó una lista de los cuatro partidos árabes. Se presentó sin Ra'am.\n\nRecomendó a Eisenkot, que antes de la votación descartaba hablar con los partidos árabes.\n\nPara ser justos, nunca ha gobernado, así que no se puede medir ningún resultado propio."),
   fin: { y: "2024", s: "State Comptroller, audit of Knesset factions' current accounts for 2024 (June 2026)", src: U.mev24, p: null,
          n: L3("Hadash: accumulated surplus of NIS 13.0 million at the end of 2024; Ta'al: NIS 7.2 million; both with positive audit opinions. Balad had no seat in the outgoing Knesset and is not covered.","Hadash : excédent cumulé de 13,0 millions de shekels fin 2024 ; Ta'al : 7,2 millions ; avis d'audit positifs pour les deux. Balad n'avait pas de siège dans la Knesset sortante et n'est pas couvert.","Hadash: superávit acumulado de 13,0 millones de séqueles a finales de 2024; Ta'al: 7,2 millones; ambos con dictamen positivo. Balad no tenía escaño en la Knéset saliente y no figura.") },
-  prog: [] },
+  prog: [["2026", U.jlPlat26]] },
     { id: "democrats", born: {"y": 2024, "old": "Labor (1968) and Meretz (1992)", "gov": "lead", "u": U.n12DemMerge}, name: "The Democrats", full: "הדמוקרטים", leader: "Yair Golan",
   seats: L3("8 seats of 120 (Oct 2026)","8 sièges sur 120 (oct. 2026)","8 escaños de 120 (oct. 2026)"), role: "opp",
   pos: -1.1, style: "lean",
@@ -641,7 +643,7 @@ BAROTICO.add("israel", {
               "Si estás pensando en votar a Israel Beitenu, conviene mirar más allá de los eslóganes.\n\nHoy descarta un gobierno apoyado en los partidos árabes. En 2021 formaba parte de una coalición que incluía a uno.\n\nEn el reclutamiento ha sido coherente: llevó a los tribunales la ley de congelación de detenciones.\n\nPara ser justos, su líder, ministro de Finanzas en 2021, aprobó los primeros presupuestos en tres años y medio."),
   fin: { y: "2024", s: "State Comptroller, audit of Knesset factions' current accounts for 2024 (June 2026)", src: U.mev24, p: null,
          n: L3("Accumulated deficit of NIS 4.3 million at the end of 2024; positive audit opinion. The Comptroller noted state funding used for its leader's libel suits.","Déficit cumulé de 4,3 millions de shekels fin 2024 ; avis d'audit positif. Le contrôleur a relevé l'usage de fonds publics pour les procès en diffamation de son chef.","Déficit acumulado de 4,3 millones de séqueles a finales de 2024; dictamen positivo. El Contralor señaló el uso de fondos públicos para las demandas por difamación de su líder.") },
-  prog: [] },
+  prog: [["2026", U.ybPlat26]] },
     { id: "otzma", born: {"y": 2012, "gov": "partner", "u": U.n12BenGvirRecord}, name: "Otzma Yehudit", full: "עוצמה יהודית", leader: "Itamar Ben-Gvir",
   seats: L3("7 seats of 120 (Oct 2026)","7 sièges sur 120 (oct. 2026)","7 escaños de 120 (oct. 2026)"), role: "gov",
   pos: 1.9, edge: true, style: "lean",
