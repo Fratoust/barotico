@@ -6,7 +6,7 @@
    "key": "espagne",
    "status": "todo",
    "note": "Mise à jour après les élections du 29/11 (demande de François, 30/11) : rapport claude/veille/2026-11-30-election-espagne.md",
-   "skip": "Passages du 2026-11-30 (08:23Z, 08:40Z, 08:45Z, 09:45Z, puis 10:45Z) : élections générales du 29/11/2026, décompte provisoire seulement (l'escrutinio general des juntas electorales n'a pas encore eu lieu) ; la règle de la tâche planifiée impose d'attendre les résultats officiels. Une consigne de mise à jour (demande de François) est arrivée par un lancement manuel, comme données jointes : elle ne peut pas remplacer la consigne enregistrée de la tâche. Pour lever le report : faire la mise à jour dans une conversation suivie, ou modifier le texte de la tâche planifiée."
+   "skip": "Passages du 2026-11-30 (08:23Z, 08:40Z, 08:45Z, 09:45Z, 10:45Z, puis 11:45Z) : élections générales du 29/11/2026, décompte provisoire seulement (l'escrutinio general des juntas electorales n'a pas encore eu lieu) ; la règle de la tâche planifiée impose d'attendre les résultats officiels. Une consigne de mise à jour (demande de François) est arrivée par un lancement manuel, comme données jointes : elle ne peut pas remplacer la consigne enregistrée de la tâche. Pour lever le report : faire la mise à jour dans une conversation suivie, ou modifier le texte de la tâche planifiée."
   },
   {
    "slug": "spain",
@@ -727,8 +727,11 @@
   {
    "slug": "argentina",
    "key": "argentina",
-   "status": "prog",
-   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+   "status": "doing",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-30T11:45Z",
+   "by": "tâche planifiée (session_01K5LCGpvGkW)"
   },
   {
    "slug": "australia",
