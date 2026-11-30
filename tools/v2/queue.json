@@ -4,6 +4,12 @@
   {
    "slug": "spain",
    "key": "espagne",
+   "status": "todo",
+   "note": "Mise à jour après les élections du 29/11 (demande de François, 30/11) : rapport claude/veille/2026-11-30-election-espagne.md"
+  },
+  {
+   "slug": "spain",
+   "key": "espagne",
    "status": "done",
    "parties": [
     "pp",
@@ -105,12 +111,6 @@
    "since": "2026-11-26T11:10Z",
    "by": "session_01K5LCGoxRcM",
    "done": "2026-11-26T11:18Z"
-  },
-  {
-   "slug": "spain",
-   "key": "spain",
-   "status": "todo",
-   "skip": "Élections générales du 29/11/2026 : résultats provisoires seulement, proclamation officielle par la Junta Electoral Central pas encore faite. À reprendre après les résultats officiels (dernier contrôle 2026-11-30T07:44Z)."
   },
   {
    "slug": "portugal",
