@@ -303,7 +303,7 @@ BAROTICO.add("ukraine", {
         n: L3("More than UAH 500 million of state funding in 2025, against UAH 1,000 of private donations to the central office. We found no published breakdown of the remaining income.",
               "Plus de 500 millions de hryvnias de financement public en 2025, contre 1 000 hryvnias de dons privés au siège. Nous n'avons pas trouvé de ventilation publiée du reste des recettes.",
               "Más de 500 millones de grivnas de financiación pública en 2025, frente a 1.000 grivnas de donaciones privadas a la sede. No encontramos un desglose publicado del resto de ingresos.") },
-      prog: [] },
+      prog: [["2019", "https://sluga-narodu.com/program/"]] },
 
     { id: "es", born: {"y": 2000, "m": 5, "old": "Petro Poroshenko Bloc \"Solidarity\"", "re": 2019, "gov": "lead", "u": "https://lb.ua/file/party/1581_ievropeyska_solidarnist.html"}, name: "European Solidarity", full: "Європейська солідарність (Yevropeiska solidarnist)", leader: "Petro Poroshenko",
       seats: L3("26 of 392 sitting MPs (Oct. 2026); 8.10% of list votes in 2019", "26 des 392 députés en exercice (oct. 2026) ; 8,10 % des voix de liste en 2019", "26 de 392 diputados en ejercicio (oct. 2026); 8,10 % del voto de lista en 2019"),
@@ -360,7 +360,7 @@ BAROTICO.add("ukraine", {
         n: L3("One of three parties sharing more than UAH 760 million of state funding in 2025 with Servant of the People and Batkivshchyna; CHESNO describes its private fundraising as no better than the ruling party's. No per-party breakdown found.",
               "L'un des trois partis qui se partagent plus de 760 millions de hryvnias de financement public en 2025 avec Serviteur du peuple et Batkivchtchyna ; CHESNO juge sa collecte privée guère meilleure que celle du parti au pouvoir. Pas de ventilation par parti trouvée.",
               "Uno de los tres partidos que se reparten más de 760 millones de grivnas de financiación pública en 2025 con Servidor del Pueblo y Batkivshchyna; CHESNO considera que su recaudación privada no es mejor que la del partido gobernante. No se halló desglose por partido.") },
-      prog: [] },
+      prog: [["2019", "https://www.cvk.gov.ua/pls/vnd2019/showdoc2pf7171=335pid409=27.doc"]] },
 
     { id: "batk", born: {"y": 1999, "m": 7, "gov": "lead", "u": "https://lb.ua/file/party/1566_batkivshchina_vo.html"}, name: "Batkivshchyna", full: "Всеукраїнське об'єднання «Батьківщина» (All-Ukrainian Union 'Fatherland')", leader: "Yulia Tymoshenko",
       seats: L3("24 of 392 sitting MPs (Oct. 2026); 8.18% of list votes in 2019", "24 des 392 députés en exercice (oct. 2026) ; 8,18 % des voix de liste en 2019", "24 de 392 diputados en ejercicio (oct. 2026); 8,18 % del voto de lista en 2019"),
@@ -414,7 +414,7 @@ BAROTICO.add("ukraine", {
         n: L3("Shares more than UAH 760 million of 2025 state funding with Servant of the People and European Solidarity; private donations are described as minimal. No per-party breakdown found.",
               "Partage plus de 760 millions de hryvnias de financement public 2025 avec Serviteur du peuple et Solidarité européenne ; les dons privés sont décrits comme minimes. Pas de ventilation par parti trouvée.",
               "Comparte más de 760 millones de grivnas de financiación pública de 2025 con Servidor del Pueblo y Solidaridad Europea; las donaciones privadas se describen como mínimas. No se halló desglose por partido.") },
-      prog: [] },
+      prog: [["2019", "https://www.cvk.gov.ua/pls/vnd2019/showdoc2pf7171=328pid409=27.doc"]] },
 
     { id: "pzzm", born: {"y": 2022, "m": 4, "gov": "never", "u": "https://ru.slovoidilo.ua/2023/07/27/infografika/politika/predali-sbezhali-ili-pritailis-kak-slozhilas-sudba-nardepov-zapreshhennoj-opzzh"}, name: "Platform for Life and Peace", full: "Депутатська група «Платформа за життя та мир» (former OPZZh MPs)", leader: "Yuriy Boyko",
       seats: L3("21 of 392 sitting MPs (Oct. 2026); most were elected for OPZZh (13.05% of list votes in 2019)", "21 des 392 députés en exercice (oct. 2026) ; la plupart élus pour l'OPZJ (13,05 % des voix de liste en 2019)", "21 de 392 diputados en ejercicio (oct. 2026); la mayoría elegidos por la OPZZh (13,05 % del voto de lista en 2019)"),
@@ -527,7 +527,7 @@ BAROTICO.add("ukraine", {
         n: L3("No state funding since 2024 (cut by NAZK, upheld in court); UAH 6,000 of private donations in 2025. No full breakdown of other income found.",
               "Plus de financement public depuis 2024 (coupé par la NAZK, confirmé en justice) ; 6 000 hryvnias de dons privés en 2025. Pas de ventilation complète des autres recettes trouvée.",
               "Sin financiación pública desde 2024 (cortada por la NAZK, confirmado en los tribunales); 6.000 grivnas de donaciones privadas en 2025. No se halló un desglose completo de otros ingresos.") },
-      prog: [] },
+      prog: [["2019", "https://www.cvk.gov.ua/pls/vnd2019/showdoc2pf7171=389pid409=27.doc"]] },
 
     { id: "dovira", born: {"y": 2019, "m": 12, "gov": "never", "u": "https://lb.ua/news/2019/12/06/444095_rade_sozdana_novaya_gruppa_doverie.html"}, name: "Dovira", full: "Депутатська група «Довіра» (Trust)", leader: "Oleh Kulinich",
       seats: L3("19 of 392 sitting MPs (Oct. 2026); independents elected in single-member districts in 2019", "19 des 392 députés en exercice (oct. 2026) ; indépendants élus en circonscriptions uninominales en 2019", "19 de 392 diputados en ejercicio (oct. 2026); independientes elegidos en distritos uninominales en 2019"),

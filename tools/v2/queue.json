@@ -694,11 +694,13 @@
   {
    "slug": "ukraine",
    "key": "ukraine",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-11-30T08:45Z",
-   "by": "tâche planifiée (session_01K5LCGqRXYM)"
+   "by": "tâche planifiée (session_01K5LCGqRXYM)",
+   "done": "2026-11-30T09:20Z",
+   "result": "prog : 4 liens (Serviteur du peuple, site du parti ; Solidarité européenne, Batkivchtchyna, Holos : programmes 2019 déposés à la CEC) ; 10 propositions : 1 parti sur 8 (sn) ; sans bloc : es, batk, holos (sites officiels inaccessibles, CEC en .doc illisible), zm, pzzm, dovira, vu (pas de programme national)"
   },
   {
    "slug": "turkey",
