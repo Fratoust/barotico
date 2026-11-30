@@ -359,7 +359,7 @@ BAROTICO.add("australia", {
         n: L3("Received $37.0 million in public election funding for the 2025 election. The AEC publishes annual totals and donations above the disclosure threshold, not a percentage breakdown of income by source.",
               "A reçu 37,0 millions de dollars de financement public électoral pour le scrutin de 2025. La Commission électorale publie des totaux annuels et les dons au-delà du seuil de déclaration, pas de répartition des recettes par source en pourcentage.",
               "Recibió 37,0 millones de dólares de financiación electoral pública por las elecciones de 2025. La Comisión Electoral publica totales anuales y las donaciones por encima del umbral de declaración, no un desglose porcentual de ingresos por fuente.") },
-      prog: [] },
+      prog: [["2023 · National Platform", "https://www.alp.org.au/media/3569/2023-alp-national-platform.pdf"]] },
 
     { id: "coalition", born: { y: 1944, gov: "lead", u: U.moad }, name: "Coalition", full: "Liberal Party of Australia and National Party of Australia (with the Liberal National Party in Queensland and the Country Liberal Party in the Northern Territory)", leader: "Angus Taylor (Liberal) · Matt Canavan (Nationals)",
       seats: L3("About 41 of 150 MPs (43 won in 2025; New England and Farrer since lost to One Nation) and 27 of 76 senators",
@@ -458,7 +458,7 @@ BAROTICO.add("australia", {
         n: L3("Public election funding for the 2025 election: $28.2 million to the Liberal Party and $4.0 million to three state National Party branches (the AEC lists no separate LNP entry). No percentage breakdown of income by source is published.",
               "Financement public électoral pour le scrutin de 2025 : 28,2 millions de dollars au Parti libéral et 4,0 millions à trois branches d'État du Parti national (la Commission ne liste pas le LNP séparément). Aucune répartition des recettes par source n'est publiée.",
               "Financiación electoral pública por las elecciones de 2025: 28,2 millones de dólares al Partido Liberal y 4,0 millones a tres secciones estatales del Partido Nacional (la Comisión no lista el LNP por separado). No se publica un desglose de ingresos por fuente.") },
-      prog: [] },
+      prog: [["2026 · Our Plan (Liberal Party, Coalition plan)", "https://www.liberal.org.au/wp-content/uploads/2026/09/Our-Plan.pdf"]] },
 
     { id: "greens", born: { y: 1992, m: 8, gov: "never", u: U.moad }, name: "Greens", full: "Australian Greens", leader: "Larissa Waters",
       seats: L3("1 of 150 MPs and 10 of 76 senators (2025)",
@@ -523,7 +523,7 @@ BAROTICO.add("australia", {
         n: L3("Public election funding for the 2025 election: $12.7 million across the federal party and four state Greens parties. No percentage breakdown of income by source is published.",
               "Financement public électoral pour le scrutin de 2025 : 12,7 millions de dollars répartis entre le parti fédéral et quatre partis verts d'État. Aucune répartition des recettes par source n'est publiée.",
               "Financiación electoral pública por las elecciones de 2025: 12,7 millones de dólares entre el partido federal y cuatro partidos verdes estatales. No se publica un desglose de ingresos por fuente.") },
-      prog: [] },
+      prog: [["2025 · Election Platform", "https://greens.org.au/platform"]] },
 
     { id: "onenation", born: { y: 1997, m: 4, gov: "never", u: U.moad },
       demw: [
@@ -615,7 +615,7 @@ BAROTICO.add("australia", {
         n: L3("Received $6.1 million in public election funding for the 2025 election. The party also says its 2026 'Fire the Liar' fundraising passed $1 million, a figure Labor disputes; no audited breakdown of income by source is published.",
               "A reçu 6,1 millions de dollars de financement public électoral pour le scrutin de 2025. Le parti affirme aussi que sa collecte « Fire the Liar » de 2026 a dépassé 1 million, chiffre contesté par le Labor ; aucune répartition auditée des recettes par source n'est publiée.",
               "Recibió 6,1 millones de dólares de financiación electoral pública por las elecciones de 2025. El partido afirma además que su colecta «Fire the Liar» de 2026 superó el millón, cifra que el laborismo discute; no se publica un desglose auditado de ingresos por fuente.") },
-      prog: [] }
+      prog: [["Policies", "https://www.onenation.org.au/issues"]] }
   ],
 
   media: {

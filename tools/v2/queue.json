@@ -738,11 +738,13 @@
   {
    "slug": "australia",
    "key": "australia",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-11-30T12:45Z",
-   "by": "tâche planifiée (session_01K5LCGqxtBn)"
+   "by": "tâche planifiée (session_01K5LCGqxtBn)",
+   "done": "2026-11-30T12:57Z",
+   "result": "prog : 4 liens (ALP, Coalition, Verts, One Nation) ; 10 propositions : coalition, greens, onenation, 3 partis sur 4 (ALP sans bloc : plateforme nationale 2023 de 170 p. sans liste prioritaire, mesures concrètes lisibles seulement dans les chapitres 1-2 dans le budget de lectures ; pages de campagne sans mesures)"
   },
   {
    "slug": "south-korea",
