@@ -361,7 +361,7 @@ BAROTICO.add("southafrica", {
       fin: FIN_ZA(L3("No breakdown of income is published. Represented parties receive public money from the IEC-managed funds and must declare large donations. For 2025/26 the IEC knew of at least R21m in donations to the ANC, including R10.5m declared late (largest: R10m from a company linked to Patrice Motsepe, R7.6m and R2m from Chancellor House); in April-June 2026 it flagged R15.27m, mainly R15m from the Batho Batho Trust.",
                      "Aucune ventilation des recettes n'est publiée. Les partis représentés reçoivent de l'argent public des fonds gérés par l'IEC et doivent déclarer les gros dons. Pour 2025-2026, l'IEC avait connaissance d'au moins 21 M de rands de dons à l'ANC, dont 10,5 M déclarés en retard (les plus gros : 10 M d'une société liée à Patrice Motsepe, 7,6 M et 2 M de Chancellor House) ; en avril-juin 2026, elle a signalé 15,27 M, dont 15 M du Batho Batho Trust.",
                      "No se publica ningún desglose de ingresos. Los partidos representados reciben dinero público de los fondos gestionados por la IEC y deben declarar las grandes donaciones. Para 2025/26 la IEC conocía al menos 21 M de rands en donaciones al ANC, 10,5 M declarados tarde (los mayores: 10 M de una empresa vinculada a Patrice Motsepe, 7,6 M y 2 M de Chancellor House); en abril-junio de 2026 señaló 15,27 M, sobre todo 15 M del Batho Batho Trust.")),
-      prog: [] },
+      prog: [["2024 · Elections Manifesto", "https://www.anc1912.org.za/wp-content/uploads/2024/02/ANC-2024-Elections-Manifesto.pdf"]] },
 
     /* ---------------- DA ---------------- */
     { id: "da", born: {"y": 2000, "m": 6, "gov": "partner", "u": "https://www.citizen.co.za/news/south-africa/da-anniversary-can-a-white-party-govern-sa-again"}, name: "DA", full: "Democratic Alliance", leader: "Geordin Hill-Lewis (since April 2026)",
@@ -429,7 +429,7 @@ BAROTICO.add("southafrica", {
       fin: FIN_ZA(L3("No breakdown of income is published. The DA declared the most donations: nearly R122m in 2025/26, including R58m from companies linked to Capitec co-founder Michiel le Roux, then R104m from nine donors in April-June 2026 (R30m from Fynbos Ekwiteit, R25m from Fynbos Kapitaal). It also receives public money as a represented party.",
                      "Aucune ventilation des recettes n'est publiée. La DA est le parti qui déclare le plus de dons : près de 122 M de rands en 2025-2026, dont 58 M de sociétés liées au cofondateur de Capitec Michiel le Roux, puis 104 M de neuf donateurs en avril-juin 2026 (30 M de Fynbos Ekwiteit, 25 M de Fynbos Kapitaal). Il reçoit aussi de l'argent public comme parti représenté.",
                      "No se publica ningún desglose de ingresos. La DA es el partido que más donaciones declara: casi 122 M de rands en 2025/26, 58 M de empresas vinculadas al cofundador de Capitec Michiel le Roux, y luego 104 M de nueve donantes en abril-junio de 2026 (30 M de Fynbos Ekwiteit, 25 M de Fynbos Kapitaal). También recibe dinero público como partido representado.")),
-      prog: [] },
+      prog: [["2024 · National Manifesto (Rescue Plan for South Africa)", "https://www.da.org.za/policy/rescue-plan-for-south-africa"]] },
 
     /* ---------------- MK ---------------- */
     { id: "mk", born: {"y": 2023, "m": 9, "gov": "never", "u": "https://lawlibrary.org.za/akn/za/judgment/zaec/2024/20"}, name: "MK", full: "uMkhonto weSizwe Party", leader: "Jacob Zuma (party president; parliamentary leader John Hlophe)",
@@ -619,7 +619,7 @@ BAROTICO.add("southafrica", {
       fin: FIN_ZA(L3("No breakdown of income is published. In 2025/26 the IFP declared in-kind support from the Westminster Foundation for Democracy (R186,726) and the Konrad Adenauer Stiftung (R158,329); as a represented party it also receives public money.",
                      "Aucune ventilation des recettes n'est publiée. En 2025-2026, l'IFP a déclaré un soutien en nature de la Westminster Foundation for Democracy (186 726 rands) et de la Fondation Konrad Adenauer (158 329 rands) ; comme parti représenté, il reçoit aussi de l'argent public.",
                      "No se publica ningún desglose de ingresos. En 2025/26 el IFP declaró apoyo en especie de la Westminster Foundation for Democracy (186.726 rands) y de la Fundación Konrad Adenauer (158.329 rands); como partido representado también recibe dinero público.")),
-      prog: [] },
+      prog: [["2024 · 13-Punt Handvesplan (Afrikaans)", "https://www.ifp.org.za/wp-content/uploads/2024/03/Manifesto-afrikaans.pdf"]] },
 
     /* ---------------- PA ---------------- */
     { id: "pa", born: {"y": 2013, "gov": "partner", "u": "https://www.sabcnews.com/sabcnews/opinion-looking-in-on-the-two-biggest-winners-of-the-2024-elections/"}, name: "PA", full: "Patriotic Alliance", leader: "Gayton McKenzie (Minister of Sport, Arts and Culture)",
@@ -782,7 +782,7 @@ BAROTICO.add("southafrica", {
       fin: FIN_ZA(L3("No breakdown of income is published. ActionSA declared R11.6m in January-March 2026 (R5m from Martin Moshal, most of the rest from Herman Mashaba) and R5.5m in April-June 2026 (R5m from Moshal, R500,000 from Siyaya Free To Air TV, flagged by the IEC); it also receives public money as a represented party.",
                      "Aucune ventilation des recettes n'est publiée. ActionSA a déclaré 11,6 M de rands en janvier-mars 2026 (5 M de Martin Moshal, l'essentiel du reste de Herman Mashaba) et 5,5 M en avril-juin 2026 (5 M de Moshal, 500 000 de Siyaya Free To Air TV, signalés par l'IEC) ; il reçoit aussi de l'argent public comme parti représenté.",
                      "No se publica ningún desglose de ingresos. ActionSA declaró 11,6 M de rands en enero-marzo de 2026 (5 M de Martin Moshal, la mayor parte del resto de Herman Mashaba) y 5,5 M en abril-junio de 2026 (5 M de Moshal, 500.000 de Siyaya Free To Air TV, señalados por la IEC); también recibe dinero público como partido representado.")),
-      prog: [] }
+      prog: [["2024 · Election Manifesto", "https://www.actionsa.org.za/wp-content/uploads/2024/03/ActionSA-National-Manifesto-2024.pdf"]] }
   ],
 
   media: {
