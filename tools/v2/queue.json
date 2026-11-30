@@ -671,11 +671,9 @@
   {
    "slug": "belgium",
    "key": "belgium",
-   "status": "doing",
+   "status": "prog",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
-   "kind": "prog",
-   "since": "2026-11-30T07:44Z",
-   "by": "session_01K5LCGs9m51"
+   "skip": "Passage du 2026-11-30T07:44Z interrompu : toutes les lectures de programmes (WebFetch) ont été refusées (PROVENANCE_REQUIRED : demande d'autorisation non traitée, session sans surveillance). Aucune source lue, rien modifié. À reprendre quand la lecture web sera autorisée."
   },
   {
    "slug": "sweden",
