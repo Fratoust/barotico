@@ -882,11 +882,13 @@
   {
    "slug": "tunisia",
    "key": "tunisia",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-01T14:44Z",
-   "by": "tâche planifiée (session_01K5LCGogm23)"
+   "by": "tâche planifiée (session_01K5LCGogm23)",
+   "done": "2026-12-01T15:20Z",
+   "result": "prog : 0 lien ajouté (7 partis) ; 10 propositions : 0 parti sur 7. Attayar : seule une motion économique et sociale (PDF 2026, congrès) lue, sans programme complet, décision demandée ; ennahdha.tn et afektounes.tn illisibles ; PDL, Echaab, FSN : aucun programme publié trouvé ; camp Saïed : pas de parti ni de programme"
   },
   {
    "slug": "senegal",
