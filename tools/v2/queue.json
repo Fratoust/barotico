@@ -870,8 +870,11 @@
   {
    "slug": "morocco",
    "key": "morocco",
-   "status": "prog",
-   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+   "status": "doing",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-01T13:45Z",
+   "by": "tâche planifiée (session_01K5LCGnfaYhZy6G6riAkWoq)"
   },
   {
    "slug": "tunisia",
