@@ -279,7 +279,7 @@ BAROTICO.add("belarus", {
         n: L3("We found no published accounts. The party was built in 2023 on a public association of the same name, under a law requiring at least 5,000 members.",
               "Nous n'avons trouvé aucun compte publié. Le parti a été créé en 2023 sur la base de l'association du même nom, sous une loi exigeant au moins 5 000 adhérents.",
               "No encontramos cuentas publicadas. El partido se creó en 2023 a partir de la asociación del mismo nombre, bajo una ley que exige al menos 5.000 afiliados.") },
-      prog: [] },
+      prog: [["2026", "https://www.partiya.by/docs/o-partii/20260426-programma-partii.pdf"]] },
 
     { id: "rpts", born: {"y": 1993, "gov": "never", "u": "https://news.zerkalo.io/economics/42652.html"}, name: "Party of Labour and Justice", full: "Республиканская партия труда и справедливости (РПТС, Republican Party of Labour and Justice)", leader: "Alexander Khizhnyak (chairman)",
       seats: L3("8 of 110 seats (2024)", "8 sièges sur 110 (2024)", "8 de 110 escaños (2024)"),
@@ -329,7 +329,7 @@ BAROTICO.add("belarus", {
         n: L3("We found no published accounts. The party is one of the four that passed the 2023 re-registration.",
               "Nous n'avons trouvé aucun compte publié. Le parti est l'un des quatre qui ont passé le réenregistrement de 2023.",
               "No encontramos cuentas publicadas. El partido es uno de los cuatro que superaron la reinscripción de 2023.") },
-      prog: [] },
+      prog: [["2025", "https://rpts.by/ru/2025"]] },
 
     { id: "kpb", born: {"y": 1996, "m": 11, "gov": "never", "u": "https://www.yabloko.ru/Themes/Belarus/belarus-29.html"}, name: "Communist Party of Belarus", full: "Коммунистическая партия Беларуси (КПБ)", leader: "Sergei Syrankov (First Secretary of the Central Committee)",
       seats: L3("7 of 110 seats (2024)", "7 sièges sur 110 (2024)", "7 de 110 escaños (2024)"),
@@ -379,7 +379,7 @@ BAROTICO.add("belarus", {
         n: L3("We found no published accounts. The party is one of the four that passed the 2023 re-registration.",
               "Nous n'avons trouvé aucun compte publié. Le parti est l'un des quatre qui ont passé le réenregistrement de 2023.",
               "No encontramos cuentas publicadas. El partido es uno de los cuatro que superaron la reinscripción de 2023.") },
-      prog: [] },
+      prog: [["2025", "https://comparty.by/news/programma-kandidata-v-prezidenty-respubliki-belarus-sergeya-aleksandrovicha-syrankov/"]] },
 
     { id: "ldpb", born: {"y": 1994, "gov": "never", "u": "https://interfax.com/newsroom/top-stories/17594/"}, name: "Liberal Democratic Party", full: "Либерально-демократическая партия Беларуси (ЛДПБ)", leader: "Oleg Gaidukevich (chairman)",
       seats: L3("4 of 110 seats (2024)", "4 sièges sur 110 (2024)", "4 de 110 escaños (2024)"),
@@ -429,7 +429,7 @@ BAROTICO.add("belarus", {
         n: L3("We found no published accounts. The party is one of the four that passed the 2023 re-registration.",
               "Nous n'avons trouvé aucun compte publié. Le parti est l'un des quatre qui ont passé le réenregistrement de 2023.",
               "No encontramos cuentas publicadas. El partido es uno de los cuatro que superaron la reinscripción de 2023.") },
-      prog: [] },
+      prog: [["2025", "https://ldpb.by/ru/programma-kandidata/"]] },
 
     { id: "demforces", born: {"y": 2020, "m": 8, "gov": "never", "u": "https://www.rferl.org/amp/30802198.html"}, name: "Democratic forces (in exile)", full: "Офіс Святланы Ціханоўскай, Аб'яднаны пераходны кабінет, Каардынацыйная рада (Tsikhanouskaya's office, United Transitional Cabinet, Coordination Council)", leader: "Sviatlana Tsikhanouskaya ('national leader' under a 2024 protocol)",
       seats: L3("0 of 110 seats: not a registered party, cannot run in Belarus; Coordination Council of 80 seats elected online in May 2026", "0 siège sur 110 : pas un parti enregistré, ne peut pas se présenter en Biélorussie ; Conseil de coordination de 80 sièges élu en ligne en mai 2026", "0 de 110 escaños: no es un partido inscrito y no puede presentarse en Bielorrusia; Consejo de Coordinación de 80 escaños elegido en línea en mayo de 2026"),
@@ -493,7 +493,7 @@ BAROTICO.add("belarus", {
         n: L3("We found no consolidated published accounts for the office, the Transitional Cabinet or the Coordination Council. They operate from exile; RSF notes that independent Belarusian structures abroad rely mainly on external grants.",
               "Nous n'avons trouvé aucun compte consolidé publié pour le bureau, le Cabinet de transition ou le Conseil de coordination. Ils opèrent depuis l'exil ; RSF note que les structures biélorusses indépendantes à l'étranger dépendent surtout de subventions extérieures.",
               "No encontramos cuentas consolidadas publicadas de la oficina, el Gabinete de Transición o el Consejo de Coordinación. Operan desde el exilio; RSF señala que las estructuras bielorrusas independientes en el extranjero dependen sobre todo de subvenciones externas.") },
-      prog: [] }
+      prog: [["2023", "https://tsikhanouskaya.org/strategiya_perehoda_nb_ru.pdf"]] }
   ],
 
   media: {
