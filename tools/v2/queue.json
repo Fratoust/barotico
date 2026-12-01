@@ -814,11 +814,14 @@
   {
    "slug": "serbia",
    "key": "serbia",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-01T08:45Z",
-   "by": "tâche planifiée (session_01K5LCGrbv9gohNpLEisnKyP)"
+   "by": "tâche planifiée (session_01K5LCGrbv9gohNpLEisnKyP)",
+   "done": "2026-12-01T08:53Z",
+   "date": "2026-12-01",
+   "result": "prog : 0 lien ajouté (SNS : site sns.org.rs refusant la lecture automatique, programme « Bela knjiga » non vérifiable) ; 10 propositions : studenti, 1 parti sur 2 (SNS sans bloc : six adresses officielles en échec)"
   },
   {
    "slug": "new-zealand",
