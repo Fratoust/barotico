@@ -826,8 +826,11 @@
   {
    "slug": "new-zealand",
    "key": "newzealand",
-   "status": "prog",
-   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+   "status": "doing",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-01T09:44Z",
+   "by": "tâche planifiée (session_01K5LCGqPz2A)"
   },
   {
    "slug": "belarus",
