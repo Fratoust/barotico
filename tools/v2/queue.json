@@ -893,11 +893,14 @@
   {
    "slug": "senegal",
    "key": "senegal",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-01T15:45Z",
-   "by": "tâche planifiée (session_01K5LCGpUZ)"
+   "by": "tâche planifiée (session_01K5LCGpUZ)",
+   "done": "2026-12-01T16:05Z",
+   "date": "2026-12-01",
+   "result": "prog : 0 lien ajouté (4 partis) ; 10 propositions : 0 parti sur 4. Aucun programme sur un site officiel : pastef.org illisible (accès refusé à la lecture automatique), « Le Projet » (programme présidentiel 2024 de Diomaye Faye) seulement en copies tierces (IPAR, vie-publique.sn, au-senegal.com) ; Takku Wallu, Jamm ak Njariñ et Sàmm Sa Kaddu : aucun programme des législatives 2024 publié trouvé. Décision demandée (copies tierces comme pour l'Indonésie ?)"
   },
   {
    "slug": "benin",
