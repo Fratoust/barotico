@@ -634,7 +634,7 @@ BAROTICO.add("newzealand", {
         n: L3("Declared donations of $1.36m in 2025, including $204,999 from one donor. Returns cover donations only; no breakdown of total income by source is published.",
               "Dons déclarés de 1,36 M$ en 2025, dont 204 999 $ d'un seul donateur. Les déclarations ne portent que sur les dons ; aucune répartition des recettes totales n'est publiée.",
               "Donaciones declaradas de 1,36 M$ en 2025, incluidos 204.999 $ de un solo donante. Las declaraciones solo cubren donaciones; no se publica desglose de los ingresos totales.") },
-      prog: [] },
+      prog: [["2023", "https://nzfirst.nationbuilder.com/2023_policies"]] },
 
     { id: "top", name: "Opportunity", full: "The Opportunity Party (formerly The Opportunities Party, TOP)", leader: "Qiulae Wong (deputy: Daniel Eb)",
       born: { y: 2016, old: "The Opportunities Party (TOP)", re: 2025, gov: "never", u: "https://www.newstalkzb.co.nz/news/politics/the-opportunities-party-launches-new-leader-qiulae-wong-and-policies-for-2026-election" },

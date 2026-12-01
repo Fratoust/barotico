@@ -826,11 +826,13 @@
   {
    "slug": "new-zealand",
    "key": "newzealand",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-01T09:44Z",
-   "by": "tâche planifiée (session_01K5LCGqPz2A)"
+   "by": "tâche planifiée (session_01K5LCGqPz2A)",
+   "done": "2026-12-01T09:57Z",
+   "result": "prog : 1 lien (NZ First, programme 2023, aucun programme complet 2026 trouvé) ; 10 propositions : 6 partis sur 7 (national, labour, greens, act, nzfirst, top) ; sans bloc : tpm (pas de programme unique, pages thématiques non datées, page d'accueil illisible)"
   },
   {
    "slug": "belarus",
