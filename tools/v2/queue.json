@@ -807,9 +807,9 @@
    "kind": "prog",
    "since": "2026-12-01T07:43Z",
    "by": "tâche planifiée (session_01K5LCGnmT2X)",
-   "done": "2026-12-01T08:25Z",
+   "done": "2026-12-01T10:15Z",
    "date": "2026-12-01",
-   "result": "prog : 0 lien, 10 propositions : 0 parti sur 9. Aucun parti ne publie de programme propre pour les législatives de 2024 (aucun trouvé) ; seules sources : les visi-misi communes des 3 candidatures présidentielles déposées à la KPU, dont le site infopemilu.kpu.go.id refuse la lecture automatique (robots.txt illisible) ; le site de campagne visimisiganjarmahfud.id demande une autorisation manuelle ; copies sur tirto.id et medcom.id (médias) non retenues. Décision demandée à François."
+   "result": "Décision de François (01/12) : plateformes présidentielles communes de 2024 utilisées comme programme de chaque parti de la candidature, avec avertissement (champ warn), copie la plus accessible. prog : 7 liens sur 9 partis (Medcom pour Prabowo–Gibran, Tirto pour Anies–Muhaimin) ; 10 propositions : 7 partis sur 9 ; PDI-P et PPP sans bloc (aucune copie lisible du programme Ganjar–Mahfud : site de campagne, KPU, Google Drive et Medcom en échec)."
   },
   {
    "slug": "serbia",

@@ -1588,3 +1588,4 @@ footer.v2foot .v2sup{margin:0}
 .v2prop .src-a{white-space:normal;overflow-wrap:anywhere}
 .v2prop{min-width:0;overflow-wrap:anywhere}
 .v2prop>p.v2prop-n{margin-top:20px;padding-top:14px;border-top:1px solid var(--line)}
+.v2prop-warn{margin:8px 0 0!important;padding:8px 10px;border-left:3px solid var(--warn);background:color-mix(in srgb,var(--warn) 10%,transparent);border-radius:0 8px 8px 0;color:var(--ink)!important}
