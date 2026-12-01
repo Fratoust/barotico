@@ -802,11 +802,14 @@
   {
    "slug": "indonesia",
    "key": "indonesia",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-01T07:43Z",
-   "by": "tâche planifiée (session_01K5LCGnmT2X)"
+   "by": "tâche planifiée (session_01K5LCGnmT2X)",
+   "done": "2026-12-01T08:25Z",
+   "date": "2026-12-01",
+   "result": "prog : 0 lien, 10 propositions : 0 parti sur 9. Aucun parti ne publie de programme propre pour les législatives de 2024 (aucun trouvé) ; seules sources : les visi-misi communes des 3 candidatures présidentielles déposées à la KPU, dont le site infopemilu.kpu.go.id refuse la lecture automatique (robots.txt illisible) ; le site de campagne visimisiganjarmahfud.id demande une autorisation manuelle ; copies sur tirto.id et medcom.id (médias) non retenues. Décision demandée à François."
   },
   {
    "slug": "serbia",
