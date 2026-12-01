@@ -295,7 +295,7 @@ BAROTICO.add("azerbaijan", {
         n: L3("The latest statement we could open (2018) shows total income of 9.4 million manat, including 1.37 million of 'other income', with no published split between public funding, dues and donations. The Venice Commission asked that public funding depend more on votes than on seats.",
               "Le dernier état financier que nous avons pu ouvrir (2018) affiche 9,4 millions de manats de recettes, dont 1,37 million d'« autres recettes », sans ventilation publiée entre financement public, cotisations et dons. La Commission de Venise a demandé que le financement public dépende davantage des voix que des sièges.",
               "El último estado financiero que pudimos abrir (2018) muestra 9,4 millones de manat de ingresos, de ellos 1,37 millones de «otros ingresos», sin desglose publicado entre financiación pública, cuotas y donaciones. La Comisión de Venecia pidió que la financiación pública dependa más de los votos que de los escaños.") },
-      prog: [] },
+      prog: [["1999", "https://www.yap.org.az/az/view/pages/9"]] },
 
     { id: "real", born: {"y": 2018, "m": 4, "gov": "never", "u": "https://jam-news.net/az/?p=8157"}, name: "REAL", full: "Respublikaçı Alternativ Partiyası (Republican Alternative Party)", leader: "Political Committee (Ilgar Mammadov stepped down as chairman in September 2024)",
       seats: L3("1 of 125 seats (2024): Erkin Gadirli, re-elected", "1 siège sur 125 (2024) : Erkin Gadirli, réélu", "1 de 125 escaños (2024): Erkin Gadirli, reelegido"),

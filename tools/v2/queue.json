@@ -848,11 +848,13 @@
   {
    "slug": "azerbaijan",
    "key": "azerbaijan",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-01T11:44Z",
-   "by": "tâche planifiée (session_01K5LCGoJrtkwY9s8W8gbx2v)"
+   "by": "tâche planifiée (session_01K5LCGoJrtkwY9s8W8gbx2v)",
+   "done": "2026-12-01T12:20Z",
+   "result": "prog : 1 lien (YAP, programme du parti de 1999) ; 10 propositions : YAP ajouté, 1 parti sur 4 (REAL : site realpartiyasi.org illisible ; Front populaire : aucun site officiel trouvé ; Musavat : site musavat.org.az illisible)"
   },
   {
    "slug": "egypt",
