@@ -859,11 +859,13 @@
   {
    "slug": "egypt",
    "key": "egypt",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-01T12:44Z",
-   "by": "tâche planifiée (session_01K5LCGqKA4SGMP7LZk3QKQJ)"
+   "by": "tâche planifiée (session_01K5LCGqKA4SGMP7LZk3QKQJ)",
+   "done": "2026-12-01T13:10Z",
+   "result": "prog : 2 liens (Adl, programme électoral 2025-2030 ; Réforme et Développement, programme politique non daté, avant 2011) ; 10 propositions : adl, rd (2 partis sur 9) ; sans bloc : mw (site fermé à la lecture automatique), hw, nf, wafd, tagammu, rpp (aucun programme trouvé sur un site officiel), esdp (site officiel : axes généraux sans mesures)"
   },
   {
    "slug": "morocco",
