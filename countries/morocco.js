@@ -261,9 +261,9 @@ BAROTICO.add("morocco", {
             "Inscrivez-vous sur les listes électorales générales (listeselectorales.ma ou auprès de l'autorité locale) lors de la révision annuelle ; pour 2026, la date limite était le 13 juin. Le jour du vote, présentez votre carte nationale d'identité électronique. Les Marocains de l'étranger inscrits votent par procuration : ils désignent un électeur inscrit au Maroc via une plateforme en ligne (elections.ma), ouverte jusqu'à la veille du scrutin.",
             "Inscríbete en las listas electorales generales (listeselectorales.ma o en tu autoridad local) durante la revisión anual; para 2026 el plazo terminó el 13 de junio. El día de la votación lleva tu documento de identidad electrónico. Los marroquíes en el extranjero inscritos votan por poder: designan a un elector inscrito en Marruecos mediante una plataforma en línea (elections.ma), abierta hasta la víspera.") },
 
-  progNote: L3("Programme links are left empty: we could not open the parties' own programme pages. Stated values and pledges come from the programmes as presented to the press in July-September 2026 (Le360, Hespress, Le Matin).",
-               "Les liens vers les programmes sont laissés vides : nous n'avons pas pu ouvrir les pages de programme des partis eux-mêmes. Les valeurs et engagements affichés viennent des programmes présentés à la presse en juillet-septembre 2026 (Le360, Hespress, Le Matin).",
-               "Los enlaces a los programas quedan vacíos: no pudimos abrir las páginas de programa de los propios partidos. Los valores y compromisos vienen de los programas presentados a la prensa en julio-septiembre de 2026 (Le360, Hespress, Le Matin)."),
+  progNote: L3("Programme links point to the parties' own 2026 documents (PAM, RNI, MP, USFP, PPS). For the Istiqlal, the PJD and the UC we could not open an official 2026 programme on the party's site, so no link is given. Stated values and pledges come from the programmes as presented to the press in July-September 2026 (Le360, Hespress, Le Matin).",
+               "Les liens mènent aux documents 2026 des partis eux-mêmes (PAM, RNI, MP, USFP, PPS). Pour l'Istiqlal, le PJD et l'UC, nous n'avons pas pu ouvrir de programme 2026 officiel sur le site du parti : aucun lien n'est donné. Les valeurs et engagements affichés viennent des programmes présentés à la presse en juillet-septembre 2026 (Le360, Hespress, Le Matin).",
+               "Los enlaces llevan a los documentos 2026 de los propios partidos (PAM, RNI, MP, USFP, PPS). Para el Istiqlal, el PJD y la UC no pudimos abrir un programa oficial de 2026 en la web del partido, por lo que no se da enlace. Los valores y compromisos vienen de los programas presentados a la prensa en julio-septiembre de 2026 (Le360, Hespress, Le Matin)."),
 
   parties: [
     /* ---------------- PAM ---------------- */
@@ -334,7 +334,7 @@ BAROTICO.add("morocco", {
       fin: FIN_MA("2023", L3("Declared resources of 14.67 million DH in 2023, according to the Cour des comptes, which does not publish a breakdown by source for each party. Across all parties, public support made up about 58% of resources and dues about 37%.",
                           "Ressources déclarées de 14,67 millions de DH en 2023 selon la Cour des comptes, qui ne publie pas de ventilation par origine pour chaque parti. Pour l'ensemble des partis, le soutien public représentait environ 58 % des ressources et les cotisations environ 37 %.",
                           "Recursos declarados de 14,67 millones de DH en 2023 según el Tribunal de Cuentas, que no publica el desglose por origen de cada partido. Para el conjunto de los partidos, el apoyo público supuso alrededor del 58 % de los recursos y las cuotas un 37 %.")),
-      prog: [] },
+      prog: [["2026 (20 engagements)", "https://pam.ma/en/programme-electoral/"]] },
 
     /* ---------------- RNI ---------------- */
     { id: "rni", born: {"y": 1978, "gov": "lead", "u": "https://maroc.ma/fr/le-maroc/les-partis-politiques-et-syndicats"}, name: "RNI", full: "Rassemblement National des Indépendants (التجمع الوطني للأحرار)", leader: "Mohamed Chaouki (president since February 2026; Aziz Akhannouch head of government 2021-2026)",
@@ -411,7 +411,7 @@ BAROTICO.add("morocco", {
       fin: FIN_MA("2023", L3("Declared resources of 38.69 million DH in 2023, the highest of all parties (Cour des comptes); no breakdown by source per party is published. The RNI also repaid about 12.27 million DH of public funds to the Treasury in 2022-2024, the largest amount.",
                           "Ressources déclarées de 38,69 millions de DH en 2023, les plus élevées de tous les partis (Cour des comptes) ; aucune ventilation par origine n'est publiée par parti. Le RNI a aussi restitué au Trésor environ 12,27 millions de DH de fonds publics en 2022-2024, le montant le plus élevé.",
                           "Recursos declarados de 38,69 millones de DH en 2023, los más altos de todos los partidos (Tribunal de Cuentas); no se publica el desglose por origen de cada partido. El RNI también devolvió al Tesoro unos 12,27 millones de DH de fondos públicos en 2022-2024, la mayor cantidad.")),
-      prog: [] },
+      prog: [["2026-2031 (résumé officiel, version anglaise)", "https://programme.rni.ma/docs/Pocket%20book%20VAng_DEF.pdf"]] },
 
     /* ---------------- Istiqlal ---------------- */
     { id: "istiqlal", born: {"y": 1944, "gov": "lead", "u": "https://maroc.ma/fr/le-maroc/les-partis-politiques-et-syndicats"}, name: "Istiqlal", full: "Parti de l'Istiqlal (حزب الاستقلال)", leader: "Nizar Baraka",
@@ -601,7 +601,7 @@ BAROTICO.add("morocco", {
       fin: FIN_MA("2023", L3("Declared resources of 3.24 million DH in 2023 (Cour des comptes), with no published breakdown by source.",
                           "Ressources déclarées de 3,24 millions de DH en 2023 (Cour des comptes), sans ventilation publiée par origine.",
                           "Recursos declarados de 3,24 millones de DH en 2023 (Tribunal de Cuentas), sin desglose publicado por origen.")),
-      prog: [] },
+      prog: [["2026 (« contrat », 70 mesures)", "https://alharaka.ma/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%D9%8A%D8%A9-2026-%D8%AC%D8%A7-%D8%A7%D9%84%D9%88%D9%82%D8%AA-%D9%84%D8%AA%D8%B9%D8%A7/"]] },
 
     /* ---------------- USFP ---------------- */
     { id: "usfp", born: {"y": 1975, "gov": "lead", "u": "https://maroc.ma/fr/le-maroc/les-partis-politiques-et-syndicats"}, name: "USFP", full: "Union Socialiste des Forces Populaires (الاتحاد الاشتراكي للقوات الشعبية)", leader: "Driss Lachgar",
@@ -667,7 +667,7 @@ BAROTICO.add("morocco", {
       fin: FIN_MA("2023", L3("Declared resources of 6.18 million DH in 2023 (Cour des comptes), with no published breakdown by source.",
                           "Ressources déclarées de 6,18 millions de DH en 2023 (Cour des comptes), sans ventilation publiée par origine.",
                           "Recursos declarados de 6,18 millones de DH en 2023 (Tribunal de Cuentas), sin desglose publicado por origen.")),
-      prog: [] },
+      prog: [["2026 (20 engagements)", "https://www.usfp.ma/fr/les-vingt-engagements-de-lusfp-vision-politique-renouvelee-ambition-reformatrice-reaffirmee/"]] },
 
     /* ---------------- PPS ---------------- */
     { id: "pps", born: {"y": 1974, "gov": "partner", "u": "https://maroc.ma/fr/le-maroc/les-partis-politiques-et-syndicats"}, name: "PPS", full: "Parti du Progrès et du Socialisme (حزب التقدم والاشتراكية)", leader: "Nabil Benabdallah",
@@ -733,7 +733,7 @@ BAROTICO.add("morocco", {
       fin: FIN_MA("2023", L3("Declared resources of 4.80 million DH in 2023 (Cour des comptes), with no published breakdown by source.",
                           "Ressources déclarées de 4,80 millions de DH en 2023 (Cour des comptes), sans ventilation publiée par origine.",
                           "Recursos declarados de 4,80 millones de DH en 2023 (Tribunal de Cuentas), sin desglose publicado por origen.")),
-      prog: [] },
+      prog: [["2026 (programme 2027-2031)", "https://pps.ma/fr/wp-content/uploads/2026/09/Programme-Complet-Francais.pdf"]] },
 
     /* ---------------- UC ---------------- */
     { id: "uc", born: {"y": 1983, "gov": "lead", "u": "https://aujourdhui.ma/politique/partis-politiques-luc-du-liberalisme-au-socio-liberalisme-94653"}, name: "UC", full: "Union Constitutionnelle (الاتحاد الدستوري)", leader: "Mohamed Joudar",

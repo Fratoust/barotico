@@ -870,11 +870,14 @@
   {
    "slug": "morocco",
    "key": "morocco",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-01T13:45Z",
-   "by": "tâche planifiée (session_01K5LCGnfaYhZy6G6riAkWoq)"
+   "by": "tâche planifiée (session_01K5LCGnfaYhZy6G6riAkWoq)",
+   "done": "2026-12-01T13:56Z",
+   "date": "2026-12-01",
+   "result": "prog : 5 liens (PAM, RNI, MP, USFP, PPS) ; 10 propositions : pam, rni, mp, usfp (4 partis sur 8) ; sans bloc : istiqlal (programme 2026 introuvable sur istiqlal.info), pjd (barnamaj2026.pjd.ma illisible, articles partiels), pps (PDF lu en partie, axe IV et suite de l'axe III non lus), uc (aucune source du parti)"
   },
   {
    "slug": "tunisia",
