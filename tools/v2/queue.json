@@ -837,11 +837,13 @@
   {
    "slug": "belarus",
    "key": "belarus",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-01T10:44Z",
-   "by": "tâche planifiée (session_01K5LCGnwXVaRviaSCJHffDm)"
+   "by": "tâche planifiée (session_01K5LCGnwXVaRviaSCJHffDm)",
+   "done": "2026-12-01T11:40Z",
+   "result": "prog : 5 liens sur 5 partis (Belaïa Rous 2026, RPTS 2025, KPB 2025, LDPB 2025, forces démocratiques 2023) ; 10 propositions : 4 fiches sur 5 (belayarus, kpb, ldpb, demforces) ; rpts sans bloc (page du programme rendue en JavaScript, PDF du ministère de la Justice fermé à la lecture automatique)"
   },
   {
    "slug": "azerbaijan",
