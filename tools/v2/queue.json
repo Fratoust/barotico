@@ -814,8 +814,11 @@
   {
    "slug": "serbia",
    "key": "serbia",
-   "status": "prog",
-   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+   "status": "doing",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-01T08:45Z",
+   "by": "tâche planifiée (session_01K5LCGrbv9gohNpLEisnKyP)"
   },
   {
    "slug": "new-zealand",
