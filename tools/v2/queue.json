@@ -790,11 +790,14 @@
   {
    "slug": "colombia",
    "key": "colombia",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-01T06:45Z",
-   "by": "tâche planifiée (session_01K5LCGnfMAMaWDV6yjUzoAw)"
+   "by": "tâche planifiée (session_01K5LCGnfMAMaWDV6yjUzoAw)",
+   "done": "2026-12-01T06:58Z",
+   "date": "2026-12-01",
+   "result": "prog : 2 liens (CD : programme de Paloma Valencia ; Alianza Verde : accord programmatique avec la campagne Cepeda) ; 10 propositions : cd, verde, 2 partis sur 9 ; sans bloc : pacto (programme Cepeda seulement sur des sites tiers), liberal et conservador (pas de programme propre, ralliés à Paloma Valencia), lau (dépliant de valeurs), cambio (plateforme = objectifs statutaires), ahora (pas de programme de la coalition ; plan Galán « confidentiel » de Nuevo Liberalismo), salvacion (pas de programme 2026)"
   },
   {
    "slug": "indonesia",

@@ -279,7 +279,7 @@ BAROTICO.add("colombia", {
         n: L3("No party breakdown is published. Across all Congress campaigns, 53% of reported income was own or family money and 38.5% private contributions; Centro Democrático's Senate list was among the three that reported most.",
               "Aucune répartition par parti n'est publiée. Pour l'ensemble des campagnes au Congrès, 53 % des recettes déclarées venaient des candidats ou de leur famille et 38,5 % de dons privés ; la liste du Centro Democrático au Sénat était parmi les trois qui avaient le plus déclaré.",
               "No se publica desglose por partido. En el conjunto de campañas al Congreso, el 53 % de los ingresos reportados fueron recursos propios o familiares y el 38,5 % aportes de particulares; la lista del Centro Democrático al Senado estaba entre las tres que más reportaban.") },
-      prog: [] },
+      prog: [["2026 · Programa de gobierno de Paloma Valencia y Juan Daniel Oviedo (111 puntos)", "https://palomapresidente.com.co/images/documentos/Programa%20Integrado%20de%20Gobierno.pdf"]] },
 
     { id: "liberal", born: {"y":1848,"gov":"lead","u":"https://encolombia.com/educacion-cultura/historia-colombia/partidos-politicos-en-colombia/"}, name: "Partido Liberal", full: "Partido Liberal Colombiano", leader: "César Gaviria (director)",
       seats: L3("13 of 103 senators and about 24 of 183 representatives (2026)", "13 sénateurs sur 103 et environ 24 représentants sur 183 (2026)", "13 de 103 senadores y unos 24 de 183 representantes (2026)"),
@@ -536,7 +536,7 @@ BAROTICO.add("colombia", {
         n: L3("No party breakdown is published. Across all Congress campaigns, 53% of reported income was own or family money and 38.5% private contributions; only a third of candidates had reported by March 2026.",
               "Aucune répartition par parti n'est publiée. Pour l'ensemble des campagnes au Congrès, 53 % des recettes déclarées venaient des candidats ou de leur famille et 38,5 % de dons privés ; seul un tiers des candidats avait déclaré en mars 2026.",
               "No se publica desglose por partido. En el conjunto de campañas al Congreso, el 53 % de los ingresos reportados fueron recursos propios o familiares y el 38,5 % aportes de particulares; solo un tercio de los candidatos había reportado en marzo de 2026.") },
-      prog: [] },
+      prog: [["2026 · Acuerdo programático con la campaña de Iván Cepeda y Aida Quilcué (coalición)", "https://alianzaverde.org.co/media/attachments/2026/04/24/acuerdo-programatico---version-final-1.pdf"]] },
 
     { id: "cambio", born: {"y":1997,"gov":"partner","u":"https://encolombia.com/educacion-cultura/historia-colombia/partidos-politicos-en-colombia/"}, name: "Cambio Radical", full: "Partido Cambio Radical (Cambio Radical–ALMA list in the Senate)", leader: "Enrique Vargas Lleras and Fuad Char (interim co-presidents)",
       seats: L3("7 of 103 senators and 12 of 183 representatives (2026)", "7 sénateurs sur 103 et 12 représentants sur 183 (2026)", "7 de 103 senadores y 12 de 183 representantes (2026)"),
