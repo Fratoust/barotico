@@ -790,8 +790,11 @@
   {
    "slug": "colombia",
    "key": "colombia",
-   "status": "prog",
-   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+   "status": "doing",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-01T06:45Z",
+   "by": "tâche planifiée (session_01K5LCGnfMAMaWDV6yjUzoAw)"
   },
   {
    "slug": "indonesia",
