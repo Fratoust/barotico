@@ -290,7 +290,7 @@ BAROTICO.add("benin", {
             "No hay un trámite de inscripción aparte: el censo electoral sale del registro de población de la ANIP (RAVIP). Comprueba que tus datos y tu número de teléfono están al día en la ANIP (ayuntamiento, eservices.anip.bj, la app ANIP BJ o USSD 1511#) y lleva tu documento nacional de identidad («carte c'est moi») el día de la votación. También hay mesas para la diáspora. La próxima votación nacional se espera en 2033, y el órgano que la organizará aún está por crear.") },
 
   progNote: L3("Party programme links are left empty: we did not open the parties' own programme pages, except a Bloc républicain message used for its stated values. Stated values come from campaign launches and statements reported by the Beninese press.",
-               "Les liens vers les programmes des partis sont laissés vides : nous n'avons pas ouvert les pages de programme des partis eux-mêmes, sauf un message du Bloc républicain utilisé pour ses valeurs. Les valeurs affichées viennent des lancements de campagne et déclarations rapportés par la presse béninoise.",
+               "Liens vers les programmes : le programme de législature 2026 du Bloc républicain (site du parti) et le projet de société 2026-2033 du ticket Wadagni-Talata, soutenu par l'UP-R et le Bloc républicain (site de campagne ; l'UP-R ne publie pas de programme propre). Pour Les Démocrates et les FCBE, aucun programme n'a été trouvé sur un site officiel du parti : pas de lien. Les valeurs affichées viennent des lancements de campagne et déclarations rapportés par la presse béninoise.",
                "Los enlaces a los programas de los partidos quedan vacíos: no abrimos las páginas de programa de los propios partidos, salvo un mensaje del Bloc républicain usado para sus valores. Los valores declarados proceden de presentaciones de campaña y declaraciones recogidas por la prensa beninesa."),
 
   parties: [
@@ -374,7 +374,7 @@ BAROTICO.add("benin", {
       fin: FIN_BJ(L3("No audited breakdown of the party's income found. Under the Charter of political parties, the state paid the UPR 697.4 million FCFA in public funding in December 2023, the largest share of the 1.5 billion distributed to four parties.",
                      "Aucune ventilation auditée des recettes du parti trouvée. En vertu de la Charte des partis politiques, l'État a versé à l'UPR 697,4 millions de FCFA de financement public en décembre 2023, la plus grosse part des 1,5 milliard répartis entre quatre partis.",
                      "No se encontró ningún desglose auditado de los ingresos del partido. En virtud de la Carta de los partidos políticos, el Estado pagó a la UPR 697,4 millones de FCFA de financiación pública en diciembre de 2023, la mayor parte de los 1.500 millones repartidos entre cuatro partidos.")),
-      prog: [] },
+      prog: [["2026-2033 (programme commun du ticket Wadagni-Talata, soutenu par l’UP-R et le BR)", "https://wadagni.bj/projet"]] },
 
     /* ---------------- BLOC RÉPUBLICAIN ---------------- */
     { id: "br", born: { y: 2018, m: 12, gov: "partner", u: U.brNe }, name: "Bloc républicain", full: "Bloc républicain (BR)", leader: "Abdoulaye Bio Tchané (party president)",
@@ -443,7 +443,7 @@ BAROTICO.add("benin", {
       fin: FIN_BJ(L3("No audited breakdown of the party's income found. The state paid the BR 519.1 million FCFA in public funding in December 2023 under the Charter of political parties.",
                      "Aucune ventilation auditée des recettes du parti trouvée. L'État a versé au BR 519,1 millions de FCFA de financement public en décembre 2023 au titre de la Charte des partis politiques.",
                      "No se encontró ningún desglose auditado de los ingresos del partido. El Estado pagó al BR 519,1 millones de FCFA de financiación pública en diciembre de 2023 en virtud de la Carta de los partidos políticos.")),
-      prog: [] },
+      prog: [["2026-2033 (programme de législature)", "https://www.blocrepublicain.co/storage/2026/01/PROGRAMME-DE-LEGISLATURE.pdf"], ["2026-2033 (programme commun du ticket Wadagni-Talata, soutenu par l’UP-R et le BR)", "https://wadagni.bj/projet"]] },
 
     /* ---------------- LES DÉMOCRATES ---------------- */
     { id: "ld", born: { y: 2020, gov: "never", u: U.ldNe }, name: "Les Démocrates", full: "Les Démocrates (LD)", leader: "Nourénou Atchadé (president since March 2026, confirmed by the October 2026 congress)",

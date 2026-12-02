@@ -905,11 +905,13 @@
   {
    "slug": "benin",
    "key": "benin",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-02T06:45Z",
-   "by": "tâche planifiée (session_01K5LCGrAsWyVhhKbe6xSwWC)"
+   "by": "tâche planifiée (session_01K5LCGrAsWyVhhKbe6xSwWC)",
+   "done": "2026-12-02T06:57Z",
+   "result": "prog : 3 liens sur 2 partis (UP-R : projet de société du ticket Wadagni-Talata ; BR : programme de législature 2026 + même projet commun) ; 10 propositions : upr, br (2 partis sur 4) ; sans bloc : ld et fcbe (aucun programme sur un site officiel du parti, seulement des copies de presse)"
   },
   {
    "slug": "dr-congo",
