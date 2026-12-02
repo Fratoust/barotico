@@ -950,8 +950,11 @@
   {
    "slug": "vietnam",
    "key": "vietnam",
-   "status": "prog",
-   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+   "status": "doing",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-02T10:44Z",
+   "by": "tâche planifiée (session_01K5LCGqsgtv4kvYSmav8ffK)"
   },
   {
    "slug": "venezuela",
