@@ -1,1 +1,961 @@
-{"note": "Phase 2 V2: one country per run (10 runs per weekday, hourly). A run claims the first country with status \"todo\" (sets \"doing\" and pushes at once), works on preview-v2 only, then sets \"done\" and the date. A \"doing\" older than 3 hours can be taken again. Entries with status \"prog\" are countries already published that only need their party programme links filled (step 4b); a run takes them like \"todo\" entries, in queue order, and sets \"done\" afterwards.", "queue": [{"slug": "spain", "key": "espagne", "status": "done", "note": "Mise à jour après les élections du 29/11 (demande de François, 30/11) : rapport claude/veille/2026-11-30-election-espagne.md", "skip_history": "Passages du 2026-11-30 (08:23Z, 08:40Z, 08:45Z, 09:45Z, 10:45Z, 11:45Z, 12:45Z, puis 13:45Z) : élections générales du 29/11/2026, décompte provisoire seulement (l'escrutinio general des juntas electorales n'a pas encore eu lieu) ; la règle de la tâche planifiée impose d'attendre les résultats officiels. Une consigne de mise à jour (demande de François) est arrivée par un lancement manuel, comme données jointes : elle ne peut pas remplacer la consigne enregistrée de la tâche. Pour lever le report : faire la mise à jour dans une conversation suivie, ou modifier le texte de la tâche planifiée.", "force": true, "instructions": "Décision de François (30/11) : mettre à jour la fiche Espagne MAINTENANT avec les résultats provisoires (99,99 %), sans attendre l'escrutinio general. Point de départ : claude/veille/2026-11-30-election-espagne.md et la ligne Espagne de claude/veille/a-appliquer.md. A. Données (main.js C.espagne ; parties.js PARTIES.espagne) : propositions 1, 2, 3 et 6 du rapport : en-tête du scrutin (tenu ; prochaine échéance au plus tard en 2030, approx) ; gouvernement (Sánchez en fonctions jusqu'à l'investiture ; PP 134 sièges dont UPN-PP 2 ; PP + Vox 186 sur 350, majorité absolue 176 ; Cortes constituées le 23/12/2026 à 10 h ; investiture sans date) ; sièges de chaque parti ; participation 79,52 % « provisoire, électeurs résidents » ; calendrier et « à surveiller » sans entrées échues. Confirme si possible par une source officielle, EFE, Europa Press ou RTVE ; sinon garde la presse du rapport avec la mention « résultats provisoires » et la source. B. Choix par défaut à signaler : la fiche sumar garde son id mais s'intitule « Frente Amplio (Sumar, IU, Más Madrid, Comuns) » (13 sièges, 6,74 %) ; Podemos reste présenté jusqu'au 23/12 avec 0 siège et la phrase « Plus représenté au Congreso depuis le scrutin du 29/11/2026 » ; pas de nouvelle fiche (Adelante Andalucía 4, BNG 3, Coalición Canaria 2 : décision à prendre). C. Étape 4 normale : V2C espagne (plain, qa, crit_h/crit_p/crit_n cohérents avec B, vsrc), V2CRIT et V2SUM pour chaque parti, à jour du 29/11 ; ne touche pas à V2PROP.espagne. D. Contrôles, push preview-v2, compte rendu claude/v2-phase2/2026-11-30-spain.md (chiffres et sources, décisions demandées), et marque les propositions appliquées dans claude/veille/a-appliquer.md.", "kind": "todo", "since": "2026-11-30T14:14Z", "by": "tâche planifiée (session_01K5LCGqmogvoTL1XHvw33V1)", "done": "2026-11-30T15:05Z", "date": "2026-11-30", "result": "Mise à jour post-électorale (résultats provisoires 99,99 %) : en-tête, gouvernement, sièges, À surveiller, participation ; fiche sumar intitulée Frente Amplio ; Podemos 0 siège ; V2C, V2CRIT et V2SUM espagne (9 partis) ; vsrc absent (sources officielles non lisibles)"}, {"slug": "spain", "key": "espagne", "status": "done", "parties": ["pp", "psoe", "vox", "sumar", "podemos"], "note": "Espagne en priorité (demande de François) : seulement l'étape 4c, seulement pour les partis du champ parties ; le bloc espagne:{} existe déjà dans V2PROP, ajoute les entrées dedans", "kind": "prog", "since": "2026-11-29T09:25Z", "by": "tâche planifiée (session_01K5LCGpoHwx)", "done": "2026-11-29T09:52Z", "result": "10 propositions : pp, psoe, vox ; sans bloc : sumar (Frente Amplio : site et PDF non vérifiables), podemos (PDF officiel inaccessible)"}, {"slug": "spain", "key": "espagne", "status": "done", "parties": ["erc", "junts", "bildu", "pnv"], "note": "Espagne en priorité (demande de François) : seulement l'étape 4c, seulement pour les partis du champ parties ; le bloc espagne:{} existe déjà dans V2PROP, ajoute les entrées dedans", "kind": "prog", "since": "2026-11-29T09:26Z", "by": "tâche planifiée (session_01K5LCGpWHzx)", "done": "2026-11-29T09:42Z", "note2": "10 propositions clés : 4 partis sur 4 (ERC, Junts, EH Bildu, PNV) ; liens de programme 2026 ajoutés pour Junts et EH Bildu (sans lien, le bloc ne s’affichait pas)"}, {"slug": "russia", "key": "russia", "status": "done", "done": "2026-11-26T10:58Z"}, {"slug": "china", "key": "china", "status": "done", "done": "2026-11-26T11:03Z"}, {"slug": "united-states", "key": "usa", "status": "done", "done": "2026-11-26T11:05Z"}, {"slug": "germany", "key": "germany", "status": "done", "since": "2026-11-26T10:55Z", "date": "2026-11-26"}, {"slug": "united-kingdom", "key": "uk", "status": "done", "done": "2026-11-26T11:06Z"}, {"slug": "italy", "key": "italy", "status": "done", "done": "2026-11-26"}, {"slug": "poland", "key": "poland", "status": "done", "done": "2026-11-27T11:50Z", "kind": "prog", "since": "2026-11-27T11:45Z", "by": "session_01K5LCGqu1Xr"}, {"slug": "netherlands", "key": "netherlands", "status": "done", "since": "2026-11-26T11:06Z", "by": "session_01K5LCGpJGCq", "done": "2026-11-26"}, {"slug": "belgium", "key": "belgium", "status": "done", "since": "2026-11-26T11:07Z", "by": "session_01K5LCGnudeB", "done": "2026-11-26T11:14Z"}, {"slug": "switzerland", "key": "switzerland", "status": "done", "since": "2026-11-26T11:10Z", "by": "session_01K5LCGoxRcM", "done": "2026-11-26T11:18Z"}, {"slug": "portugal", "key": "portugal", "status": "done", "since": "2026-11-26T11:09Z", "date": "2026-11-26"}, {"slug": "sweden", "key": "sweden", "status": "done", "done": "2026-11-26T11:15Z"}, {"slug": "austria", "key": "austria", "status": "done", "done": "2026-11-26T11:20Z"}, {"slug": "greece", "key": "greece", "status": "done", "done": "2026-11-26T11:23Z"}, {"slug": "czechia", "key": "czechia", "status": "done", "done": "2026-11-26T11:22Z"}, {"slug": "romania", "key": "romania", "status": "done", "done": "2026-11-26"}, {"slug": "hungary", "key": "hungary", "status": "done", "since": "2026-11-26T11:23Z", "by": "session_01K5LCGoxRcM-2", "done": "2026-11-26T11:27Z"}, {"slug": "ireland", "key": "ireland", "status": "done", "since": "2026-11-26T11:45Z", "by": "session_01K5LCGq2VxG", "done": "2026-11-26T11:50Z"}, {"slug": "ukraine", "key": "ukraine", "status": "done", "since": "2026-11-26T12:35Z", "by": "session_01K5LCGpF6Co", "done": "2026-11-26T12:48Z"}, {"slug": "turkey", "key": "turkey", "status": "done", "since": "2026-11-26T12:36Z", "by": "session_01K5LCGnyQUp", "done": "2026-11-26T12:52Z"}, {"slug": "brazil", "key": "brazil", "status": "done", "since": "2026-11-26T12:37Z", "by": "session_01K5LCGsACNG", "done": "2026-11-26T12:49Z"}, {"slug": "indonesia", "key": "indonesia", "status": "done", "since": "2026-11-26T12:38Z", "by": "session_01K5LCGpShFY", "done": "2026-11-26T13:05Z"}, {"slug": "argentina", "key": "argentina", "status": "done", "since": "2026-11-26T12:36Z", "by": "session_01K5LCGocjBQ", "done": "2026-11-26T12:50Z"}, {"slug": "colombia", "key": "colombia", "status": "done", "since": "2026-11-26T12:36Z", "by": "session_01K5LCGoj7AY", "done": "2026-11-26T12:48Z"}, {"slug": "south-korea", "key": "southkorea", "status": "done", "since": "2026-11-26T12:36Z", "by": "session_01K5LCGrVFZ4", "done": "2026-11-26T12:46Z"}, {"slug": "australia", "key": "australia", "status": "done", "done": "2026-11-26T12:47Z", "since": "2026-11-26T12:36Z", "by": "session_01K5LCGpfGkX"}, {"slug": "south-africa", "key": "southafrica", "status": "done", "since": "2026-11-26T12:39Z", "by": "session_01K5LCGomvaR", "done": "2026-11-26T12:50Z"}, {"slug": "israel", "key": "israel", "status": "done", "since": "2026-11-26T12:36Z", "done": "2026-11-26T12:48Z"}, {"slug": "serbia", "key": "serbia", "status": "done", "kind": "todo", "since": "2026-11-26T12:44Z", "by": "session_01K5LCGqpNUG", "done": "2026-11-26T12:56Z"}, {"slug": "belarus", "key": "belarus", "status": "done", "since": "2026-11-26T12:46Z", "by": "session_01K5LCGpShFY-2", "done": "2026-11-26T12:54Z"}, {"slug": "azerbaijan", "key": "azerbaijan", "status": "done", "since": "2026-11-26T12:49Z", "by": "session_01K5LCGpfGkX", "done": "2026-11-26T12:58Z"}, {"slug": "egypt", "key": "egypt", "status": "done", "since": "2026-11-26T12:49Z", "by": "session_01K5LCGrVFZ4-2", "done": "2026-11-26T13:00Z"}, {"slug": "morocco", "key": "morocco", "status": "done", "since": "2026-11-26T12:52Z", "by": "session_01K5LCGsACNG-2", "done": "2026-11-26T13:04Z"}, {"slug": "tunisia", "key": "tunisia", "status": "done", "since": "2026-11-26T12:53Z", "by": "session_01K5LCGpF6Co-2", "done": "2026-11-26T12:58Z"}, {"slug": "senegal", "key": "senegal", "status": "done", "since": "2026-11-26T12:54Z", "by": "session_01K5LCGoj7AY-2", "done": "2026-11-26T12:59Z"}, {"slug": "benin", "key": "benin", "status": "done", "since": "2026-11-26T12:54Z", "done": "2026-11-26T13:03Z"}, {"slug": "dr-congo", "key": "drcongo", "status": "done", "since": "2026-11-26T12:54Z", "by": "session_01K5LCGocjBQ", "done": "2026-11-26T13:07Z"}, {"slug": "new-zealand", "key": "newzealand", "status": "done", "kind": "todo", "since": "2026-11-27T06:47Z", "by": "session_01K5LCGrG72adPHL", "done": "2026-11-27T06:58Z"}, {"slug": "singapore", "key": "singapore", "status": "done", "since": "2026-11-26T12:55Z", "by": "session_01K5LCGomvaR-2", "done": "2026-11-26T13:05Z"}, {"slug": "thailand", "key": "thailand", "status": "done", "since": "2026-11-26T13:00Z", "by": "session_01K5LCGnyQUp-2", "done": "2026-11-26T13:10Z"}, {"slug": "vietnam", "key": "vietnam", "status": "done", "kind": "todo", "since": "2026-11-26T13:45Z", "by": "session_01K5LCGqzkoF", "done": "2026-11-26T14:10Z"}, {"slug": "venezuela", "key": "venezuela", "status": "done", "kind": "todo", "since": "2026-11-26T14:45Z", "by": "session_01K5LCGnixi5", "done": "2026-11-26T14:59Z"}, {"slug": "north-korea", "key": "northkorea", "status": "done", "kind": "todo", "since": "2026-11-26T15:46Z", "by": "session_01K5LCGp4vH7", "done": "2026-11-26T16:25Z"}, {"slug": "russia", "key": "russia", "status": "done", "kind": "prog", "since": "2026-11-27T07:45Z", "by": "session_01K5LCGoDUC3", "done": "2026-11-27T07:55Z"}, {"slug": "china", "key": "china", "status": "done", "kind": "prog", "since": "2026-11-27T08:45Z", "by": "session_01K5LCGqETn3", "done": "2026-11-27T08:48Z"}, {"slug": "germany", "key": "germany", "status": "done", "kind": "prog", "since": "2026-11-27T09:45Z", "by": "session_01K5LCGraChy", "done": "2026-11-27T09:50Z"}, {"slug": "italy", "key": "italy", "status": "done", "kind": "prog", "since": "2026-11-27T10:45Z", "by": "session_01K5LCGnZd82", "done": "2026-11-27T10:55Z"}, {"slug": "poland", "key": "poland", "status": "done", "kind": "prog", "since": "2026-11-27T11:45Z", "by": "session_01K5LCGqu1Xr", "done": "2026-11-27T11:50Z"}, {"slug": "netherlands", "key": "netherlands", "status": "done", "kind": "prog", "since": "2026-11-27T12:28Z", "by": "session_01K5LCGosfrK", "done": "2026-11-27T13:05Z"}, {"slug": "switzerland", "key": "switzerland", "status": "done", "kind": "prog", "since": "2026-11-27T12:30Z", "by": "session_01K5LCGoJWCq", "done": "2026-11-27T12:47Z"}, {"slug": "portugal", "key": "portugal", "status": "done", "kind": "prog", "since": "2026-11-27T12:31Z", "by": "session_01K5LCGrv6Hr", "done": "2026-11-27T12:38Z"}, {"slug": "austria", "key": "austria", "status": "done", "kind": "prog", "since": "2026-11-27T12:29Z", "by": "session_01K5LCGnWVrW", "done": "2026-11-27T13:15Z"}, {"slug": "greece", "key": "greece", "status": "done", "kind": "prog", "since": "2026-11-27T12:29Z", "by": "session_01K5LCGovjQD", "done": "2026-11-27T12:42Z"}, {"slug": "czechia", "key": "czechia", "status": "done", "kind": "prog", "since": "2026-11-27T12:29Z", "by": "session_01K5LCGrwFqD", "done": "2026-11-27T12:39Z"}, {"slug": "romania", "key": "romania", "status": "done", "kind": "prog", "since": "2026-11-27T12:32Z", "by": "session_01K5LCGrakhh", "done": "2026-11-27T12:45Z"}, {"slug": "hungary", "key": "hungary", "status": "done", "kind": "prog", "since": "2026-11-27T12:29Z", "by": "session_01K5LCGs8F38", "done": "2026-11-27T12:42Z"}, {"slug": "ireland", "key": "ireland", "status": "done", "kind": "prog", "since": "2026-11-27T12:29Z", "by": "session_01K5LCGnfZZt", "done": "2026-11-27T12:43Z"}, {"slug": "united-states", "key": "usa", "status": "done", "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits", "kind": "prog", "since": "2026-11-27T12:29Z", "by": "session_01K5LCGpDkLp", "done": "2026-11-27T12:41Z"}, {"slug": "united-kingdom", "key": "uk", "status": "done", "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits", "kind": "prog", "since": "2026-11-27T12:45Z", "by": "session_01K5LCGoWm1c", "done": "2026-11-27T13:30Z"}, {"slug": "russia", "key": "russia", "status": "done", "note": "10 propositions clés : 5 partis sur 5 (lectures rendues possibles en faisant d’abord apparaître les adresses officielles dans une recherche web)", "kind": "prog", "since": "2026-11-27T14:50Z", "by": "tâche planifiée (passage de 14:45Z)", "done": "2026-11-27T15:25Z"}, {"slug": "china", "key": "china", "status": "done", "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits", "kind": "prog", "since": "2026-11-27T15:46Z", "by": "session_01K5LCGpuZyX", "done": "2026-11-27T16:10Z"}, {"slug": "germany", "key": "germany", "status": "done", "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits — 10 propositions clés : 6 partis sur 7 (BSW : site officiel inaccessible)", "kind": "prog", "since": "2026-11-29T09:18Z", "by": "tâche planifiée (passage du 29/11 09:18Z)", "done": "2026-11-29T09:42Z"}, {"slug": "italy", "key": "italy", "status": "done", "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits ; 29/11 : 10 propositions clés pour 6 partis sur 9 (PD, Azione, IV sans bloc : sources officielles inaccessibles), liens de programme FdI et FI ajoutés", "kind": "prog", "since": "2026-11-29T09:20Z", "by": "tâche planifiée (passage du 29/11 09:20Z, b)", "done": "2026-11-29T09:50Z"}, {"slug": "poland", "key": "poland", "status": "done", "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits ; 29/11 : 10 propositions clés pour 5 partis sur 9 (KO, PSL, Lewica, Konfederacja, Polska 2050)", "kind": "prog", "since": "2026-11-29T09:18Z", "by": "tâche planifiée (session_01K5LCGrVDpB)", "done": "2026-11-29T09:34Z"}, {"slug": "greece", "key": "greece", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c) — passage du 29/11 : 10 propositions clés 5 partis sur 8, 3 liens de programme ajoutés", "kind": "prog", "since": "2026-11-29T09:18Z", "by": "tâche planifiée (session_01K5LCGqGCNh)", "done": "2026-11-29T09:36Z"}, {"slug": "hungary", "key": "hungary", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c) — Tisza ajouté (présentation officielle, PDF inaccessible) ; Fidesz-KDNP sans programme écrit depuis 2010", "kind": "prog", "since": "2026-11-29T09:21Z", "by": "tâche planifiée (passage du 29/11, session K5LCGqTA2U)", "done": "2026-11-29T09:50Z"}, {"slug": "austria", "key": "austria", "status": "done", "note": "10 propositions clés : 5 partis sur 5 (FPÖ d’après la présentation officielle, le PDF de fpoe.at étant fermé à la lecture automatique) ; lien de programme FPÖ ajouté", "kind": "prog", "since": "2026-11-29T09:21Z", "by": "session_01K5LCGoFx24", "done": "2026-11-29T09:55Z"}, {"slug": "romania", "key": "romania", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-29T09:18Z", "by": "tâche planifiée (session_01K5LCGpax4L)", "done": "2026-11-29T09:40Z"}, {"slug": "ireland", "key": "ireland", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-29T09:18Z", "by": "tâche planifiée (session_01K5LCGoYJmo)", "done": "2026-11-29T09:30Z"}, {"slug": "switzerland", "key": "switzerland", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-29T09:19Z", "by": "tâche planifiée (session_01K5LCGrQtsh)", "done": "2026-11-29T09:28Z"}, {"slug": "netherlands", "key": "netherlands", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-29T09:23Z", "by": "tâche planifiée (session_01K5LCGq6ofd)", "date": "2026-11-29", "done": "2026-11-29T09:42Z"}, {"slug": "united-kingdom", "key": "uk", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-29T09:47Z", "by": "tâche planifiée (session_01K5LCGpWHzx, 2e passage)", "done": "2026-11-29T09:53Z", "note2": "10 propositions clés : Reform UK (1 alerte, sortie de la CEDH), Sinn Féin, Verts ajoutés ; 9 partis sur 9"}, {"slug": "czechia", "key": "czechia", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-29T09:56Z", "by": "tâche planifiée (session_01K5LCGpoHwx, 2e passage)", "done": "2026-11-29T09:59Z", "result": "prog : 1 lien (Stačilo!, plateforme non datée) ; 10 propositions : Stačilo! ajouté, 8 partis sur 9 (STAN sans bloc : priorités sans mesure, version détaillée lisible seulement jusqu’au chapitre 3)"}, {"slug": "portugal", "key": "portugal", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-30T06:45Z", "by": "tâche planifiée (session_01K5LCGrGCPg)", "done": "2026-11-30T06:56Z", "result": "prog : 1 lien (Chega, page officielle du programme 2025) ; 10 propositions : Chega ajouté, 7 partis sur 7 (lu dans la copie FNE du PDF, le PDF du parti sur r2.dev n’ayant pas pu être ouvert ; chapitres VIII à X non lus, règle adaptée)"}, {"slug": "belgium", "key": "belgium", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-30T08:23Z", "by": "tâche planifiée (session_01K5LCGs7HEs)", "done": "2026-11-30T08:37Z", "result": "10 propositions : nva, vb, mr, ptb, ecolo ; sans bloc : ps et groen (sites refusant la lecture automatique), engages (programme de 650 pages lisible seulement en partie), vooruit (programme national introuvable par recherche), cdv (page officielle : 8 mesures seulement), anders (plateforme sans mesures concrètes)"}, {"slug": "sweden", "key": "sweden", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-30T08:40Z", "by": "tâche planifiée (session_01K5LCGs7HEs)", "done": "2026-11-30T08:48Z", "result": "10 propositions : 8 partis sur 8 (s, m, sd, v, c, kd, mp, l) ; liens de programme déjà présents"}, {"slug": "ukraine", "key": "ukraine", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-30T08:45Z", "by": "tâche planifiée (session_01K5LCGqRXYM)", "done": "2026-11-30T09:20Z", "result": "prog : 4 liens (Serviteur du peuple, site du parti ; Solidarité européenne, Batkivchtchyna, Holos : programmes 2019 déposés à la CEC) ; 10 propositions : 1 parti sur 8 (sn) ; sans bloc : es, batk, holos (sites officiels inaccessibles, CEC en .doc illisible), zm, pzzm, dovira, vu (pas de programme national)"}, {"slug": "turkey", "key": "turkey", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-30T09:45Z", "by": "tâche planifiée (session_01K5LCGptUW1)", "done": "2026-11-30T10:40Z", "result": "prog : 4 liens (DEM, MHP, CHP, İYİ) ; 10 propositions : chp, dem (2 partis sur 7) ; sans bloc : akp (site refusant la lecture), mhp (PDF officiel illisible), iyi (programme 2023 introuvable sur le site du parti), yeni et yeniyol (aucun programme sur un site officiel trouvé)"}, {"slug": "brazil", "key": "brazil", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-30T10:45Z", "by": "tâche planifiée (session_01K5LCGoDwfn)", "done": "2026-11-30T11:30Z", "result": "prog : 4 liens (PT, PSB : plan de la coalition de Lula ; PL : plan de Flávio Bolsonaro ; PSD : plan de Ronaldo Caiado ; pages officielles du TSE) ; 10 propositions : 0 parti sur 9 (PDF des plans au TSE refusés par le contrôle d'accès de la lecture web, pt.org.br refuse la lecture automatique ; União, PP, Republicanos, MDB, Podemos sans programme 2026)"}, {"slug": "argentina", "key": "argentina", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-30T11:45Z", "by": "tâche planifiée (session_01K5LCGpvGkW)", "done": "2026-11-30T11:53Z", "result": "prog : 1 lien (Provincias Unidas, plateforme 2025 déposée à la Cámara Nacional Electoral) ; 10 propositions : 1 parti sur 6 (pu) ; sans bloc : lla, uxp, pro, ucr, fitu (pas de programme national officiel lisible : dépôts de la CNE refusés à la lecture automatique, plateformes 2025 de LLA et Fuerza Patria introuvables en ligne, textes FIT-U seulement dans le quotidien du PTS)"}, {"slug": "australia", "key": "australia", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-30T12:45Z", "by": "tâche planifiée (session_01K5LCGqxtBn)", "done": "2026-11-30T12:57Z", "result": "prog : 4 liens (ALP, Coalition, Verts, One Nation) ; 10 propositions : coalition, greens, onenation, 3 partis sur 4 (ALP sans bloc : plateforme nationale 2023 de 170 p. sans liste prioritaire, mesures concrètes lisibles seulement dans les chapitres 1-2 dans le budget de lectures ; pages de campagne sans mesures)"}, {"slug": "south-korea", "key": "southkorea", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-30T13:45Z", "by": "tâche planifiée (session_01K5LCGr8U9j)", "done": "2026-11-30T13:56Z", "result": "prog : 2 liens (PD et PPP, politiques déposées à la NEC pour la présidentielle 2025) ; 10 propositions : dp, ppp, reform, 3 partis sur 4 (rkp sans bloc : document officiel de la NEC sans adresse lisible, site du parti introuvable par recherche)"}, {"slug": "south-africa", "key": "southafrica", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-30T14:44Z", "by": "tâche planifiée (session_01K5LCGnrqE2)", "done": "2026-11-30T15:00Z", "result": "prog : 4 liens (ANC, DA, IFP, ActionSA) ; 10 propositions : anc, da, ifp, actionsa, 4 partis sur 8 ; sans bloc : mk, eff, pa, ffplus (aucun programme trouvé sur un site officiel du parti)"}, {"slug": "israel", "key": "israel", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-11-30T15:45Z", "by": "tâche planifiée (session_01K5LCGpiWiU)", "done": "2026-11-30T16:25Z", "result": "prog : 2 liens (Liste commune, Israël Beitenou) ; 10 propositions : yashar, together, jointlist, yisraelbeitenu (4 partis sur 11) ; sans bloc : likud, otzma, utj, shas (aucun programme 2026), democrats (plans chargés en JavaScript, illisibles), raam (site du parti non lisible, copie IDI vide), rzp (page du programme non lisible, pas de programme 2026)"}, {"slug": "colombia", "key": "colombia", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-12-01T06:45Z", "by": "tâche planifiée (session_01K5LCGnfMAMaWDV6yjUzoAw)", "done": "2026-12-01T06:58Z", "date": "2026-12-01", "result": "prog : 2 liens (CD : programme de Paloma Valencia ; Alianza Verde : accord programmatique avec la campagne Cepeda) ; 10 propositions : cd, verde, 2 partis sur 9 ; sans bloc : pacto (programme Cepeda seulement sur des sites tiers), liberal et conservador (pas de programme propre, ralliés à Paloma Valencia), lau (dépliant de valeurs), cambio (plateforme = objectifs statutaires), ahora (pas de programme de la coalition ; plan Galán « confidentiel » de Nuevo Liberalismo), salvacion (pas de programme 2026)"}, {"slug": "indonesia", "key": "indonesia", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-12-01T07:43Z", "by": "tâche planifiée (session_01K5LCGnmT2X)", "done": "2026-12-01T10:15Z", "date": "2026-12-01", "result": "Décision de François (01/12) : plateformes présidentielles communes de 2024 utilisées comme programme de chaque parti de la candidature, avec avertissement (champ warn), copie la plus accessible. prog : 7 liens sur 9 partis (Medcom pour Prabowo–Gibran, Tirto pour Anies–Muhaimin) ; 10 propositions : 7 partis sur 9 ; PDI-P et PPP sans bloc (aucune copie lisible du programme Ganjar–Mahfud : site de campagne, KPU, Google Drive et Medcom en échec)."}, {"slug": "serbia", "key": "serbia", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-12-01T08:45Z", "by": "tâche planifiée (session_01K5LCGrbv9gohNpLEisnKyP)", "done": "2026-12-01T08:53Z", "date": "2026-12-01", "result": "prog : 0 lien ajouté (SNS : site sns.org.rs refusant la lecture automatique, programme « Bela knjiga » non vérifiable) ; 10 propositions : studenti, 1 parti sur 2 (SNS sans bloc : six adresses officielles en échec)"}, {"slug": "new-zealand", "key": "newzealand", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-12-01T09:44Z", "by": "tâche planifiée (session_01K5LCGqPz2A)", "done": "2026-12-01T09:57Z", "result": "prog : 1 lien (NZ First, programme 2023, aucun programme complet 2026 trouvé) ; 10 propositions : 6 partis sur 7 (national, labour, greens, act, nzfirst, top) ; sans bloc : tpm (pas de programme unique, pages thématiques non datées, page d'accueil illisible)"}, {"slug": "belarus", "key": "belarus", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-12-01T10:44Z", "by": "tâche planifiée (session_01K5LCGnwXVaRviaSCJHffDm)", "done": "2026-12-01T10:55Z", "result": "prog : 5 liens sur 5 partis (Belaïa Rous 2026, RPTS 2025, KPB 2025, LDPB 2025, forces démocratiques 2023) ; 10 propositions : 4 fiches sur 5 (belayarus, kpb, ldpb, demforces) ; rpts sans bloc (page du programme rendue en JavaScript, PDF du ministère de la Justice fermé à la lecture automatique)"}, {"slug": "azerbaijan", "key": "azerbaijan", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-12-01T11:44Z", "by": "tâche planifiée (session_01K5LCGoJrtkwY9s8W8gbx2v)", "done": "2026-12-01T11:50Z", "result": "prog : 1 lien (YAP, programme du parti de 1999) ; 10 propositions : YAP ajouté, 1 parti sur 4 (REAL : site realpartiyasi.org illisible ; Front populaire : aucun site officiel trouvé ; Musavat : site musavat.org.az illisible)"}, {"slug": "egypt", "key": "egypt", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-12-01T12:44Z", "by": "tâche planifiée (session_01K5LCGqKA4SGMP7LZk3QKQJ)", "done": "2026-12-01T13:10Z", "result": "prog : 2 liens (Adl, programme électoral 2025-2030 ; Réforme et Développement, programme politique non daté, avant 2011) ; 10 propositions : adl, rd (2 partis sur 9) ; sans bloc : mw (site fermé à la lecture automatique), hw, nf, wafd, tagammu, rpp (aucun programme trouvé sur un site officiel), esdp (site officiel : axes généraux sans mesures)"}, {"slug": "morocco", "key": "morocco", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-12-01T13:45Z", "by": "tâche planifiée (session_01K5LCGnfaYhZy6G6riAkWoq)", "done": "2026-12-01T13:56Z", "date": "2026-12-01", "result": "prog : 5 liens (PAM, RNI, MP, USFP, PPS) ; 10 propositions : pam, rni, mp, usfp (4 partis sur 8) ; sans bloc : istiqlal (programme 2026 introuvable sur istiqlal.info), pjd (barnamaj2026.pjd.ma illisible, articles partiels), pps (PDF lu en partie, axe IV et suite de l'axe III non lus), uc (aucune source du parti)"}, {"slug": "tunisia", "key": "tunisia", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-12-01T14:44Z", "by": "tâche planifiée (session_01K5LCGogm23)", "done": "2026-12-01T15:20Z", "result": "prog : 0 lien ajouté (7 partis) ; 10 propositions : 0 parti sur 7. Attayar : seule une motion économique et sociale (PDF 2026, congrès) lue, sans programme complet, décision demandée ; ennahdha.tn et afektounes.tn illisibles ; PDL, Echaab, FSN : aucun programme publié trouvé ; camp Saïed : pas de parti ni de programme"}, {"slug": "senegal", "key": "senegal", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-12-01T15:45Z", "by": "tâche planifiée (session_01K5LCGpUZ)", "done": "2026-12-01T16:05Z", "date": "2026-12-01", "result": "prog : 0 lien ajouté (4 partis) ; 10 propositions : 0 parti sur 4. Aucun programme sur un site officiel : pastef.org illisible (accès refusé à la lecture automatique), « Le Projet » (programme présidentiel 2024 de Diomaye Faye) seulement en copies tierces (IPAR, vie-publique.sn, au-senegal.com) ; Takku Wallu, Jamm ak Njariñ et Sàmm Sa Kaddu : aucun programme des législatives 2024 publié trouvé. Décision demandée (copies tierces comme pour l'Indonésie ?)"}, {"slug": "benin", "key": "benin", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-12-02T06:45Z", "by": "tâche planifiée (session_01K5LCGrAsWyVhhKbe6xSwWC)", "done": "2026-12-02T06:57Z", "result": "prog : 3 liens sur 2 partis (UP-R : projet de société du ticket Wadagni-Talata ; BR : programme de législature 2026 + même projet commun) ; 10 propositions : upr, br (2 partis sur 4) ; sans bloc : ld et fcbe (aucun programme sur un site officiel du parti, seulement des copies de presse)"}, {"slug": "dr-congo", "key": "drcongo", "status": "done", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-12-02T07:44Z", "by": "tâche planifiée (passage du 02/12 07:44Z)", "done": "2026-12-02T08:20Z", "result": "prog : 1 lien (AFDC-A, projet de société 2010) ; 10 propositions : 1 parti sur 7 (afdca) ; sans bloc : udps, unc, ab, mlc, ensemble, ecide (aucun programme officiel trouvé sur un site de parti ou un dépôt officiel ; programme de campagne de F. Tshisekedi seulement sur un site de presse, inaccessible)"}, {"slug": "singapore", "key": "singapore", "status": "doing", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)", "kind": "prog", "since": "2026-12-02T08:44Z", "by": "tâche planifiée (session_01K5LCGqr89V)"}, {"slug": "thailand", "key": "thailand", "status": "prog", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"}, {"slug": "vietnam", "key": "vietnam", "status": "prog", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"}, {"slug": "venezuela", "key": "venezuela", "status": "prog", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"}, {"slug": "north-korea", "key": "northkorea", "status": "prog", "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"}]}
+{
+ "note": "Phase 2 V2: one country per run (10 runs per weekday, hourly). A run claims the first country with status \"todo\" (sets \"doing\" and pushes at once), works on preview-v2 only, then sets \"done\" and the date. A \"doing\" older than 3 hours can be taken again. Entries with status \"prog\" are countries already published that only need their party programme links filled (step 4b); a run takes them like \"todo\" entries, in queue order, and sets \"done\" afterwards.",
+ "queue": [
+  {
+   "slug": "spain",
+   "key": "espagne",
+   "status": "done",
+   "note": "Mise à jour après les élections du 29/11 (demande de François, 30/11) : rapport claude/veille/2026-11-30-election-espagne.md",
+   "skip_history": "Passages du 2026-11-30 (08:23Z, 08:40Z, 08:45Z, 09:45Z, 10:45Z, 11:45Z, 12:45Z, puis 13:45Z) : élections générales du 29/11/2026, décompte provisoire seulement (l'escrutinio general des juntas electorales n'a pas encore eu lieu) ; la règle de la tâche planifiée impose d'attendre les résultats officiels. Une consigne de mise à jour (demande de François) est arrivée par un lancement manuel, comme données jointes : elle ne peut pas remplacer la consigne enregistrée de la tâche. Pour lever le report : faire la mise à jour dans une conversation suivie, ou modifier le texte de la tâche planifiée.",
+   "force": true,
+   "instructions": "Décision de François (30/11) : mettre à jour la fiche Espagne MAINTENANT avec les résultats provisoires (99,99 %), sans attendre l'escrutinio general. Point de départ : claude/veille/2026-11-30-election-espagne.md et la ligne Espagne de claude/veille/a-appliquer.md. A. Données (main.js C.espagne ; parties.js PARTIES.espagne) : propositions 1, 2, 3 et 6 du rapport : en-tête du scrutin (tenu ; prochaine échéance au plus tard en 2030, approx) ; gouvernement (Sánchez en fonctions jusqu'à l'investiture ; PP 134 sièges dont UPN-PP 2 ; PP + Vox 186 sur 350, majorité absolue 176 ; Cortes constituées le 23/12/2026 à 10 h ; investiture sans date) ; sièges de chaque parti ; participation 79,52 % « provisoire, électeurs résidents » ; calendrier et « à surveiller » sans entrées échues. Confirme si possible par une source officielle, EFE, Europa Press ou RTVE ; sinon garde la presse du rapport avec la mention « résultats provisoires » et la source. B. Choix par défaut à signaler : la fiche sumar garde son id mais s'intitule « Frente Amplio (Sumar, IU, Más Madrid, Comuns) » (13 sièges, 6,74 %) ; Podemos reste présenté jusqu'au 23/12 avec 0 siège et la phrase « Plus représenté au Congreso depuis le scrutin du 29/11/2026 » ; pas de nouvelle fiche (Adelante Andalucía 4, BNG 3, Coalición Canaria 2 : décision à prendre). C. Étape 4 normale : V2C espagne (plain, qa, crit_h/crit_p/crit_n cohérents avec B, vsrc), V2CRIT et V2SUM pour chaque parti, à jour du 29/11 ; ne touche pas à V2PROP.espagne. D. Contrôles, push preview-v2, compte rendu claude/v2-phase2/2026-11-30-spain.md (chiffres et sources, décisions demandées), et marque les propositions appliquées dans claude/veille/a-appliquer.md.",
+   "kind": "todo",
+   "since": "2026-11-30T14:14Z",
+   "by": "tâche planifiée (session_01K5LCGqmogvoTL1XHvw33V1)",
+   "done": "2026-11-30T15:05Z",
+   "date": "2026-11-30",
+   "result": "Mise à jour post-électorale (résultats provisoires 99,99 %) : en-tête, gouvernement, sièges, À surveiller, participation ; fiche sumar intitulée Frente Amplio ; Podemos 0 siège ; V2C, V2CRIT et V2SUM espagne (9 partis) ; vsrc absent (sources officielles non lisibles)"
+  },
+  {
+   "slug": "spain",
+   "key": "espagne",
+   "status": "done",
+   "parties": [
+    "pp",
+    "psoe",
+    "vox",
+    "sumar",
+    "podemos"
+   ],
+   "note": "Espagne en priorité (demande de François) : seulement l'étape 4c, seulement pour les partis du champ parties ; le bloc espagne:{} existe déjà dans V2PROP, ajoute les entrées dedans",
+   "kind": "prog",
+   "since": "2026-11-29T09:25Z",
+   "by": "tâche planifiée (session_01K5LCGpoHwx)",
+   "done": "2026-11-29T09:52Z",
+   "result": "10 propositions : pp, psoe, vox ; sans bloc : sumar (Frente Amplio : site et PDF non vérifiables), podemos (PDF officiel inaccessible)"
+  },
+  {
+   "slug": "spain",
+   "key": "espagne",
+   "status": "done",
+   "parties": [
+    "erc",
+    "junts",
+    "bildu",
+    "pnv"
+   ],
+   "note": "Espagne en priorité (demande de François) : seulement l'étape 4c, seulement pour les partis du champ parties ; le bloc espagne:{} existe déjà dans V2PROP, ajoute les entrées dedans",
+   "kind": "prog",
+   "since": "2026-11-29T09:26Z",
+   "by": "tâche planifiée (session_01K5LCGpWHzx)",
+   "done": "2026-11-29T09:42Z",
+   "note2": "10 propositions clés : 4 partis sur 4 (ERC, Junts, EH Bildu, PNV) ; liens de programme 2026 ajoutés pour Junts et EH Bildu (sans lien, le bloc ne s’affichait pas)"
+  },
+  {
+   "slug": "russia",
+   "key": "russia",
+   "status": "done",
+   "done": "2026-11-26T10:58Z"
+  },
+  {
+   "slug": "china",
+   "key": "china",
+   "status": "done",
+   "done": "2026-11-26T11:03Z"
+  },
+  {
+   "slug": "united-states",
+   "key": "usa",
+   "status": "done",
+   "done": "2026-11-26T11:05Z"
+  },
+  {
+   "slug": "germany",
+   "key": "germany",
+   "status": "done",
+   "since": "2026-11-26T10:55Z",
+   "date": "2026-11-26"
+  },
+  {
+   "slug": "united-kingdom",
+   "key": "uk",
+   "status": "done",
+   "done": "2026-11-26T11:06Z"
+  },
+  {
+   "slug": "italy",
+   "key": "italy",
+   "status": "done",
+   "done": "2026-11-26"
+  },
+  {
+   "slug": "poland",
+   "key": "poland",
+   "status": "done",
+   "done": "2026-11-27T11:50Z",
+   "kind": "prog",
+   "since": "2026-11-27T11:45Z",
+   "by": "session_01K5LCGqu1Xr"
+  },
+  {
+   "slug": "netherlands",
+   "key": "netherlands",
+   "status": "done",
+   "since": "2026-11-26T11:06Z",
+   "by": "session_01K5LCGpJGCq",
+   "done": "2026-11-26"
+  },
+  {
+   "slug": "belgium",
+   "key": "belgium",
+   "status": "done",
+   "since": "2026-11-26T11:07Z",
+   "by": "session_01K5LCGnudeB",
+   "done": "2026-11-26T11:14Z"
+  },
+  {
+   "slug": "switzerland",
+   "key": "switzerland",
+   "status": "done",
+   "since": "2026-11-26T11:10Z",
+   "by": "session_01K5LCGoxRcM",
+   "done": "2026-11-26T11:18Z"
+  },
+  {
+   "slug": "portugal",
+   "key": "portugal",
+   "status": "done",
+   "since": "2026-11-26T11:09Z",
+   "date": "2026-11-26"
+  },
+  {
+   "slug": "sweden",
+   "key": "sweden",
+   "status": "done",
+   "done": "2026-11-26T11:15Z"
+  },
+  {
+   "slug": "austria",
+   "key": "austria",
+   "status": "done",
+   "done": "2026-11-26T11:20Z"
+  },
+  {
+   "slug": "greece",
+   "key": "greece",
+   "status": "done",
+   "done": "2026-11-26T11:23Z"
+  },
+  {
+   "slug": "czechia",
+   "key": "czechia",
+   "status": "done",
+   "done": "2026-11-26T11:22Z"
+  },
+  {
+   "slug": "romania",
+   "key": "romania",
+   "status": "done",
+   "done": "2026-11-26"
+  },
+  {
+   "slug": "hungary",
+   "key": "hungary",
+   "status": "done",
+   "since": "2026-11-26T11:23Z",
+   "by": "session_01K5LCGoxRcM-2",
+   "done": "2026-11-26T11:27Z"
+  },
+  {
+   "slug": "ireland",
+   "key": "ireland",
+   "status": "done",
+   "since": "2026-11-26T11:45Z",
+   "by": "session_01K5LCGq2VxG",
+   "done": "2026-11-26T11:50Z"
+  },
+  {
+   "slug": "ukraine",
+   "key": "ukraine",
+   "status": "done",
+   "since": "2026-11-26T12:35Z",
+   "by": "session_01K5LCGpF6Co",
+   "done": "2026-11-26T12:48Z"
+  },
+  {
+   "slug": "turkey",
+   "key": "turkey",
+   "status": "done",
+   "since": "2026-11-26T12:36Z",
+   "by": "session_01K5LCGnyQUp",
+   "done": "2026-11-26T12:52Z"
+  },
+  {
+   "slug": "brazil",
+   "key": "brazil",
+   "status": "done",
+   "since": "2026-11-26T12:37Z",
+   "by": "session_01K5LCGsACNG",
+   "done": "2026-11-26T12:49Z"
+  },
+  {
+   "slug": "indonesia",
+   "key": "indonesia",
+   "status": "done",
+   "since": "2026-11-26T12:38Z",
+   "by": "session_01K5LCGpShFY",
+   "done": "2026-11-26T13:05Z"
+  },
+  {
+   "slug": "argentina",
+   "key": "argentina",
+   "status": "done",
+   "since": "2026-11-26T12:36Z",
+   "by": "session_01K5LCGocjBQ",
+   "done": "2026-11-26T12:50Z"
+  },
+  {
+   "slug": "colombia",
+   "key": "colombia",
+   "status": "done",
+   "since": "2026-11-26T12:36Z",
+   "by": "session_01K5LCGoj7AY",
+   "done": "2026-11-26T12:48Z"
+  },
+  {
+   "slug": "south-korea",
+   "key": "southkorea",
+   "status": "done",
+   "since": "2026-11-26T12:36Z",
+   "by": "session_01K5LCGrVFZ4",
+   "done": "2026-11-26T12:46Z"
+  },
+  {
+   "slug": "australia",
+   "key": "australia",
+   "status": "done",
+   "done": "2026-11-26T12:47Z",
+   "since": "2026-11-26T12:36Z",
+   "by": "session_01K5LCGpfGkX"
+  },
+  {
+   "slug": "south-africa",
+   "key": "southafrica",
+   "status": "done",
+   "since": "2026-11-26T12:39Z",
+   "by": "session_01K5LCGomvaR",
+   "done": "2026-11-26T12:50Z"
+  },
+  {
+   "slug": "israel",
+   "key": "israel",
+   "status": "done",
+   "since": "2026-11-26T12:36Z",
+   "done": "2026-11-26T12:48Z"
+  },
+  {
+   "slug": "serbia",
+   "key": "serbia",
+   "status": "done",
+   "kind": "todo",
+   "since": "2026-11-26T12:44Z",
+   "by": "session_01K5LCGqpNUG",
+   "done": "2026-11-26T12:56Z"
+  },
+  {
+   "slug": "belarus",
+   "key": "belarus",
+   "status": "done",
+   "since": "2026-11-26T12:46Z",
+   "by": "session_01K5LCGpShFY-2",
+   "done": "2026-11-26T12:54Z"
+  },
+  {
+   "slug": "azerbaijan",
+   "key": "azerbaijan",
+   "status": "done",
+   "since": "2026-11-26T12:49Z",
+   "by": "session_01K5LCGpfGkX",
+   "done": "2026-11-26T12:58Z"
+  },
+  {
+   "slug": "egypt",
+   "key": "egypt",
+   "status": "done",
+   "since": "2026-11-26T12:49Z",
+   "by": "session_01K5LCGrVFZ4-2",
+   "done": "2026-11-26T13:00Z"
+  },
+  {
+   "slug": "morocco",
+   "key": "morocco",
+   "status": "done",
+   "since": "2026-11-26T12:52Z",
+   "by": "session_01K5LCGsACNG-2",
+   "done": "2026-11-26T13:04Z"
+  },
+  {
+   "slug": "tunisia",
+   "key": "tunisia",
+   "status": "done",
+   "since": "2026-11-26T12:53Z",
+   "by": "session_01K5LCGpF6Co-2",
+   "done": "2026-11-26T12:58Z"
+  },
+  {
+   "slug": "senegal",
+   "key": "senegal",
+   "status": "done",
+   "since": "2026-11-26T12:54Z",
+   "by": "session_01K5LCGoj7AY-2",
+   "done": "2026-11-26T12:59Z"
+  },
+  {
+   "slug": "benin",
+   "key": "benin",
+   "status": "done",
+   "since": "2026-11-26T12:54Z",
+   "done": "2026-11-26T13:03Z"
+  },
+  {
+   "slug": "dr-congo",
+   "key": "drcongo",
+   "status": "done",
+   "since": "2026-11-26T12:54Z",
+   "by": "session_01K5LCGocjBQ",
+   "done": "2026-11-26T13:07Z"
+  },
+  {
+   "slug": "new-zealand",
+   "key": "newzealand",
+   "status": "done",
+   "kind": "todo",
+   "since": "2026-11-27T06:47Z",
+   "by": "session_01K5LCGrG72adPHL",
+   "done": "2026-11-27T06:58Z"
+  },
+  {
+   "slug": "singapore",
+   "key": "singapore",
+   "status": "done",
+   "since": "2026-11-26T12:55Z",
+   "by": "session_01K5LCGomvaR-2",
+   "done": "2026-11-26T13:05Z"
+  },
+  {
+   "slug": "thailand",
+   "key": "thailand",
+   "status": "done",
+   "since": "2026-11-26T13:00Z",
+   "by": "session_01K5LCGnyQUp-2",
+   "done": "2026-11-26T13:10Z"
+  },
+  {
+   "slug": "vietnam",
+   "key": "vietnam",
+   "status": "done",
+   "kind": "todo",
+   "since": "2026-11-26T13:45Z",
+   "by": "session_01K5LCGqzkoF",
+   "done": "2026-11-26T14:10Z"
+  },
+  {
+   "slug": "venezuela",
+   "key": "venezuela",
+   "status": "done",
+   "kind": "todo",
+   "since": "2026-11-26T14:45Z",
+   "by": "session_01K5LCGnixi5",
+   "done": "2026-11-26T14:59Z"
+  },
+  {
+   "slug": "north-korea",
+   "key": "northkorea",
+   "status": "done",
+   "kind": "todo",
+   "since": "2026-11-26T15:46Z",
+   "by": "session_01K5LCGp4vH7",
+   "done": "2026-11-26T16:25Z"
+  },
+  {
+   "slug": "russia",
+   "key": "russia",
+   "status": "done",
+   "kind": "prog",
+   "since": "2026-11-27T07:45Z",
+   "by": "session_01K5LCGoDUC3",
+   "done": "2026-11-27T07:55Z"
+  },
+  {
+   "slug": "china",
+   "key": "china",
+   "status": "done",
+   "kind": "prog",
+   "since": "2026-11-27T08:45Z",
+   "by": "session_01K5LCGqETn3",
+   "done": "2026-11-27T08:48Z"
+  },
+  {
+   "slug": "germany",
+   "key": "germany",
+   "status": "done",
+   "kind": "prog",
+   "since": "2026-11-27T09:45Z",
+   "by": "session_01K5LCGraChy",
+   "done": "2026-11-27T09:50Z"
+  },
+  {
+   "slug": "italy",
+   "key": "italy",
+   "status": "done",
+   "kind": "prog",
+   "since": "2026-11-27T10:45Z",
+   "by": "session_01K5LCGnZd82",
+   "done": "2026-11-27T10:55Z"
+  },
+  {
+   "slug": "poland",
+   "key": "poland",
+   "status": "done",
+   "kind": "prog",
+   "since": "2026-11-27T11:45Z",
+   "by": "session_01K5LCGqu1Xr",
+   "done": "2026-11-27T11:50Z"
+  },
+  {
+   "slug": "netherlands",
+   "key": "netherlands",
+   "status": "done",
+   "kind": "prog",
+   "since": "2026-11-27T12:28Z",
+   "by": "session_01K5LCGosfrK",
+   "done": "2026-11-27T13:05Z"
+  },
+  {
+   "slug": "switzerland",
+   "key": "switzerland",
+   "status": "done",
+   "kind": "prog",
+   "since": "2026-11-27T12:30Z",
+   "by": "session_01K5LCGoJWCq",
+   "done": "2026-11-27T12:47Z"
+  },
+  {
+   "slug": "portugal",
+   "key": "portugal",
+   "status": "done",
+   "kind": "prog",
+   "since": "2026-11-27T12:31Z",
+   "by": "session_01K5LCGrv6Hr",
+   "done": "2026-11-27T12:38Z"
+  },
+  {
+   "slug": "austria",
+   "key": "austria",
+   "status": "done",
+   "kind": "prog",
+   "since": "2026-11-27T12:29Z",
+   "by": "session_01K5LCGnWVrW",
+   "done": "2026-11-27T13:15Z"
+  },
+  {
+   "slug": "greece",
+   "key": "greece",
+   "status": "done",
+   "kind": "prog",
+   "since": "2026-11-27T12:29Z",
+   "by": "session_01K5LCGovjQD",
+   "done": "2026-11-27T12:42Z"
+  },
+  {
+   "slug": "czechia",
+   "key": "czechia",
+   "status": "done",
+   "kind": "prog",
+   "since": "2026-11-27T12:29Z",
+   "by": "session_01K5LCGrwFqD",
+   "done": "2026-11-27T12:39Z"
+  },
+  {
+   "slug": "romania",
+   "key": "romania",
+   "status": "done",
+   "kind": "prog",
+   "since": "2026-11-27T12:32Z",
+   "by": "session_01K5LCGrakhh",
+   "done": "2026-11-27T12:45Z"
+  },
+  {
+   "slug": "hungary",
+   "key": "hungary",
+   "status": "done",
+   "kind": "prog",
+   "since": "2026-11-27T12:29Z",
+   "by": "session_01K5LCGs8F38",
+   "done": "2026-11-27T12:42Z"
+  },
+  {
+   "slug": "ireland",
+   "key": "ireland",
+   "status": "done",
+   "kind": "prog",
+   "since": "2026-11-27T12:29Z",
+   "by": "session_01K5LCGnfZZt",
+   "done": "2026-11-27T12:43Z"
+  },
+  {
+   "slug": "united-states",
+   "key": "usa",
+   "status": "done",
+   "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits",
+   "kind": "prog",
+   "since": "2026-11-27T12:29Z",
+   "by": "session_01K5LCGpDkLp",
+   "done": "2026-11-27T12:41Z"
+  },
+  {
+   "slug": "united-kingdom",
+   "key": "uk",
+   "status": "done",
+   "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits",
+   "kind": "prog",
+   "since": "2026-11-27T12:45Z",
+   "by": "session_01K5LCGoWm1c",
+   "done": "2026-11-27T13:30Z"
+  },
+  {
+   "slug": "russia",
+   "key": "russia",
+   "status": "done",
+   "note": "10 propositions clés : 5 partis sur 5 (lectures rendues possibles en faisant d’abord apparaître les adresses officielles dans une recherche web)",
+   "kind": "prog",
+   "since": "2026-11-27T14:50Z",
+   "by": "tâche planifiée (passage de 14:45Z)",
+   "done": "2026-11-27T15:25Z"
+  },
+  {
+   "slug": "china",
+   "key": "china",
+   "status": "done",
+   "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits",
+   "kind": "prog",
+   "since": "2026-11-27T15:46Z",
+   "by": "session_01K5LCGpuZyX",
+   "done": "2026-11-27T16:10Z"
+  },
+  {
+   "slug": "germany",
+   "key": "germany",
+   "status": "done",
+   "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits — 10 propositions clés : 6 partis sur 7 (BSW : site officiel inaccessible)",
+   "kind": "prog",
+   "since": "2026-11-29T09:18Z",
+   "by": "tâche planifiée (passage du 29/11 09:18Z)",
+   "done": "2026-11-29T09:42Z"
+  },
+  {
+   "slug": "italy",
+   "key": "italy",
+   "status": "done",
+   "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits ; 29/11 : 10 propositions clés pour 6 partis sur 9 (PD, Azione, IV sans bloc : sources officielles inaccessibles), liens de programme FdI et FI ajoutés",
+   "kind": "prog",
+   "since": "2026-11-29T09:20Z",
+   "by": "tâche planifiée (passage du 29/11 09:20Z, b)",
+   "done": "2026-11-29T09:50Z"
+  },
+  {
+   "slug": "poland",
+   "key": "poland",
+   "status": "done",
+   "note": "repasse « nouveau modèle » : 10 propositions clés (étape 4c), liens de programme déjà faits ; 29/11 : 10 propositions clés pour 5 partis sur 9 (KO, PSL, Lewica, Konfederacja, Polska 2050)",
+   "kind": "prog",
+   "since": "2026-11-29T09:18Z",
+   "by": "tâche planifiée (session_01K5LCGrVDpB)",
+   "done": "2026-11-29T09:34Z"
+  },
+  {
+   "slug": "greece",
+   "key": "greece",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c) — passage du 29/11 : 10 propositions clés 5 partis sur 8, 3 liens de programme ajoutés",
+   "kind": "prog",
+   "since": "2026-11-29T09:18Z",
+   "by": "tâche planifiée (session_01K5LCGqGCNh)",
+   "done": "2026-11-29T09:36Z"
+  },
+  {
+   "slug": "hungary",
+   "key": "hungary",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c) — Tisza ajouté (présentation officielle, PDF inaccessible) ; Fidesz-KDNP sans programme écrit depuis 2010",
+   "kind": "prog",
+   "since": "2026-11-29T09:21Z",
+   "by": "tâche planifiée (passage du 29/11, session K5LCGqTA2U)",
+   "done": "2026-11-29T09:50Z"
+  },
+  {
+   "slug": "austria",
+   "key": "austria",
+   "status": "done",
+   "note": "10 propositions clés : 5 partis sur 5 (FPÖ d’après la présentation officielle, le PDF de fpoe.at étant fermé à la lecture automatique) ; lien de programme FPÖ ajouté",
+   "kind": "prog",
+   "since": "2026-11-29T09:21Z",
+   "by": "session_01K5LCGoFx24",
+   "done": "2026-11-29T09:55Z"
+  },
+  {
+   "slug": "romania",
+   "key": "romania",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-29T09:18Z",
+   "by": "tâche planifiée (session_01K5LCGpax4L)",
+   "done": "2026-11-29T09:40Z"
+  },
+  {
+   "slug": "ireland",
+   "key": "ireland",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-29T09:18Z",
+   "by": "tâche planifiée (session_01K5LCGoYJmo)",
+   "done": "2026-11-29T09:30Z"
+  },
+  {
+   "slug": "switzerland",
+   "key": "switzerland",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-29T09:19Z",
+   "by": "tâche planifiée (session_01K5LCGrQtsh)",
+   "done": "2026-11-29T09:28Z"
+  },
+  {
+   "slug": "netherlands",
+   "key": "netherlands",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-29T09:23Z",
+   "by": "tâche planifiée (session_01K5LCGq6ofd)",
+   "date": "2026-11-29",
+   "done": "2026-11-29T09:42Z"
+  },
+  {
+   "slug": "united-kingdom",
+   "key": "uk",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-29T09:47Z",
+   "by": "tâche planifiée (session_01K5LCGpWHzx, 2e passage)",
+   "done": "2026-11-29T09:53Z",
+   "note2": "10 propositions clés : Reform UK (1 alerte, sortie de la CEDH), Sinn Féin, Verts ajoutés ; 9 partis sur 9"
+  },
+  {
+   "slug": "czechia",
+   "key": "czechia",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-29T09:56Z",
+   "by": "tâche planifiée (session_01K5LCGpoHwx, 2e passage)",
+   "done": "2026-11-29T09:59Z",
+   "result": "prog : 1 lien (Stačilo!, plateforme non datée) ; 10 propositions : Stačilo! ajouté, 8 partis sur 9 (STAN sans bloc : priorités sans mesure, version détaillée lisible seulement jusqu’au chapitre 3)"
+  },
+  {
+   "slug": "portugal",
+   "key": "portugal",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-30T06:45Z",
+   "by": "tâche planifiée (session_01K5LCGrGCPg)",
+   "done": "2026-11-30T06:56Z",
+   "result": "prog : 1 lien (Chega, page officielle du programme 2025) ; 10 propositions : Chega ajouté, 7 partis sur 7 (lu dans la copie FNE du PDF, le PDF du parti sur r2.dev n’ayant pas pu être ouvert ; chapitres VIII à X non lus, règle adaptée)"
+  },
+  {
+   "slug": "belgium",
+   "key": "belgium",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-30T08:23Z",
+   "by": "tâche planifiée (session_01K5LCGs7HEs)",
+   "done": "2026-11-30T08:37Z",
+   "result": "10 propositions : nva, vb, mr, ptb, ecolo ; sans bloc : ps et groen (sites refusant la lecture automatique), engages (programme de 650 pages lisible seulement en partie), vooruit (programme national introuvable par recherche), cdv (page officielle : 8 mesures seulement), anders (plateforme sans mesures concrètes)"
+  },
+  {
+   "slug": "sweden",
+   "key": "sweden",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-30T08:40Z",
+   "by": "tâche planifiée (session_01K5LCGs7HEs)",
+   "done": "2026-11-30T08:48Z",
+   "result": "10 propositions : 8 partis sur 8 (s, m, sd, v, c, kd, mp, l) ; liens de programme déjà présents"
+  },
+  {
+   "slug": "ukraine",
+   "key": "ukraine",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-30T08:45Z",
+   "by": "tâche planifiée (session_01K5LCGqRXYM)",
+   "done": "2026-11-30T09:20Z",
+   "result": "prog : 4 liens (Serviteur du peuple, site du parti ; Solidarité européenne, Batkivchtchyna, Holos : programmes 2019 déposés à la CEC) ; 10 propositions : 1 parti sur 8 (sn) ; sans bloc : es, batk, holos (sites officiels inaccessibles, CEC en .doc illisible), zm, pzzm, dovira, vu (pas de programme national)"
+  },
+  {
+   "slug": "turkey",
+   "key": "turkey",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-30T09:45Z",
+   "by": "tâche planifiée (session_01K5LCGptUW1)",
+   "done": "2026-11-30T10:40Z",
+   "result": "prog : 4 liens (DEM, MHP, CHP, İYİ) ; 10 propositions : chp, dem (2 partis sur 7) ; sans bloc : akp (site refusant la lecture), mhp (PDF officiel illisible), iyi (programme 2023 introuvable sur le site du parti), yeni et yeniyol (aucun programme sur un site officiel trouvé)"
+  },
+  {
+   "slug": "brazil",
+   "key": "brazil",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-30T10:45Z",
+   "by": "tâche planifiée (session_01K5LCGoDwfn)",
+   "done": "2026-11-30T11:30Z",
+   "result": "prog : 4 liens (PT, PSB : plan de la coalition de Lula ; PL : plan de Flávio Bolsonaro ; PSD : plan de Ronaldo Caiado ; pages officielles du TSE) ; 10 propositions : 0 parti sur 9 (PDF des plans au TSE refusés par le contrôle d'accès de la lecture web, pt.org.br refuse la lecture automatique ; União, PP, Republicanos, MDB, Podemos sans programme 2026)"
+  },
+  {
+   "slug": "argentina",
+   "key": "argentina",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-30T11:45Z",
+   "by": "tâche planifiée (session_01K5LCGpvGkW)",
+   "done": "2026-11-30T11:53Z",
+   "result": "prog : 1 lien (Provincias Unidas, plateforme 2025 déposée à la Cámara Nacional Electoral) ; 10 propositions : 1 parti sur 6 (pu) ; sans bloc : lla, uxp, pro, ucr, fitu (pas de programme national officiel lisible : dépôts de la CNE refusés à la lecture automatique, plateformes 2025 de LLA et Fuerza Patria introuvables en ligne, textes FIT-U seulement dans le quotidien du PTS)"
+  },
+  {
+   "slug": "australia",
+   "key": "australia",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-30T12:45Z",
+   "by": "tâche planifiée (session_01K5LCGqxtBn)",
+   "done": "2026-11-30T12:57Z",
+   "result": "prog : 4 liens (ALP, Coalition, Verts, One Nation) ; 10 propositions : coalition, greens, onenation, 3 partis sur 4 (ALP sans bloc : plateforme nationale 2023 de 170 p. sans liste prioritaire, mesures concrètes lisibles seulement dans les chapitres 1-2 dans le budget de lectures ; pages de campagne sans mesures)"
+  },
+  {
+   "slug": "south-korea",
+   "key": "southkorea",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-30T13:45Z",
+   "by": "tâche planifiée (session_01K5LCGr8U9j)",
+   "done": "2026-11-30T13:56Z",
+   "result": "prog : 2 liens (PD et PPP, politiques déposées à la NEC pour la présidentielle 2025) ; 10 propositions : dp, ppp, reform, 3 partis sur 4 (rkp sans bloc : document officiel de la NEC sans adresse lisible, site du parti introuvable par recherche)"
+  },
+  {
+   "slug": "south-africa",
+   "key": "southafrica",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-30T14:44Z",
+   "by": "tâche planifiée (session_01K5LCGnrqE2)",
+   "done": "2026-11-30T15:00Z",
+   "result": "prog : 4 liens (ANC, DA, IFP, ActionSA) ; 10 propositions : anc, da, ifp, actionsa, 4 partis sur 8 ; sans bloc : mk, eff, pa, ffplus (aucun programme trouvé sur un site officiel du parti)"
+  },
+  {
+   "slug": "israel",
+   "key": "israel",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-11-30T15:45Z",
+   "by": "tâche planifiée (session_01K5LCGpiWiU)",
+   "done": "2026-11-30T16:25Z",
+   "result": "prog : 2 liens (Liste commune, Israël Beitenou) ; 10 propositions : yashar, together, jointlist, yisraelbeitenu (4 partis sur 11) ; sans bloc : likud, otzma, utj, shas (aucun programme 2026), democrats (plans chargés en JavaScript, illisibles), raam (site du parti non lisible, copie IDI vide), rzp (page du programme non lisible, pas de programme 2026)"
+  },
+  {
+   "slug": "colombia",
+   "key": "colombia",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-01T06:45Z",
+   "by": "tâche planifiée (session_01K5LCGnfMAMaWDV6yjUzoAw)",
+   "done": "2026-12-01T06:58Z",
+   "date": "2026-12-01",
+   "result": "prog : 2 liens (CD : programme de Paloma Valencia ; Alianza Verde : accord programmatique avec la campagne Cepeda) ; 10 propositions : cd, verde, 2 partis sur 9 ; sans bloc : pacto (programme Cepeda seulement sur des sites tiers), liberal et conservador (pas de programme propre, ralliés à Paloma Valencia), lau (dépliant de valeurs), cambio (plateforme = objectifs statutaires), ahora (pas de programme de la coalition ; plan Galán « confidentiel » de Nuevo Liberalismo), salvacion (pas de programme 2026)"
+  },
+  {
+   "slug": "indonesia",
+   "key": "indonesia",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-01T07:43Z",
+   "by": "tâche planifiée (session_01K5LCGnmT2X)",
+   "done": "2026-12-01T10:15Z",
+   "date": "2026-12-01",
+   "result": "Décision de François (01/12) : plateformes présidentielles communes de 2024 utilisées comme programme de chaque parti de la candidature, avec avertissement (champ warn), copie la plus accessible. prog : 7 liens sur 9 partis (Medcom pour Prabowo–Gibran, Tirto pour Anies–Muhaimin) ; 10 propositions : 7 partis sur 9 ; PDI-P et PPP sans bloc (aucune copie lisible du programme Ganjar–Mahfud : site de campagne, KPU, Google Drive et Medcom en échec)."
+  },
+  {
+   "slug": "serbia",
+   "key": "serbia",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-01T08:45Z",
+   "by": "tâche planifiée (session_01K5LCGrbv9gohNpLEisnKyP)",
+   "done": "2026-12-01T08:53Z",
+   "date": "2026-12-01",
+   "result": "prog : 0 lien ajouté (SNS : site sns.org.rs refusant la lecture automatique, programme « Bela knjiga » non vérifiable) ; 10 propositions : studenti, 1 parti sur 2 (SNS sans bloc : six adresses officielles en échec)"
+  },
+  {
+   "slug": "new-zealand",
+   "key": "newzealand",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-01T09:44Z",
+   "by": "tâche planifiée (session_01K5LCGqPz2A)",
+   "done": "2026-12-01T09:57Z",
+   "result": "prog : 1 lien (NZ First, programme 2023, aucun programme complet 2026 trouvé) ; 10 propositions : 6 partis sur 7 (national, labour, greens, act, nzfirst, top) ; sans bloc : tpm (pas de programme unique, pages thématiques non datées, page d'accueil illisible)"
+  },
+  {
+   "slug": "belarus",
+   "key": "belarus",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-01T10:44Z",
+   "by": "tâche planifiée (session_01K5LCGnwXVaRviaSCJHffDm)",
+   "done": "2026-12-01T10:55Z",
+   "result": "prog : 5 liens sur 5 partis (Belaïa Rous 2026, RPTS 2025, KPB 2025, LDPB 2025, forces démocratiques 2023) ; 10 propositions : 4 fiches sur 5 (belayarus, kpb, ldpb, demforces) ; rpts sans bloc (page du programme rendue en JavaScript, PDF du ministère de la Justice fermé à la lecture automatique)"
+  },
+  {
+   "slug": "azerbaijan",
+   "key": "azerbaijan",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-01T11:44Z",
+   "by": "tâche planifiée (session_01K5LCGoJrtkwY9s8W8gbx2v)",
+   "done": "2026-12-01T11:50Z",
+   "result": "prog : 1 lien (YAP, programme du parti de 1999) ; 10 propositions : YAP ajouté, 1 parti sur 4 (REAL : site realpartiyasi.org illisible ; Front populaire : aucun site officiel trouvé ; Musavat : site musavat.org.az illisible)"
+  },
+  {
+   "slug": "egypt",
+   "key": "egypt",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-01T12:44Z",
+   "by": "tâche planifiée (session_01K5LCGqKA4SGMP7LZk3QKQJ)",
+   "done": "2026-12-01T13:10Z",
+   "result": "prog : 2 liens (Adl, programme électoral 2025-2030 ; Réforme et Développement, programme politique non daté, avant 2011) ; 10 propositions : adl, rd (2 partis sur 9) ; sans bloc : mw (site fermé à la lecture automatique), hw, nf, wafd, tagammu, rpp (aucun programme trouvé sur un site officiel), esdp (site officiel : axes généraux sans mesures)"
+  },
+  {
+   "slug": "morocco",
+   "key": "morocco",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-01T13:45Z",
+   "by": "tâche planifiée (session_01K5LCGnfaYhZy6G6riAkWoq)",
+   "done": "2026-12-01T13:56Z",
+   "date": "2026-12-01",
+   "result": "prog : 5 liens (PAM, RNI, MP, USFP, PPS) ; 10 propositions : pam, rni, mp, usfp (4 partis sur 8) ; sans bloc : istiqlal (programme 2026 introuvable sur istiqlal.info), pjd (barnamaj2026.pjd.ma illisible, articles partiels), pps (PDF lu en partie, axe IV et suite de l'axe III non lus), uc (aucune source du parti)"
+  },
+  {
+   "slug": "tunisia",
+   "key": "tunisia",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-01T14:44Z",
+   "by": "tâche planifiée (session_01K5LCGogm23)",
+   "done": "2026-12-01T15:20Z",
+   "result": "prog : 0 lien ajouté (7 partis) ; 10 propositions : 0 parti sur 7. Attayar : seule une motion économique et sociale (PDF 2026, congrès) lue, sans programme complet, décision demandée ; ennahdha.tn et afektounes.tn illisibles ; PDL, Echaab, FSN : aucun programme publié trouvé ; camp Saïed : pas de parti ni de programme"
+  },
+  {
+   "slug": "senegal",
+   "key": "senegal",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-01T15:45Z",
+   "by": "tâche planifiée (session_01K5LCGpUZ)",
+   "done": "2026-12-01T16:05Z",
+   "date": "2026-12-01",
+   "result": "prog : 0 lien ajouté (4 partis) ; 10 propositions : 0 parti sur 4. Aucun programme sur un site officiel : pastef.org illisible (accès refusé à la lecture automatique), « Le Projet » (programme présidentiel 2024 de Diomaye Faye) seulement en copies tierces (IPAR, vie-publique.sn, au-senegal.com) ; Takku Wallu, Jamm ak Njariñ et Sàmm Sa Kaddu : aucun programme des législatives 2024 publié trouvé. Décision demandée (copies tierces comme pour l'Indonésie ?)"
+  },
+  {
+   "slug": "benin",
+   "key": "benin",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-02T06:45Z",
+   "by": "tâche planifiée (session_01K5LCGrAsWyVhhKbe6xSwWC)",
+   "done": "2026-12-02T06:57Z",
+   "result": "prog : 3 liens sur 2 partis (UP-R : projet de société du ticket Wadagni-Talata ; BR : programme de législature 2026 + même projet commun) ; 10 propositions : upr, br (2 partis sur 4) ; sans bloc : ld et fcbe (aucun programme sur un site officiel du parti, seulement des copies de presse)"
+  },
+  {
+   "slug": "dr-congo",
+   "key": "drcongo",
+   "status": "done",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-02T07:44Z",
+   "by": "tâche planifiée (passage du 02/12 07:44Z)",
+   "done": "2026-12-02T08:20Z",
+   "result": "prog : 1 lien (AFDC-A, projet de société 2010) ; 10 propositions : 1 parti sur 7 (afdca) ; sans bloc : udps, unc, ab, mlc, ensemble, ecide (aucun programme officiel trouvé sur un site de parti ou un dépôt officiel ; programme de campagne de F. Tshisekedi seulement sur un site de presse, inaccessible)"
+  },
+  {
+   "slug": "singapore",
+   "key": "singapore",
+   "status": "doing",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-02T08:44Z",
+   "by": "tâche planifiée (session_01K5LCGqr89V)"
+  },
+  {
+   "slug": "thailand",
+   "key": "thailand",
+   "status": "prog",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+  },
+  {
+   "slug": "vietnam",
+   "key": "vietnam",
+   "status": "prog",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+  },
+  {
+   "slug": "venezuela",
+   "key": "venezuela",
+   "status": "prog",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+  },
+  {
+   "slug": "north-korea",
+   "key": "northkorea",
+   "status": "prog",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+  }
+ ]
+}
