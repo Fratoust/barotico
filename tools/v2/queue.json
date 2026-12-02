@@ -950,11 +950,14 @@
   {
    "slug": "vietnam",
    "key": "vietnam",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-02T10:44Z",
-   "by": "tâche planifiée (session_01K5LCGqsgtv4kvYSmav8ffK)"
+   "by": "tâche planifiée (session_01K5LCGqsgtv4kvYSmav8ffK)",
+   "done": "2026-12-02T10:53Z",
+   "date": "2026-12-02",
+   "result": "prog : 0 lien ajouté (le seul parti, cpv, avait déjà son lien : résolution du 14e Congrès) ; 10 propositions : cpv ajouté (1 parti sur 1), d'après la résolution du 14e Congrès (6 tâches clés, 3 percées stratégiques, 1er objectif principal), aucune alerte (pas de demw)"
   },
   {
    "slug": "venezuela",
