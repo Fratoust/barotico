@@ -938,11 +938,14 @@
   {
    "slug": "thailand",
    "key": "thailand",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-02T09:44Z",
-   "by": "tâche planifiée (session_01K5LCGqEqc6nfLcyDuXzVwm)"
+   "by": "tâche planifiée (session_01K5LCGqEqc6nfLcyDuXzVwm)",
+   "done": "2026-12-02T10:03Z",
+   "date": "2026-12-02",
+   "result": "10 propositions clés : 3 partis sur 6 (People's Party, Pheu Thai, Democrat) ; Bhumjaithai et Kla Tham : sites officiels illisibles ; Setthakij : aucun site officiel trouvé ; liens de programme non ajoutés (consigne limitée à l'étape 4c)"
   },
   {
    "slug": "vietnam",
