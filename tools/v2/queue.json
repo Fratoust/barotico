@@ -974,11 +974,14 @@
   {
    "slug": "north-korea",
    "key": "northkorea",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-02T12:45Z",
-   "by": "tâche planifiée (session_01K5LCGs2qbEj6fNjwTT16mn)"
+   "by": "tâche planifiée (session_01K5LCGs2qbEj6fNjwTT16mn)",
+   "done": "2026-12-02T12:55Z",
+   "date": "2026-12-02",
+   "result": "prog : 0 lien ajouté (wpk avait déjà ses liens ; sat2 : aucun programme publié) ; 10 propositions : 1 parti sur 2 (wpk, d'après le compte rendu officiel KCNA du 9e Congrès, 26/02/2026) ; sat2 sans bloc (aucun programme publié)."
   }
  ]
 }
