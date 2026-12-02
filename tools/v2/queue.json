@@ -916,8 +916,11 @@
   {
    "slug": "dr-congo",
    "key": "drcongo",
-   "status": "prog",
-   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)"
+   "status": "doing",
+   "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
+   "kind": "prog",
+   "since": "2026-12-02T07:44Z",
+   "by": "tâche planifiée (passage du 02/12 07:44Z)"
   },
   {
    "slug": "singapore",
