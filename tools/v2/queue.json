@@ -927,11 +927,13 @@
   {
    "slug": "singapore",
    "key": "singapore",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-02T08:44Z",
-   "by": "tâche planifiée (session_01K5LCGqr89V)"
+   "by": "tâche planifiée (session_01K5LCGqr89V)",
+   "done": "2026-12-02T09:06Z",
+   "result": "10 propositions : wp, psp, sdp (3 partis sur 5) ; sans bloc : pap (pap.org.sg/manifesto/ affiche le programme 2020, page 2025 inaccessible), rdu (site Wix sans texte lisible) ; aucun lien de programme ajouté (tous déjà remplis)"
   },
   {
    "slug": "thailand",
