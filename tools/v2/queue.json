@@ -916,11 +916,13 @@
   {
    "slug": "dr-congo",
    "key": "drcongo",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-02T07:44Z",
-   "by": "tâche planifiée (passage du 02/12 07:44Z)"
+   "by": "tâche planifiée (passage du 02/12 07:44Z)",
+   "done": "2026-12-02T08:20Z",
+   "result": "prog : 1 lien (AFDC-A, projet de société 2010) ; 10 propositions : 1 parti sur 7 (afdca) ; sans bloc : udps, unc, ab, mlc, ensemble, ecide (aucun programme officiel trouvé sur un site de parti ou un dépôt officiel ; programme de campagne de F. Tshisekedi seulement sur un site de presse, inaccessible)"
   },
   {
    "slug": "singapore",

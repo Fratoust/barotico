@@ -475,7 +475,7 @@ BAROTICO.add("drcongo", {
                     "Si vous envisagez de voter AFDC-A, mieux vaut regarder au-delà des slogans.\n\nLe regroupement a attendu quinze mois une commission avant de se prononcer sur la Constitution. Dès que son président l'a fait, ses propres élus l'ont désavoué.\n\nIl a ensuite réclamé le poste du Sénat « qui lui revient ».\n\nSes députés ont mené une motion contre un ministre de leur propre majorité.\n\nPour être juste, sous la majorité dont il fait partie depuis 2021, l'inflation est passée de 23,8 % fin 2023 à 7,8 % en septembre 2025 (Banque mondiale).",
                     "Si estás pensando en votar a AFDC-A, conviene mirar más allá de los eslóganes.\n\nEl regroupement esperó quince meses a una comisión antes de pronunciarse sobre la Constitución. En cuanto su presidente lo hizo, sus propios electos lo desautorizaron.\n\nLuego reclamó el cargo del Senado «que le corresponde».\n\nSus diputados encabezaron una moción contra un ministro de su propia mayoría.\n\nPara ser justos, con la mayoría de la que forma parte desde 2021, la inflación bajó del 23,8 % a finales de 2023 al 7,8 % en septiembre de 2025 (Banco Mundial)."),
       fin: FIN_CD(FINN_CD),
-      prog: [] },
+      prog: [["projet de société de l’AFDC (2010)", "https://afdcrdc.cd/wp-content/uploads/2026/03/PROJET-DE-SOCIETE-AFDC.pdf"]] },
 
     /* ---------------- AB ---------------- */
     { id: "ab", born: { y: 2023, gov: "partner", u: U.bornAb }, name: "AB", full: "Agissons et Bâtissons (regroupement politique)", leader: "Jean-Michel Sama Lukonde (President of the Senate; prime minister 2021-2024)",
