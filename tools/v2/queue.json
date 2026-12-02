@@ -962,11 +962,14 @@
   {
    "slug": "venezuela",
    "key": "venezuela",
-   "status": "doing",
+   "status": "done",
    "note": "complément 10 propositions clés : partis encore sans bloc (étape 4c)",
    "kind": "prog",
    "since": "2026-12-02T11:44Z",
-   "by": "tâche planifiée (session_01K5LCGpQhQqyx85pJKKLPam)"
+   "by": "tâche planifiée (session_01K5LCGpQhQqyx85pJKKLPam)",
+   "done": "2026-12-02T11:55Z",
+   "date": "2026-12-02",
+   "result": "prog : 0 lien ajouté (gpp, ad, unt : aucun programme officiel trouvé) ; 10 propositions : vente ajouté (1 parti sur 5), d’après Venezuela Land of Grace (1re mesure des 6 axes, puis 2e des axes 1 à 4), aucune alerte ; gpp, ad, unt sans programme, pud sans mesure concrète dans son document officiel"
   },
   {
    "slug": "north-korea",
