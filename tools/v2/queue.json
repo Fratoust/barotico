@@ -982,6 +982,477 @@
    "done": "2026-12-02T12:55Z",
    "date": "2026-12-02",
    "result": "prog : 0 lien ajouté (wpk avait déjà ses liens ; sat2 : aucun programme publié) ; 10 propositions : 1 parti sur 2 (wpk, d'après le compte rendu officiel KCNA du 9e Congrès, 26/02/2026) ; sat2 sans bloc (aucun programme publié)."
+  },
+  {
+   "slug": "france",
+   "key": "france",
+   "status": "prog",
+   "parties": [
+    "lr",
+    "ecologistes",
+    "pcf",
+    "reconquete"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "spain",
+   "key": "espagne",
+   "status": "prog",
+   "parties": [
+    "podemos"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "china",
+   "key": "china",
+   "status": "prog",
+   "parties": [
+    "dem8"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "germany",
+   "key": "germany",
+   "status": "prog",
+   "parties": [
+    "bsw"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "italy",
+   "key": "italy",
+   "status": "prog",
+   "parties": [
+    "pd",
+    "azione",
+    "iv"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "poland",
+   "key": "poland",
+   "status": "prog",
+   "parties": [
+    "pis",
+    "rozwoj",
+    "centrum",
+    "razem"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "netherlands",
+   "key": "netherlands",
+   "status": "prog",
+   "parties": [
+    "dna"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "belgium",
+   "key": "belgique",
+   "status": "prog",
+   "parties": [
+    "ps",
+    "engages",
+    "vooruit",
+    "cdv",
+    "anders",
+    "groen"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "switzerland",
+   "key": "switzerland",
+   "status": "prog",
+   "parties": [
+    "mitte",
+    "glp"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "greece",
+   "key": "greece",
+   "status": "prog",
+   "parties": [
+    "pasok",
+    "plefsi",
+    "spartiates"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "czechia",
+   "key": "czechia",
+   "status": "prog",
+   "parties": [
+    "stan"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "romania",
+   "key": "romania",
+   "status": "prog",
+   "parties": [
+    "psd",
+    "sos",
+    "pot"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "hungary",
+   "key": "hungary",
+   "status": "prog",
+   "parties": [
+    "fidesz"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "ireland",
+   "key": "ireland",
+   "status": "prog",
+   "parties": [
+    "sf",
+    "ii",
+    "aontu",
+    "greens"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "ukraine",
+   "key": "ukraine",
+   "status": "prog",
+   "parties": [
+    "es",
+    "batk",
+    "pzzm",
+    "holos",
+    "dovira",
+    "zm",
+    "vu"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "turkey",
+   "key": "turkey",
+   "status": "prog",
+   "parties": [
+    "akp",
+    "yeni",
+    "mhp",
+    "iyi",
+    "yeniyol"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "brazil",
+   "key": "brazil",
+   "status": "prog",
+   "parties": [
+    "pl",
+    "pt",
+    "uniao",
+    "psd",
+    "pp",
+    "republicanos",
+    "mdb",
+    "podemos",
+    "psb"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "indonesia",
+   "key": "indonesia",
+   "status": "prog",
+   "parties": [
+    "pdip",
+    "ppp"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "argentina",
+   "key": "argentina",
+   "status": "prog",
+   "parties": [
+    "lla",
+    "uxp",
+    "pro",
+    "ucr",
+    "fitu"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "colombia",
+   "key": "colombia",
+   "status": "prog",
+   "parties": [
+    "pacto",
+    "liberal",
+    "conservador",
+    "lau",
+    "cambio",
+    "ahora",
+    "salvacion"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "south-korea",
+   "key": "southkorea",
+   "status": "prog",
+   "parties": [
+    "rkp"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "australia",
+   "key": "australia",
+   "status": "prog",
+   "parties": [
+    "alp"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "south-africa",
+   "key": "southafrica",
+   "status": "prog",
+   "parties": [
+    "mk",
+    "eff",
+    "pa",
+    "ffplus"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "israel",
+   "key": "israel",
+   "status": "prog",
+   "parties": [
+    "likud",
+    "democrats",
+    "raam",
+    "otzma",
+    "utj",
+    "shas",
+    "rzp"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "serbia",
+   "key": "serbia",
+   "status": "prog",
+   "parties": [
+    "sns"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "belarus",
+   "key": "belarus",
+   "status": "prog",
+   "parties": [
+    "rpts"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "azerbaijan",
+   "key": "azerbaijan",
+   "status": "prog",
+   "parties": [
+    "real",
+    "axcp",
+    "musavat"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "egypt",
+   "key": "egypt",
+   "status": "prog",
+   "parties": [
+    "mw",
+    "hw",
+    "nf",
+    "rpp",
+    "esdp",
+    "wafd",
+    "tagammu"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "morocco",
+   "key": "morocco",
+   "status": "prog",
+   "parties": [
+    "istiqlal",
+    "pjd",
+    "pps",
+    "uc"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "tunisia",
+   "key": "tunisia",
+   "status": "prog",
+   "parties": [
+    "saied",
+    "echaab",
+    "ennahdha",
+    "fsn",
+    "attayar",
+    "pdl",
+    "afek"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "senegal",
+   "key": "senegal",
+   "status": "prog",
+   "parties": [
+    "pastef",
+    "takkuwallu",
+    "jamm",
+    "samm"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "benin",
+   "key": "benin",
+   "status": "prog",
+   "parties": [
+    "ld",
+    "fcbe"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "dr-congo",
+   "key": "drcongo",
+   "status": "prog",
+   "parties": [
+    "udps",
+    "unc",
+    "ab",
+    "mlc",
+    "ensemble",
+    "ecide"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "new-zealand",
+   "key": "newzealand",
+   "status": "prog",
+   "parties": [
+    "tpm"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "singapore",
+   "key": "singapore",
+   "status": "prog",
+   "parties": [
+    "pap",
+    "rdu"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "thailand",
+   "key": "thailand",
+   "status": "prog",
+   "parties": [
+    "bjt",
+    "klatham",
+    "setthakij"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "venezuela",
+   "key": "venezuela",
+   "status": "prog",
+   "parties": [
+    "gpp",
+    "ad",
+    "unt",
+    "pud"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
+  },
+  {
+   "slug": "north-korea",
+   "key": "northkorea",
+   "status": "prog",
+   "parties": [
+    "sat2"
+   ],
+   "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
+   "added": "2026-12-03"
   }
  ]
 }
