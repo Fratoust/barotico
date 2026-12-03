@@ -986,7 +986,7 @@
   {
    "slug": "france",
    "key": "france",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "lr",
     "ecologistes",
@@ -997,7 +997,9 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-03T13:45Z",
-   "by": "tâche planifiée (session_01K5LCGrc9YNDh2E9uh9jhBQ)"
+   "by": "tâche planifiée (session_01K5LCGrc9YNDh2E9uh9jhBQ)",
+   "done": "2026-12-03T13:57Z",
+   "result": "10 propositions : pcf ajouté (programme présidentiel 2022 « La France des Jours heureux », version de 8 pages publiée par le PCF ; pas d’édition 2027 trouvée) ; sans bloc : lr (seulement des brochures thématiques, pas de programme complet), ecologistes (programme de juillet 2026 sur lesecologistes.fr, fermé à la lecture automatique), reconquete (aucun programme sur le site du parti) ; prog : liens déjà présents, aucun ajout"
   },
   {
    "slug": "spain",
