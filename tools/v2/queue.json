@@ -1004,7 +1004,7 @@
   {
    "slug": "spain",
    "key": "espagne",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "podemos"
    ],
@@ -1012,7 +1012,9 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-03T14:45Z",
-   "by": "tâche planifiée (session_01K5LCGowUZN)"
+   "by": "tâche planifiée (session_01K5LCGowUZN)",
+   "done": "2026-12-03T14:51Z",
+   "result": "prog : aucun lien ajouté (lien 2026 déjà présent) ; 10 propositions : 0 parti sur 1. Podemos sans bloc : le PDF officiel du programme 2026 (podemos.info) renvoie « client_error » à chaque lecture, l'accès direct depuis le serveur de travail est refusé, la copie Wayback demande une autorisation que personne n'a pu donner, et podemos.info ne publie aucune version HTML ni page de résumé du programme 2026 (3 recherches limitées au domaine). Seule copie lisible : celle de democrata.es (presse), non retenue."
   },
   {
    "slug": "china",
