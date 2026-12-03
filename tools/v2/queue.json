@@ -1019,7 +1019,7 @@
   {
    "slug": "china",
    "key": "china",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "dem8"
    ],
@@ -1027,7 +1027,9 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-03T15:45Z",
-   "by": "tâche planifiée (session_01K5LCGokHM2)"
+   "by": "tâche planifiée (session_01K5LCGokHM2)",
+   "done": "2026-12-03T16:15Z",
+   "result": "prog : 2 liens ajoutés (statuts Minjin 2022, Nonggong 2022 ; dem8 a désormais 5 liens sur 8) ; 10 propositions : pas de bloc pour dem8 (fiche groupée de huit partis sans programme commun ; chacun ne publie que des statuts de principes)"
   },
   {
    "slug": "germany",
