@@ -1163,7 +1163,7 @@
   {
    "slug": "romania",
    "key": "romania",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "psd",
     "sos",
@@ -1173,7 +1173,9 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-04T14:44Z",
-   "by": "tâche planifiée (session_01K5LCGqZfCL)"
+   "by": "tâche planifiée (session_01K5LCGqZfCL)",
+   "done": "2026-12-04T15:00Z",
+   "result": "prog : 1 lien (POT, page « Program politic 2024 » de sieupot.ro) ; 10 propositions : aucun bloc ajouté, 4 partis sur 7 (PSD : programme 2024 en images, seul le programme du gouvernement 2026-2028 est en texte ; SOS : sosro.ro refuse la lecture automatique ; POT : page du programme sans texte lisible sous les titres)"
   },
   {
    "slug": "hungary",

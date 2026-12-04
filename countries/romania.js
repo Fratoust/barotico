@@ -760,7 +760,7 @@ BAROTICO.add("romania", {
              n: L3("No breakdown available: POT's financial statement was unpublished when EFOR did its analysis. It declared about 9.0 million lei of income, while AEP transferred about 15.9 million lei of subsidy in 2025, much of it kept as advance income.",
                    "Aucune ventilation disponible : l'état financier de POT n'était pas publié au moment de l'analyse d'EFOR. Il a déclaré environ 9,0 millions de lei de recettes, alors que l'AEP lui a versé environ 15,9 millions de lei de subvention en 2025, dont une grande partie a été gardée en produits constatés d'avance.",
                    "No hay desglose: el estado financiero de POT no estaba publicado cuando EFOR hizo su análisis. Declaró unos 9,0 millones de lei de ingresos, mientras la AEP le transfirió unos 15,9 millones de lei de subvención en 2025, gran parte guardada como ingresos anticipados.") },
-      prog: [] }
+      prog: [["2024 · Program politic", "https://sieupot.ro/program-politic"]] }
   ],
 
   media: {
