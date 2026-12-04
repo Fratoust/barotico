@@ -1079,7 +1079,7 @@
   {
    "slug": "netherlands",
    "key": "netherlands",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "dna"
    ],
@@ -1087,7 +1087,10 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-04T09:44Z",
-   "by": "tâche planifiée (session_01K5LCGrBF6D)"
+   "by": "tâche planifiée (session_01K5LCGrBF6D)",
+   "done": "2026-12-04T09:58Z",
+   "date": "2026-12-04",
+   "result": "prog : 1 lien (DNA, page officielle « Standpunten », 8 principes, 2026 ; le programme électoral est « in voorbereiding ») ; 10 propositions : DNA sans bloc (aucune mesure concrète publiée), 8 partis sur 9"
   },
   {
    "slug": "belgium",
