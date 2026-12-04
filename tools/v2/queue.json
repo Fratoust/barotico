@@ -1116,7 +1116,7 @@
   {
    "slug": "switzerland",
    "key": "switzerland",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "mitte",
     "glp"
@@ -1125,7 +1125,10 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-04T11:44Z",
-   "by": "tâche planifiée (passage du 04/12 11:44Z)"
+   "by": "tâche planifiée (passage du 04/12 11:44Z)",
+   "done": "2026-12-04T11:53Z",
+   "date": "2026-12-04",
+   "result": "Aucun ajout : Le Centre sans programme national (site die-mitte.ch : pages Themen, campagne « Näher dran » 2027, communiqués) ; GLP sans programme électoral, seul document de niveau programme = « Leitlinien » de 2014 (glp.swiss), non retenu, décision demandée à François"
   },
   {
    "slug": "greece",
