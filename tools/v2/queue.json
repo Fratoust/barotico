@@ -1148,7 +1148,7 @@
   {
    "slug": "czechia",
    "key": "czechia",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "stan"
    ],
@@ -1156,7 +1156,9 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-04T13:44Z",
-   "by": "tâche planifiée (session_01K5LCGqjdUZ)"
+   "by": "tâche planifiée (session_01K5LCGqjdUZ)",
+   "done": "2026-12-04T13:56Z",
+   "result": "prog : lien STAN déjà présent (PDF 2025), aucun ajout ; 10 propositions : STAN ajouté d'après le programme détaillé en ligne (lu en entier par tranches), 9 partis sur 9"
   },
   {
    "slug": "romania",
