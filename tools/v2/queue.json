@@ -1095,7 +1095,7 @@
   {
    "slug": "belgium",
    "key": "belgique",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "ps",
     "engages",
@@ -1108,7 +1108,10 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-04T10:44Z",
-   "by": "tâche planifiée (session_01K5LCGqSRNRNH21eSbFqiKL)"
+   "by": "tâche planifiée (session_01K5LCGqSRNRNH21eSbFqiKL)",
+   "done": "2026-12-04T11:40Z",
+   "date": "2026-12-04",
+   "result": "10 propositions : ps, vooruit, groen ajoutés (3 partis sur 6 demandés ; la Belgique a 8 blocs sur 11). Sans bloc : engages et cdv (programmes de 650 et 439 pages, 7 à 8 lectures ciblées nécessaires, au-delà du budget de 6 ; sommaires relevés dans le compte rendu), anders (aucun programme publié, seulement une plateforme générale). prog : 0 lien ajouté (les 6 partis avaient déjà un lien)."
   },
   {
    "slug": "switzerland",
