@@ -1062,7 +1062,7 @@
   {
    "slug": "poland",
    "key": "poland",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "pis",
     "rozwoj",
@@ -1072,7 +1072,9 @@
    "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
    "added": "2026-12-03",
    "kind": "prog",
-   "since": "2026-12-04T08:44Z"
+   "since": "2026-12-04T08:44Z",
+   "done": "2026-12-04T08:59Z",
+   "result": "PiS : bloc des 10 propositions ajouté (programme 2023, 1re mesure concrète des sous-parties 4.2, 4.3, 4.5 à 4.12). Razem : pas de bloc (13 chapitres sur des pages séparées, sans liste mise en avant, plus de 6 lectures nécessaires). Rozwój Plus et Centrum : aucun programme publié par le parti trouvé. Aucun lien de programme ajouté."
   },
   {
    "slug": "netherlands",
