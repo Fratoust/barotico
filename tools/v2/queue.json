@@ -1180,7 +1180,7 @@
   {
    "slug": "hungary",
    "key": "hungary",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "fidesz"
    ],
@@ -1188,7 +1188,10 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-04T15:44Z",
-   "by": "tâche planifiée (session_01K5LCGpTjiZ)"
+   "by": "tâche planifiée (session_01K5LCGpTjiZ)",
+   "done": "2026-12-04T16:02Z",
+   "date": "2026-12-04",
+   "result": "prog : 1 lien (Fidesz, programme 2010 « Nemzeti ügyek politikája », copie PDF sur le site du député Zsolt Láng) ; 10 propositions : Fidesz-KDNP ajouté d'après ce programme de 2010, 3 partis sur 3"
   },
   {
    "slug": "ireland",
