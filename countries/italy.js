@@ -370,7 +370,7 @@ BAROTICO.add("italy", {
              n: L3("No income breakdown found. Audited accounts are filed with Parliament's commission on party accounts. The PD received the largest 2x1000 amount: about €10.5 million in 2025.",
                    "Aucune ventilation des recettes trouvée. Les comptes certifiés sont déposés auprès de la commission parlementaire. Le PD a reçu le plus gros montant du 2 pour mille : environ 10,5 millions d'euros en 2025.",
                    "No se encontró desglose de ingresos. Las cuentas auditadas se presentan a la comisión parlamentaria. El PD recibió la mayor cuantía del 2 por mil: unos 10,5 millones de euros en 2025.") },
-      prog: [] },
+      prog: [["2022", "https://dait.interno.gov.it/documenti/trasparenza/POLITICHE_20220925/Documenti/75/(75_progr_2_)-programma_politiche_2022.pdf"]] },
 
     { id: "lega", born: {"y": 2017, "gov": "partner", "u": "https://pagellapolitica.it/articoli/lega-nord-salvini"}, name: "Lega", full: "Lega per Salvini Premier", leader: "Matteo Salvini",
       seats: L3("54 of 400 deputies (Chamber group, November 2026); 66 deputies and 29 senators of 200 elected in 2022",
