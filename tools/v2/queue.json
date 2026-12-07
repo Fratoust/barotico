@@ -1275,7 +1275,7 @@
   {
    "slug": "indonesia",
    "key": "indonesia",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "pdip",
     "ppp"
@@ -1284,7 +1284,9 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-07T10:44Z",
-   "by": "tâche planifiée (session_01K5LCGqGCPc)"
+   "by": "tâche planifiée (session_01K5LCGqGCPc)",
+   "done": "2026-12-07T10:50Z",
+   "result": "prog : 2 liens (PDI-P, PPP : document de campagne Ganjar–Mahfud publié sur le site de la KPU de Nusa Tenggara Barat) ; 10 propositions : PDI-P et PPP ajoutés, 9 partis sur 9"
   },
   {
    "slug": "argentina",
