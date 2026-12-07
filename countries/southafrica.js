@@ -496,7 +496,7 @@ BAROTICO.add("southafrica", {
       fin: FIN_ZA(L3("No breakdown of income is published. MK declared no donations to the IEC in 2025/26; as a represented party it receives public money from the IEC-managed fund (amount by party not found).",
                      "Aucune ventilation des recettes n'est publiée. Le MK n'a déclaré aucun don à l'IEC en 2025-2026 ; comme parti représenté, il reçoit de l'argent public du fonds géré par l'IEC (montant par parti non trouvé).",
                      "No se publica ningún desglose de ingresos. El MK no declaró donaciones a la IEC en 2025/26; como partido representado recibe dinero público del fondo gestionado por la IEC (importe por partido no encontrado).")),
-      prog: [] },
+      prog: [["2024 · The People’s Mandate (manifesto)", "https://www.mkparty.org.za/docs/MK-Manifesto-The-Peoples-Mandate-Paths-Final.pdf"]] },
 
     /* ---------------- EFF ---------------- */
     { id: "eff", born: {"y": 2013, "m": 7, "gov": "never", "u": "https://www.ewn.co.za/malema-says-eff-geared-up-to-celebrate-12th-anniversary-in-khayelitsha"}, name: "EFF", full: "Economic Freedom Fighters", leader: "Julius Malema",
@@ -562,7 +562,7 @@ BAROTICO.add("southafrica", {
       fin: FIN_ZA(L3("No breakdown of income is published. The EFF declared no donations to the IEC in 2025/26; as a represented party it receives public money from the IEC-managed fund (amount by party not found).",
                      "Aucune ventilation des recettes n'est publiée. L'EFF n'a déclaré aucun don à l'IEC en 2025-2026 ; comme parti représenté, il reçoit de l'argent public du fonds géré par l'IEC (montant par parti non trouvé).",
                      "No se publica ningún desglose de ingresos. El EFF no declaró donaciones a la IEC en 2025/26; como partido representado recibe dinero público del fondo gestionado por la IEC (importe por partido no encontrado).")),
-      prog: [] },
+      prog: [["2026 · Local Government Elections Manifesto", "https://effonline.org/wp-content/uploads/2026/08/A5-EFF-2026-Local-Manifesto-31.07.2026-1.pdf"]] },
 
     /* ---------------- IFP ---------------- */
     { id: "ifp", born: {"y": 1975, "m": 3, "gov": "partner", "u": "https://ewn.co.za/2025/03/23/50-years-after-its-founding-ifp-wants-to-be-celebrated-as-one-of-sa-s-liberations-movements"}, name: "IFP", full: "Inkatha Freedom Party", leader: "Velenkosini Hlabisa (Minister of Cooperative Governance and Traditional Affairs)",
@@ -728,7 +728,7 @@ BAROTICO.add("southafrica", {
       fin: FIN_ZA(L3("No breakdown of income is published, and no FF Plus donation declaration was reported in the 2025/26 IEC coverage we found; as a represented party it receives public money from the IEC-managed fund.",
                      "Aucune ventilation des recettes n'est publiée, et aucune déclaration de don du FF Plus n'apparaît dans la couverture des données IEC 2025-2026 trouvée ; comme parti représenté, il reçoit de l'argent public du fonds géré par l'IEC.",
                      "No se publica ningún desglose de ingresos, y la cobertura encontrada de los datos de la IEC de 2025/26 no recoge ninguna declaración de donaciones del FF Plus; como partido representado recibe dinero público del fondo gestionado por la IEC.")),
-      prog: [] },
+      prog: [["2024 · Manifesto", "https://www.vfplus.org.za/policy/ff-plus-manifesto-2024/"]] },
 
     /* ---------------- ACTIONSA ---------------- */
     { id: "actionsa", born: {"y": 2020, "m": 8, "gov": "never", "u": "https://newsletter.po.creamermedia.com/article/actionsa-turns-3-with-the-sky-as-the-limit-2023-08-29"}, name: "ActionSA", full: "ActionSA", leader: "Herman Mashaba",

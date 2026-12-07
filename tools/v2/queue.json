@@ -1360,7 +1360,7 @@
   {
    "slug": "south-africa",
    "key": "southafrica",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "mk",
     "eff",
@@ -1371,7 +1371,9 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-07T15:44Z",
-   "by": "tâche planifiée (session_01K5LCGqSScW)"
+   "by": "tâche planifiée (session_01K5LCGqSScW)",
+   "done": "2026-12-07T16:10Z",
+   "result": "mk : bloc 10 propositions + lien (The People’s Mandate, manifeste 2024, PDF sur mkparty.org.za) ; eff : bloc + lien d’après le programme municipal 2026 (le manifeste national 2024 n’est pas accessible sur effonline.org, erreurs client) ; ffplus : bloc + lien (Manifesto 2024, page vfplus.org.za, 10 focus areas) ; pa : rien, patrioticalliance.org.za illisible (robots.txt injoignable), aucun programme indexé sur le site du parti. 7 partis sur 8."
   },
   {
    "slug": "israel",
