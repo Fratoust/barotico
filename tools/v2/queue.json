@@ -1196,7 +1196,7 @@
   {
    "slug": "ireland",
    "key": "ireland",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "sf",
     "ii",
@@ -1207,7 +1207,9 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-07T06:44Z",
-   "by": "tâche planifiée (session_01K5LCGp9DjvwGA9onKW9FaJ)"
+   "by": "tâche planifiée (session_01K5LCGp9DjvwGA9onKW9FaJ)",
+   "done": "2026-12-07T06:57Z",
+   "result": "Aucun ajout : prog 0 lien sur 3 partis sans lien ; 10 propositions 0 sur 4 (sf : vote.sinnfein.ie et sinnfein.ie refusent la lecture, PDF du programme 2024 trouvé mais non ouvert ; ii : PDF redirigé vers squarespace, lecture non autorisée ; aontu : aucun programme sur aontu.ie, seulement 6 pages « Issues » sans mesures ; greens : greenparty.ie refuse la lecture des pages de l'élection générale). 8 partis, 4 blocs au total. Compte rendu : claude/v2-phase2/2026-12-07-ireland-programmes.md"
   },
   {
    "slug": "ukraine",
