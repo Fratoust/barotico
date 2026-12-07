@@ -1330,7 +1330,7 @@
   {
    "slug": "south-korea",
    "key": "southkorea",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "rkp"
    ],
@@ -1338,7 +1338,9 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-07T13:45Z",
-   "by": "tâche planifiée (session_01K5LCGpLpW6)"
+   "by": "tâche planifiée (session_01K5LCGpLpW6)",
+   "done": "2026-12-07T14:20Z",
+   "result": "rkp : aucun lien ni bloc 10 propositions. Programme le plus récent repéré : « 사회권 선진국 10대 공약 » (municipales du 3 juin 2026, annoncé le 13 mai 2026), connu seulement par la presse. Sources officielles non lisibles : site du parti rendu en JavaScript (pages vides à la lecture), pages NEC policy.nec.go.kr (PARTY5 et PARTY9) aux liens factices, PDF img.nec.go.kr refusé (autorisation non accordée), anciens sites koreainnovationparty.kr et 조국혁신당.kr injoignables. Rien modifié dans main.js ni countries/southkorea.js."
   },
   {
    "slug": "australia",
