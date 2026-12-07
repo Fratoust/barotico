@@ -1235,7 +1235,7 @@
   {
    "slug": "turkey",
    "key": "turkey",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "akp",
     "yeni",
@@ -1246,7 +1246,10 @@
    "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
    "added": "2026-12-03",
    "kind": "prog",
-   "since": "2026-12-07T08:44Z"
+   "since": "2026-12-07T08:44Z",
+   "by": "tâche planifiée (session_01K5LCGoXvDE9VJezJqfJo6m)",
+   "done": "2026-12-07T09:08Z",
+   "result": "Aucun ajout : prog 0 lien sur 3 partis sans lien (akp, yeni, yeniyol) ; 10 propositions 0 sur 5. akp : akparti.org.tr refuse la lecture (yayinlar), PDF 2023 « Türkiye Yüzyılı için Doğru Adımlar » localisé (adresse akparti.org.tr/media/bwlbgkif/… citée par un article universitaire) mais non ouvrable, seule copie lisible sur yetkinreport.com (presse, non retenue) ; yeni : programme du 24/07/2026 repris seulement par la presse, aucun site officiel trouvé ; mhp : PDF 2023 listé sur la page officielle mais toujours illisible (client_error), aucune version HTML ni résumé 2023 sur mhp.org.tr ; iyi : programme 2023 (3 000 mesures) introuvable sur iyiparti.org.tr, seul le programme de parti de 2017 y est résumé ; yeniyol : aucun programme publié. Compte rendu : claude/v2-phase2/2026-12-07-turkey-programmes.md"
   },
   {
    "slug": "brazil",
