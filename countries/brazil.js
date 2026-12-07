@@ -627,7 +627,7 @@ BAROTICO.add("brazil", {
         n: L3("R$348m from the public Electoral Fund for the 2026 campaign. Parties live mainly on public money; companies may not donate. No breakdown of total income by source was found.",
               "348 M R$ du Fonds électoral public pour la campagne 2026. Les partis vivent surtout d'argent public ; les entreprises ne peuvent pas donner. Aucune répartition des recettes par source n'a été trouvée.",
               "348 millones de reales del Fondo Electoral público para la campaña de 2026. Los partidos viven sobre todo de dinero público; las empresas no pueden donar. No se encontró un desglose de ingresos por fuente.") },
-      prog: [] },
+      prog: [["2019 · Manifesto de criação e programa", "https://republicanos10.org.br/download/13431"]] },
 
     { id: "mdb", born: {"y": 1981, "m": 6, "old": "PMDB", "re": 2018, "gov": "lead", "u": "https://www.tse.jus.br/partidos/partidos-registrados-no-tse/movimento-democratico-brasileiro"}, name: "MDB", full: "Movimento Democrático Brasileiro", leader: "Baleia Rossi",
       seats: L3("36 of 513 deputies · 8 senators from Feb. 2027 (projection)",
