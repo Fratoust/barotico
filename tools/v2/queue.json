@@ -1345,7 +1345,7 @@
   {
    "slug": "australia",
    "key": "australia",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "alp"
    ],
@@ -1353,7 +1353,9 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-07T14:44Z",
-   "by": "tâche planifiée (session_01K5LCGpq1PR)"
+   "by": "tâche planifiée (session_01K5LCGpq1PR)",
+   "done": "2026-12-07T15:05Z",
+   "result": "alp : bloc 10 propositions ajouté d'après la 2026 National Platform (50e conférence nationale, juillet 2026 ; 1re mesure concrète des 7 chapitres puis 2e des chapitres 1 à 3) ; lien « 2026 · National Platform » ajouté en premier dans prog (le lien 2023 reste en second). 4 partis sur 4."
   },
   {
    "slug": "south-africa",

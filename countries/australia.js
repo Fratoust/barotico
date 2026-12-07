@@ -359,7 +359,7 @@ BAROTICO.add("australia", {
         n: L3("Received $37.0 million in public election funding for the 2025 election. The AEC publishes annual totals and donations above the disclosure threshold, not a percentage breakdown of income by source.",
               "A reçu 37,0 millions de dollars de financement public électoral pour le scrutin de 2025. La Commission électorale publie des totaux annuels et les dons au-delà du seuil de déclaration, pas de répartition des recettes par source en pourcentage.",
               "Recibió 37,0 millones de dólares de financiación electoral pública por las elecciones de 2025. La Comisión Electoral publica totales anuales y las donaciones por encima del umbral de declaración, no un desglose porcentual de ingresos por fuente.") },
-      prog: [["2023 · National Platform", "https://www.alp.org.au/media/3569/2023-alp-national-platform.pdf"]] },
+      prog: [["2026 · National Platform", "https://www.alp.org.au/2026-alp-national-platform"], ["2023 · National Platform", "https://www.alp.org.au/media/3569/2023-alp-national-platform.pdf"]] },
 
     { id: "coalition", born: { y: 1944, gov: "lead", u: U.moad }, name: "Coalition", full: "Liberal Party of Australia and National Party of Australia (with the Liberal National Party in Queensland and the Country Liberal Party in the Northern Territory)", leader: "Angus Taylor (Liberal) · Matt Canavan (Nationals)",
       seats: L3("About 41 of 150 MPs (43 won in 2025; New England and Farrer since lost to One Nation) and 27 of 76 senators",
