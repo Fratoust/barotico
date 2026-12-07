@@ -260,7 +260,7 @@ BAROTICO.add("argentina", {
         n: L3("Campaign money only (about 455 million pesos for the 2023 general election), not the party's yearly accounts: 87.5% public funds, 12.5% private contributions.",
               "Argent de campagne uniquement (environ 455 millions de pesos pour l'élection générale de 2023), pas les comptes annuels du parti : 87,5 % de fonds publics, 12,5 % d'apports privés.",
               "Solo dinero de campaña (unos 455 millones de pesos para la elección general de 2023), no las cuentas anuales del partido: 87,5 % fondos públicos, 12,5 % aportes privados.") },
-      prog: [] },
+      prog: [["2025 · Plataforma electoral de la alianza La Libertad Avanza, distrito Salta (Cámara Nacional Electoral)", "https://www.electoral.gob.ar/nuevo/paginas/pdf/plataformas/2025/GENERALES/17%2096%20-%20Plataforma.pdf"]] },
 
     { id: "uxp", born: {"y":2019,"old":"Frente de Todos","re":2023,"gov":"lead","u":"https://www.losandes.com.ar/politica/union-por-la-patria-el-nuevo-nombre-del-frente-de-todos"}, name: "Unión por la Patria / Fuerza Patria", full: "Unión por la Patria (Partido Justicialista and allies; Fuerza Patria in 2025)", leader: "Cristina Fernández de Kirchner (PJ president, unable to exercise the post under house arrest; vice-president José Mayans runs the party); Germán Martínez (deputies)",
       seats: L3("93 of 257 deputies (Dec. 2025) and 25 of 72 senators after three left in February 2026", "93 députés sur 257 (déc. 2025) et 25 sénateurs sur 72 après le départ de trois d'entre eux en février 2026", "93 de 257 diputados (dic. 2025) y 25 de 72 senadores tras la salida de tres en febrero de 2026"),
@@ -345,7 +345,7 @@ BAROTICO.add("argentina", {
         n: L3("Campaign money only (about 927 million pesos for Sergio Massa's 2023 campaign), not the PJ's yearly accounts: 78% public funds, 22% private contributions.",
               "Argent de campagne uniquement (environ 927 millions de pesos pour la campagne de Sergio Massa en 2023), pas les comptes annuels du PJ : 78 % de fonds publics, 22 % d'apports privés.",
               "Solo dinero de campaña (unos 927 millones de pesos de la campaña de Sergio Massa en 2023), no las cuentas anuales del PJ: 78 % fondos públicos, 22 % aportes privados.") },
-      prog: [] },
+      prog: [["2025 · Plataforma electoral de la alianza Fuerza Patria, distrito Córdoba (Cámara Nacional Electoral)", "https://www.electoral.gob.ar/nuevo/paginas/pdf/plataformas/2025/GENERALES/04%20507%20-%20Plataforma.pdf"]] },
 
     { id: "pu", born: {"y":2025,"m":7,"gov":"never","u":"https://www.ambito.com/a-un-ano-su-lanzamiento-que-queda-provincias-unidas-el-frente-los-gobernadores-que-desafio-javier-milei-n6305005"}, name: "Provincias Unidas", full: "Provincias Unidas (alliance of provincial governors)", leader: "Gisela Scaglia (bloc); governors Maximiliano Pullaro and Martín Llaryora",
       seats: L3("18 of 257 deputies and 2 of 72 senators (July 2026)", "18 députés sur 257 et 2 sénateurs sur 72 (juillet 2026)", "18 de 257 diputados y 2 de 72 senadores (julio de 2026)"),

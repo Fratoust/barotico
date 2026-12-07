@@ -1291,7 +1291,7 @@
   {
    "slug": "argentina",
    "key": "argentina",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "lla",
     "uxp",
@@ -1303,7 +1303,9 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-07T11:44Z",
-   "by": "tâche planifiée (session_01K5LCGr9WQE)"
+   "by": "tâche planifiée (session_01K5LCGr9WQE)",
+   "done": "2026-12-07T12:14Z",
+   "result": "prog : 2 liens (LLA : plateforme 2025 district de Salta ; Fuerza Patria : plateforme 2025 district de Córdoba, CNE) ; 10 propositions : lla et uxp ajoutés, 3 partis sur 6 ; sans bloc : pro, ucr, fitu (plateformes 2025 de la CNE : scans sans texte ou adresses non lisibles automatiquement)"
   },
   {
    "slug": "colombia",
