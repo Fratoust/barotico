@@ -1214,7 +1214,7 @@
   {
    "slug": "ukraine",
    "key": "ukraine",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "es",
     "batk",
@@ -1228,7 +1228,9 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-07T07:45Z",
-   "by": "tâche planifiée (session_01K5LCGrPWGxQtRq75VbAcYj)"
+   "by": "tâche planifiée (session_01K5LCGrPWGxQtRq75VbAcYj)",
+   "done": "2026-12-07T08:09Z",
+   "result": "prog : 0 lien ajouté (4 partis sans lien : groupes de députés ou parti sans programme national) ; 10 propositions : es et holos ajoutés (sources du site du parti) ; batk sans bloc (ba.org.ua/programm/ non autorisé, .doc CEC illisible, PDF du journal officiel bloqué) ; pzzm, dovira, vu, zm sans programme. 8 partis, 3 blocs au total. Compte rendu : claude/v2-phase2/2026-12-07-ukraine-programmes.md"
   },
   {
    "slug": "turkey",
