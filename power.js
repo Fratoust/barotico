@@ -595,3 +595,34 @@ POWER.usa={asOf:"2026-12-08",presidential:1,
   L3("The Congress elected on 3 November 2026 takes office on 3 January 2027; according to AP race calls, Democrats won both chambers (see the party cards). No Cabinet split is shown: members of Congress cannot hold executive office, and the President appoints the Cabinet with the Senate's consent.","Le Congrès élu le 3 novembre 2026 entre en fonctions le 3 janvier 2027 ; selon les résultats attribués par l'AP, les démocrates ont remporté les deux chambres (voir les fiches des partis). La composition du cabinet n'est pas détaillée : les membres du Congrès ne peuvent pas exercer de fonction exécutive, et le président nomme son cabinet avec l'accord du Sénat.","El Congreso elegido el 3 de noviembre de 2026 asume el 3 de enero de 2027; según los resultados declarados por AP, los demócratas ganaron las dos cámaras (véanse las fichas de los partidos). No se desglosa el gabinete: los miembros del Congreso no pueden ejercer cargos ejecutivos, y el presidente nombra su gabinete con el acuerdo del Senado.")
  ]
 };
+// Austria: who holds power (8 Dec 2026). Parliamentary system: no presidential flag.
+POWER.austria={asOf:"2026-12-08",
+ chamber:{name:L3("Nationalrat (28th legislative period, elected 29 September 2024)","Nationalrat (28e législature, élu le 29 septembre 2024)","Nationalrat (XXVIII legislatura, elegido el 29 de septiembre de 2024)"),total:183,majority:92,
+  src:"https://www.parlament.gv.at/dokument/swbrett/zusd/AmtlichesVerzges.pdf",
+  groups:[
+   [L3("Greens (Grüne)","Verts (Grüne)","Verdes (Grüne)"),16,"gruene","out"],
+   [L3("SPÖ","SPÖ","SPÖ"),41,"spoe","gov"],
+   [L3("NEOS","NEOS","NEOS"),17,"neos","gov"],
+   [L3("Non-attached (Veit Dengler, ex-NEOS)","Non-inscrit (Veit Dengler, ex-NEOS)","No adscrito (Veit Dengler, ex-NEOS)"),1,null,"out"],
+   [L3("ÖVP","ÖVP","ÖVP"),51,"oevp","gov"],
+   [L3("FPÖ","FPÖ","FPÖ"),57,"fpoe","out"]
+  ]},
+ cabinet:{name:L3("Stocker government (ÖVP-SPÖ-NEOS, since 3 March 2025)","Gouvernement Stocker (ÖVP-SPÖ-NEOS, depuis le 3 mars 2025)","Gobierno Stocker (ÖVP-SPÖ-NEOS, desde el 3 de marzo de 2025)"),total:14,
+  src:"https://orf.at/stories/3386514/",
+  parts:[
+   [L3("SPÖ (incl. Vice-Chancellor Andreas Babler)","SPÖ (dont le vice-chancelier Andreas Babler)","SPÖ (incl. el vicecanciller Andreas Babler)"),6,"spoe","gov"],
+   [L3("NEOS (incl. Foreign Minister Beate Meinl-Reisinger)","NEOS (dont la ministre des Affaires étrangères Beate Meinl-Reisinger)","NEOS (incl. la ministra de Exteriores Beate Meinl-Reisinger)"),2,"neos","gov"],
+   [L3("ÖVP (incl. Chancellor Christian Stocker)","ÖVP (dont le chancelier Christian Stocker)","ÖVP (incl. el canciller Christian Stocker)"),6,"oevp","gov"]
+  ]},
+ head:L3("Federal President: Alexander Van der Bellen, directly elected; he appoints the Chancellor and, on the Chancellor's proposal, the ministers. Chancellor: Christian Stocker (ÖVP), since 3 March 2025.",
+  "Président fédéral : Alexander Van der Bellen, élu au suffrage direct ; il nomme le chancelier et, sur sa proposition, les ministres. Chancelier : Christian Stocker (ÖVP), depuis le 3 mars 2025.",
+  "Presidente federal: Alexander Van der Bellen, elegido por sufragio directo; nombra al canciller y, a propuesta de este, a los ministros. Canciller: Christian Stocker (ÖVP), desde el 3 de marzo de 2025."),
+ notes:[
+  L3("Seats: official directory of the Nationalrat's members as of 25 November 2026 (FPÖ 57, ÖVP 51, SPÖ 41, NEOS 17, Greens 16, one without a club). NEOS expelled Veit Dengler from its club and party on 9 July 2026; he kept his seat as an independent member, so the coalition holds 109 seats instead of the 110 won in 2024. He has no card; his place in the chart is indicative.",
+   "Sièges : répertoire officiel des membres du Nationalrat au 25 novembre 2026 (FPÖ 57, ÖVP 51, SPÖ 41, NEOS 17, Verts 16, un sans groupe). Les NEOS ont exclu Veit Dengler de leur groupe et de leur parti le 9 juillet 2026 ; il a gardé son siège comme député indépendant, si bien que la coalition détient 109 sièges au lieu des 110 obtenus en 2024. Il n'a pas de fiche ; sa place dans le graphique est indicative.",
+   "Escaños: directorio oficial de los miembros del Nationalrat a 25 de noviembre de 2026 (FPÖ 57, ÖVP 51, SPÖ 41, NEOS 17, Verdes 16, uno sin grupo). NEOS expulsó a Veit Dengler de su grupo y de su partido el 9 de julio de 2026; conservó su escaño como diputado independiente, por lo que la coalición tiene 109 escaños en lugar de los 110 obtenidos en 2024. No tiene ficha; su lugar en el gráfico es indicativo."),
+  L3("Government: the 14 ministers, counted by the party team that put them forward at the swearing-in on 3 March 2025 (ORF). Parliament's list of the federal government, last changed on 3 October 2026, names the same people; Claudia Plakolm (ÖVP) now goes by Claudia Bauer. The seven state secretaries (ÖVP 3, SPÖ 3, NEOS 1) are not counted.",
+   "Gouvernement : les 14 ministres, comptés selon l'équipe de parti qui les a proposés lors de l'assermentation du 3 mars 2025 (ORF). La liste du gouvernement fédéral publiée par le Parlement, modifiée pour la dernière fois le 3 octobre 2026, nomme les mêmes personnes ; Claudia Plakolm (ÖVP) porte désormais le nom de Claudia Bauer. Les sept secrétaires d'État (ÖVP 3, SPÖ 3, NEOS 1) ne sont pas comptés.",
+   "Gobierno: los 14 ministros, contados según el equipo de partido que los propuso en la jura del 3 de marzo de 2025 (ORF). La lista del Gobierno federal publicada por el Parlamento, modificada por última vez el 3 de octubre de 2026, nombra a las mismas personas; Claudia Plakolm (ÖVP) se llama ahora Claudia Bauer. No se cuentan los siete secretarios de Estado (ÖVP 3, SPÖ 3, NEOS 1).")
+ ]
+};
