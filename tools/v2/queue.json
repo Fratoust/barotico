@@ -1416,12 +1416,15 @@
   {
    "slug": "belarus",
    "key": "belarus",
-   "status": "prog",
+   "status": "doing",
    "parties": [
     "rpts"
    ],
    "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "kind": "prog",
+   "since": "2026-12-08T08:44Z",
+   "by": "tâche planifiée (session_01K5LCGrrAf5sS4nN6qwE75A)"
   },
   {
    "slug": "azerbaijan",
