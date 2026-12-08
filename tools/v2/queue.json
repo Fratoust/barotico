@@ -1432,12 +1432,15 @@
   {
    "slug": "spain",
    "key": "espagne",
-   "status": "doing",
+   "status": "done",
    "kind": "maj",
    "instructions": "Mise à niveau au modèle France (audit du 3/12, décision de François) : ajoute seulement ce qui manque à cette fiche : note « Méthode et données manquantes » (champ method, règle countries/METHOD-NOTE-RULE.md) ; hémicycle et composition du gouvernement (POWER[k] dans power.js, modèle POWER.france ; presidential:1 si régime présidentiel). Référence : claude/checklist-fiche-pays.md (sections 18 et suivantes) et countries/BRIEF.md ; regarde l'implémentation France dans le code et fais pareil. Texte en anglais, français et espagnol (règle miroir : node tools/check-mirror.js doit passer). Sources officielles ou médias de media.rec de la fiche ; ce qui ne se source pas reste absent et est expliqué dans la note de méthode. Pour un pays non libre : médias d'État seulement pour les annonces officielles, faits sur le régime via l'ONU ou des publications officielles étrangères. Ne touche ni aux V2PROP, ni aux fiches partis, ni aux autres pays. Contrôles habituels (node, validate.js sur la fiche si elle est dans countries/, prer_fr_all.py, static_all.py, allc.py : BAD 0 / ERR 0, captures des onglets concernés). Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-maj.md (ce qui est ajouté, sources, ce qui manque et pourquoi).",
    "note": "mise à niveau modèle France : method, power",
    "since": "2026-12-08T09:44Z",
-   "by": "tâche planifiée (session_01K5LCGrNynWSjULX6rZvHCe)"
+   "by": "tâche planifiée (session_01K5LCGrNynWSjULX6rZvHCe)",
+   "done": "2026-12-08T10:25Z",
+   "date": "2026-12-08",
+   "result": "Mise à niveau : note de méthode (C.espagne.method, EN/FR/ES) et POWER.espagne (Congreso élu le 29/11 après vote CERA : PSOE 117, BNG 2 ; gouvernement en fonctions 22 membres, PSOE 17 / Sumar 5). À décider : fiche PSOE encore à 116 sièges (décompte provisoire)."
   },
   {
    "slug": "belgium",

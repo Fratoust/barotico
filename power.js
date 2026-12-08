@@ -80,6 +80,38 @@ POWER.belgique={
   L3("Government: composition at its swearing-in on 3 February 2025, Prime Minister and 14 ministers.","Gouvernement : composition à sa prestation de serment le 3 février 2025, Premier ministre et 14 ministres.","Gobierno: composición en su juramento el 3 de febrero de 2025, primer ministro y 14 ministros.")
  ]
 };
+POWER.espagne={
+ asOf:"2026-12-08",
+ chamber:{
+  name:L3("Congress of Deputies (elected 29 November 2026, constituted on 23 December)","Congreso des députés (élu le 29 novembre 2026, constitué le 23 décembre)","Congreso de los Diputados (elegido el 29 de noviembre de 2026, se constituye el 23 de diciembre)"),total:350,majority:176,
+  src:"https://www.democrata.es/elecciones-generales-espana/nuevo-resultado-elecciones-29n-voto-cera/",
+  groups:[
+   [L3("EH Bildu","EH Bildu","EH Bildu"),7,"bildu","out"],
+   [L3("Frente Amplio (incl. Sumar)","Frente Amplio (dont Sumar)","Frente Amplio (incl. Sumar)"),13,"sumar","gov"],
+   [L3("ERC","ERC","ERC"),11,"erc","out"],
+   [L3("PSOE","PSOE","PSOE"),117,"psoe","gov"],
+   [L3("PNV","PNV","PNV"),3,"pnv","out"],
+   [L3("Junts","Junts","Junts"),5,"junts","out"],
+   [L3("PP (incl. 2 UPN-PP)","PP (dont 2 UPN-PP)","PP (incl. 2 de UPN-PP)"),134,"pp","out"],
+   [L3("Vox","Vox","Vox"),52,"vox","out"],
+   [L3("Other parties (Adelante Andalucía 4, BNG 2, Coalición Canaria 2)","Autres partis (Adelante Andalucía 4, BNG 2, Coalición Canaria 2)","Otros partidos (Adelante Andalucía 4, BNG 2, Coalición Canaria 2)"),8,null,"out"]
+  ]
+ },
+ cabinet:{
+  name:L3("Sánchez government, caretaker since the election of 29 November 2026","Gouvernement Sánchez, en fonctions depuis les élections du 29 novembre 2026","Gobierno de Sánchez, en funciones desde las elecciones del 29 de noviembre de 2026"),total:22,
+  src:"https://www.lamoncloa.gob.es/gobierno/gobiernosporlegislaturas/paginas/xv_legislatura.aspx",
+  parts:[
+   [L3("PSOE share (incl. the head of government)","Part du PSOE (dont le président du gouvernement)","Cuota del PSOE (incl. el presidente del Gobierno)"),17,"psoe","gov"],
+   [L3("Sumar share","Part de Sumar","Cuota de Sumar"),5,"sumar","gov"]
+  ]
+ },
+ head:L3("Head of State: King Felipe VI. Caretaker head of government: Pedro Sánchez (PSOE), until his successor is invested.","Chef de l'État : le roi Felipe VI. Président du gouvernement en fonctions : Pedro Sánchez (PSOE), jusqu'à l'investiture de son successeur.","Jefe del Estado: el rey Felipe VI. Presidente del Gobierno en funciones: Pedro Sánchez (PSOE), hasta la investidura de su sucesor."),
+ govNote:L3("The parties of the caretaker government, the PSOE and Sumar (now within Frente Amplio), hold 130 of the 350 seats in the Congreso elected on 29 November 2026. The PP (with UPN) and Vox hold 186 together, ten more than the absolute majority of 176. The government stays in office until the Congreso invests a new head of government.","Les partis du gouvernement en fonctions, le PSOE et Sumar (désormais au sein du Frente Amplio), ont 130 des 350 sièges du Congreso élu le 29 novembre 2026. Le PP (avec l'UPN) et Vox en ont 186 à eux deux, dix de plus que la majorité absolue de 176. Le gouvernement reste en fonctions jusqu'à ce que le Congreso investisse un nouveau président du gouvernement.","Los partidos del Gobierno en funciones, el PSOE y Sumar (ahora dentro del Frente Amplio), tienen 130 de los 350 escaños del Congreso elegido el 29 de noviembre de 2026. El PP (con UPN) y Vox suman 186, diez más que la mayoría absoluta de 176. El Gobierno sigue en funciones hasta que el Congreso invista a un nuevo presidente del Gobierno."),
+ notes:[
+  L3("Seats: result after the general count of 4 December, which added the votes of Spaniards abroad and moved one seat in A Coruña from the BNG to the PSOE (El Español, Catalan News); it remains subject to the official proclamation. Parliamentary groups are formed only after the Congreso meets on 23 December. The parties grouped under “Other parties” have no card; their place in the chart is indicative.","Sièges : résultat après le dépouillement général du 4 décembre, qui a ajouté le vote des Espagnols de l'étranger et fait passer un siège de la province d'A Coruña du BNG au PSOE (El Español, Catalan News) ; il reste soumis à la proclamation officielle. Les groupes parlementaires ne se forment qu'après la réunion du Congreso, le 23 décembre. Les partis regroupés sous « Autres partis » n'ont pas de fiche ; leur place dans le schéma est indicative.","Escaños: resultado tras el escrutinio general del 4 de diciembre, que añadió el voto de los españoles en el extranjero e hizo pasar un escaño de A Coruña del BNG al PSOE (El Español, Catalan News); sigue pendiente de la proclamación oficial. Los grupos parlamentarios solo se forman después de la reunión del Congreso, el 23 de diciembre. Los partidos agrupados en «Otros partidos» no tienen ficha; su lugar en el gráfico es indicativo."),
+  L3("Government: La Moncloa list consulted on 8 December 2026, head of government, three deputy prime ministers and 18 ministers. The Transport ministry has had no minister since a resignation on 4 November 2026; Carlos Cuerpo handles its day-to-day business. La Moncloa gives no party labels: the split follows the 2023 coalition agreement, 17 ministries for the PSOE and 5 for Sumar (Maldita).","Gouvernement : liste de La Moncloa consultée le 8 décembre 2026, soit le président du gouvernement, trois vice-présidents et 18 ministres. Le ministère des Transports n'a plus de ministre depuis une démission le 4 novembre 2026 ; Carlos Cuerpo en expédie les affaires courantes. La Moncloa n'indique pas les partis : la répartition suit l'accord de coalition de 2023, 17 ministères pour le PSOE et 5 pour Sumar (Maldita).","Gobierno: lista de La Moncloa consultada el 8 de diciembre de 2026, con el presidente del Gobierno, tres vicepresidentes y 18 ministros. El Ministerio de Transportes no tiene ministro desde una dimisión el 4 de noviembre de 2026; Carlos Cuerpo despacha sus asuntos ordinarios. La Moncloa no indica partidos: el reparto sigue el acuerdo de coalición de 2023, 17 ministerios para el PSOE y 5 para Sumar (Maldita).")
+ ]
+};
 // ---- batch (14 Nov 2026): Argentina, Brazil, South Africa, Morocco, Senegal. Seats from the country cards (sourced), remainder grouped as "other". "sup" = party card role "support".
 POWER.argentina={asOf:"2026-11-14",presidential:1,
  chamber:{name:L3("Chamber of Deputies","Chambre des députés","Cámara de Diputados"),total:257,majority:129,
