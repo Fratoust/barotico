@@ -1659,6 +1659,105 @@
    "note": "mise à niveau modèle France : srcs, method, power, blank"
   },
   {
+   "slug": "germany",
+   "key": "germany",
+   "status": "prog",
+   "kind": "budget",
+   "instructions": "Graphique budgétaire « Où va l'argent public » (décision de François, 08/12 ; modèle BUDGET.belgique et BUDGET.italy dans budget.js). 1) Données : python3 tools/budget/eurostat_extract.py DE 2005 2024 (fichiers Eurostat officiels de tools/budget/raw/, téléchargés le 08/12 ; extraction validée sur la France, 160 valeurs identiques). Construis BUDGET.germany exactement au format de BUDGET.belgique : y0 2005, y1 2024, cat (soc, hea, edu, eco, int, def, sec, oth), tot, m0 2005, debt, defc (= deficit de l'extraction) et gdp sur 2005-2025 (relance l'extraction avec 2005 2025 pour ces trois séries ; ne garde que les années présentes, sans null en fin de série). Ne recopie aucun chiffre à la main. 2) Bandes « qui dirigeait » : pres = chefs du gouvernement depuis le 1er janvier 2005 jusqu'à aujourd'hui (fin 2026-12-31), [début, fin, nom, orientation l/c/r/n], dates exactes de prise de fonction lues sur une source officielle (site du gouvernement ou du parlement) ; orientation = celle du parti du chef du gouvernement selon la position gauche-droite de sa fiche parti si elle existe (même règle que Belgique et Italie : n = sans parti ou technocrate) ; pm = []. 3) Ajoute BUDGET.germany dans budget.js après le dernier bloc, sans toucher aux autres. node -e sur budget.js. 4) Note de méthode du pays (champ method, en, fr, es) : une phrase sur la source Eurostat et l'année des données, si elle n'y est pas. 5) Contrôles habituels (prer_fr_all.py, static_all.py, allc.py BAD 0 / ERR 0) et captures de l'onglet gouvernement et des Chiffres clés à 390 et 1366 px. Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-budget.md.",
+   "note": "graphique budgétaire (Eurostat)",
+   "added": "2026-12-08"
+  },
+  {
+   "slug": "netherlands",
+   "key": "netherlands",
+   "status": "prog",
+   "kind": "budget",
+   "instructions": "Graphique budgétaire « Où va l'argent public » (décision de François, 08/12 ; modèle BUDGET.belgique et BUDGET.italy dans budget.js). 1) Données : python3 tools/budget/eurostat_extract.py NL 2005 2024 (fichiers Eurostat officiels de tools/budget/raw/, téléchargés le 08/12 ; extraction validée sur la France, 160 valeurs identiques). Construis BUDGET.netherlands exactement au format de BUDGET.belgique : y0 2005, y1 2024, cat (soc, hea, edu, eco, int, def, sec, oth), tot, m0 2005, debt, defc (= deficit de l'extraction) et gdp sur 2005-2025 (relance l'extraction avec 2005 2025 pour ces trois séries ; ne garde que les années présentes, sans null en fin de série). Ne recopie aucun chiffre à la main. 2) Bandes « qui dirigeait » : pres = chefs du gouvernement depuis le 1er janvier 2005 jusqu'à aujourd'hui (fin 2026-12-31), [début, fin, nom, orientation l/c/r/n], dates exactes de prise de fonction lues sur une source officielle (site du gouvernement ou du parlement) ; orientation = celle du parti du chef du gouvernement selon la position gauche-droite de sa fiche parti si elle existe (même règle que Belgique et Italie : n = sans parti ou technocrate) ; pm = []. 3) Ajoute BUDGET.netherlands dans budget.js après le dernier bloc, sans toucher aux autres. node -e sur budget.js. 4) Note de méthode du pays (champ method, en, fr, es) : une phrase sur la source Eurostat et l'année des données, si elle n'y est pas. 5) Contrôles habituels (prer_fr_all.py, static_all.py, allc.py BAD 0 / ERR 0) et captures de l'onglet gouvernement et des Chiffres clés à 390 et 1366 px. Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-budget.md.",
+   "note": "graphique budgétaire (Eurostat)",
+   "added": "2026-12-08"
+  },
+  {
+   "slug": "poland",
+   "key": "poland",
+   "status": "prog",
+   "kind": "budget",
+   "instructions": "Graphique budgétaire « Où va l'argent public » (décision de François, 08/12 ; modèle BUDGET.belgique et BUDGET.italy dans budget.js). 1) Données : python3 tools/budget/eurostat_extract.py PL 2005 2024 (fichiers Eurostat officiels de tools/budget/raw/, téléchargés le 08/12 ; extraction validée sur la France, 160 valeurs identiques). Construis BUDGET.poland exactement au format de BUDGET.belgique : y0 2005, y1 2024, cat (soc, hea, edu, eco, int, def, sec, oth), tot, m0 2005, debt, defc (= deficit de l'extraction) et gdp sur 2005-2025 (relance l'extraction avec 2005 2025 pour ces trois séries ; ne garde que les années présentes, sans null en fin de série). Ne recopie aucun chiffre à la main. 2) Bandes « qui dirigeait » : pres = chefs du gouvernement depuis le 1er janvier 2005 jusqu'à aujourd'hui (fin 2026-12-31), [début, fin, nom, orientation l/c/r/n], dates exactes de prise de fonction lues sur une source officielle (site du gouvernement ou du parlement) ; orientation = celle du parti du chef du gouvernement selon la position gauche-droite de sa fiche parti si elle existe (même règle que Belgique et Italie : n = sans parti ou technocrate) ; pm = []. 3) Ajoute BUDGET.poland dans budget.js après le dernier bloc, sans toucher aux autres. node -e sur budget.js. 4) Note de méthode du pays (champ method, en, fr, es) : une phrase sur la source Eurostat et l'année des données, si elle n'y est pas. 5) Contrôles habituels (prer_fr_all.py, static_all.py, allc.py BAD 0 / ERR 0) et captures de l'onglet gouvernement et des Chiffres clés à 390 et 1366 px. Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-budget.md.",
+   "note": "graphique budgétaire (Eurostat)",
+   "added": "2026-12-08"
+  },
+  {
+   "slug": "portugal",
+   "key": "portugal",
+   "status": "prog",
+   "kind": "budget",
+   "instructions": "Graphique budgétaire « Où va l'argent public » (décision de François, 08/12 ; modèle BUDGET.belgique et BUDGET.italy dans budget.js). 1) Données : python3 tools/budget/eurostat_extract.py PT 2005 2024 (fichiers Eurostat officiels de tools/budget/raw/, téléchargés le 08/12 ; extraction validée sur la France, 160 valeurs identiques). Construis BUDGET.portugal exactement au format de BUDGET.belgique : y0 2005, y1 2024, cat (soc, hea, edu, eco, int, def, sec, oth), tot, m0 2005, debt, defc (= deficit de l'extraction) et gdp sur 2005-2025 (relance l'extraction avec 2005 2025 pour ces trois séries ; ne garde que les années présentes, sans null en fin de série). Ne recopie aucun chiffre à la main. 2) Bandes « qui dirigeait » : pres = chefs du gouvernement depuis le 1er janvier 2005 jusqu'à aujourd'hui (fin 2026-12-31), [début, fin, nom, orientation l/c/r/n], dates exactes de prise de fonction lues sur une source officielle (site du gouvernement ou du parlement) ; orientation = celle du parti du chef du gouvernement selon la position gauche-droite de sa fiche parti si elle existe (même règle que Belgique et Italie : n = sans parti ou technocrate) ; pm = []. 3) Ajoute BUDGET.portugal dans budget.js après le dernier bloc, sans toucher aux autres. node -e sur budget.js. 4) Note de méthode du pays (champ method, en, fr, es) : une phrase sur la source Eurostat et l'année des données, si elle n'y est pas. 5) Contrôles habituels (prer_fr_all.py, static_all.py, allc.py BAD 0 / ERR 0) et captures de l'onglet gouvernement et des Chiffres clés à 390 et 1366 px. Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-budget.md.",
+   "note": "graphique budgétaire (Eurostat)",
+   "added": "2026-12-08"
+  },
+  {
+   "slug": "greece",
+   "key": "greece",
+   "status": "prog",
+   "kind": "budget",
+   "instructions": "Graphique budgétaire « Où va l'argent public » (décision de François, 08/12 ; modèle BUDGET.belgique et BUDGET.italy dans budget.js). 1) Données : python3 tools/budget/eurostat_extract.py EL 2005 2024 (fichiers Eurostat officiels de tools/budget/raw/, téléchargés le 08/12 ; extraction validée sur la France, 160 valeurs identiques). Construis BUDGET.greece exactement au format de BUDGET.belgique : y0 2005, y1 2024, cat (soc, hea, edu, eco, int, def, sec, oth), tot, m0 2005, debt, defc (= deficit de l'extraction) et gdp sur 2005-2025 (relance l'extraction avec 2005 2025 pour ces trois séries ; ne garde que les années présentes, sans null en fin de série). Ne recopie aucun chiffre à la main. 2) Bandes « qui dirigeait » : pres = chefs du gouvernement depuis le 1er janvier 2005 jusqu'à aujourd'hui (fin 2026-12-31), [début, fin, nom, orientation l/c/r/n], dates exactes de prise de fonction lues sur une source officielle (site du gouvernement ou du parlement) ; orientation = celle du parti du chef du gouvernement selon la position gauche-droite de sa fiche parti si elle existe (même règle que Belgique et Italie : n = sans parti ou technocrate) ; pm = []. 3) Ajoute BUDGET.greece dans budget.js après le dernier bloc, sans toucher aux autres. node -e sur budget.js. 4) Note de méthode du pays (champ method, en, fr, es) : une phrase sur la source Eurostat et l'année des données, si elle n'y est pas. 5) Contrôles habituels (prer_fr_all.py, static_all.py, allc.py BAD 0 / ERR 0) et captures de l'onglet gouvernement et des Chiffres clés à 390 et 1366 px. Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-budget.md.",
+   "note": "graphique budgétaire (Eurostat)",
+   "added": "2026-12-08"
+  },
+  {
+   "slug": "ireland",
+   "key": "ireland",
+   "status": "prog",
+   "kind": "budget",
+   "instructions": "Graphique budgétaire « Où va l'argent public » (décision de François, 08/12 ; modèle BUDGET.belgique et BUDGET.italy dans budget.js). 1) Données : python3 tools/budget/eurostat_extract.py IE 2005 2024 (fichiers Eurostat officiels de tools/budget/raw/, téléchargés le 08/12 ; extraction validée sur la France, 160 valeurs identiques). Construis BUDGET.ireland exactement au format de BUDGET.belgique : y0 2005, y1 2024, cat (soc, hea, edu, eco, int, def, sec, oth), tot, m0 2005, debt, defc (= deficit de l'extraction) et gdp sur 2005-2025 (relance l'extraction avec 2005 2025 pour ces trois séries ; ne garde que les années présentes, sans null en fin de série). Ne recopie aucun chiffre à la main. 2) Bandes « qui dirigeait » : pres = chefs du gouvernement depuis le 1er janvier 2005 jusqu'à aujourd'hui (fin 2026-12-31), [début, fin, nom, orientation l/c/r/n], dates exactes de prise de fonction lues sur une source officielle (site du gouvernement ou du parlement) ; orientation = celle du parti du chef du gouvernement selon la position gauche-droite de sa fiche parti si elle existe (même règle que Belgique et Italie : n = sans parti ou technocrate) ; pm = []. 3) Ajoute BUDGET.ireland dans budget.js après le dernier bloc, sans toucher aux autres. node -e sur budget.js. 4) Note de méthode du pays (champ method, en, fr, es) : une phrase sur la source Eurostat et l'année des données, si elle n'y est pas. 5) Contrôles habituels (prer_fr_all.py, static_all.py, allc.py BAD 0 / ERR 0) et captures de l'onglet gouvernement et des Chiffres clés à 390 et 1366 px. Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-budget.md.",
+   "note": "graphique budgétaire (Eurostat)",
+   "added": "2026-12-08"
+  },
+  {
+   "slug": "sweden",
+   "key": "sweden",
+   "status": "prog",
+   "kind": "budget",
+   "instructions": "Graphique budgétaire « Où va l'argent public » (décision de François, 08/12 ; modèle BUDGET.belgique et BUDGET.italy dans budget.js). 1) Données : python3 tools/budget/eurostat_extract.py SE 2005 2024 (fichiers Eurostat officiels de tools/budget/raw/, téléchargés le 08/12 ; extraction validée sur la France, 160 valeurs identiques). Construis BUDGET.sweden exactement au format de BUDGET.belgique : y0 2005, y1 2024, cat (soc, hea, edu, eco, int, def, sec, oth), tot, m0 2005, debt, defc (= deficit de l'extraction) et gdp sur 2005-2025 (relance l'extraction avec 2005 2025 pour ces trois séries ; ne garde que les années présentes, sans null en fin de série). Ne recopie aucun chiffre à la main. 2) Bandes « qui dirigeait » : pres = chefs du gouvernement depuis le 1er janvier 2005 jusqu'à aujourd'hui (fin 2026-12-31), [début, fin, nom, orientation l/c/r/n], dates exactes de prise de fonction lues sur une source officielle (site du gouvernement ou du parlement) ; orientation = celle du parti du chef du gouvernement selon la position gauche-droite de sa fiche parti si elle existe (même règle que Belgique et Italie : n = sans parti ou technocrate) ; pm = []. 3) Ajoute BUDGET.sweden dans budget.js après le dernier bloc, sans toucher aux autres. node -e sur budget.js. 4) Note de méthode du pays (champ method, en, fr, es) : une phrase sur la source Eurostat et l'année des données, si elle n'y est pas. 5) Contrôles habituels (prer_fr_all.py, static_all.py, allc.py BAD 0 / ERR 0) et captures de l'onglet gouvernement et des Chiffres clés à 390 et 1366 px. Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-budget.md.",
+   "note": "graphique budgétaire (Eurostat)",
+   "added": "2026-12-08"
+  },
+  {
+   "slug": "austria",
+   "key": "austria",
+   "status": "prog",
+   "kind": "budget",
+   "instructions": "Graphique budgétaire « Où va l'argent public » (décision de François, 08/12 ; modèle BUDGET.belgique et BUDGET.italy dans budget.js). 1) Données : python3 tools/budget/eurostat_extract.py AT 2005 2024 (fichiers Eurostat officiels de tools/budget/raw/, téléchargés le 08/12 ; extraction validée sur la France, 160 valeurs identiques). Construis BUDGET.austria exactement au format de BUDGET.belgique : y0 2005, y1 2024, cat (soc, hea, edu, eco, int, def, sec, oth), tot, m0 2005, debt, defc (= deficit de l'extraction) et gdp sur 2005-2025 (relance l'extraction avec 2005 2025 pour ces trois séries ; ne garde que les années présentes, sans null en fin de série). Ne recopie aucun chiffre à la main. 2) Bandes « qui dirigeait » : pres = chefs du gouvernement depuis le 1er janvier 2005 jusqu'à aujourd'hui (fin 2026-12-31), [début, fin, nom, orientation l/c/r/n], dates exactes de prise de fonction lues sur une source officielle (site du gouvernement ou du parlement) ; orientation = celle du parti du chef du gouvernement selon la position gauche-droite de sa fiche parti si elle existe (même règle que Belgique et Italie : n = sans parti ou technocrate) ; pm = []. 3) Ajoute BUDGET.austria dans budget.js après le dernier bloc, sans toucher aux autres. node -e sur budget.js. 4) Note de méthode du pays (champ method, en, fr, es) : une phrase sur la source Eurostat et l'année des données, si elle n'y est pas. 5) Contrôles habituels (prer_fr_all.py, static_all.py, allc.py BAD 0 / ERR 0) et captures de l'onglet gouvernement et des Chiffres clés à 390 et 1366 px. Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-budget.md.",
+   "note": "graphique budgétaire (Eurostat)",
+   "added": "2026-12-08"
+  },
+  {
+   "slug": "czechia",
+   "key": "czechia",
+   "status": "prog",
+   "kind": "budget",
+   "instructions": "Graphique budgétaire « Où va l'argent public » (décision de François, 08/12 ; modèle BUDGET.belgique et BUDGET.italy dans budget.js). 1) Données : python3 tools/budget/eurostat_extract.py CZ 2005 2024 (fichiers Eurostat officiels de tools/budget/raw/, téléchargés le 08/12 ; extraction validée sur la France, 160 valeurs identiques). Construis BUDGET.czechia exactement au format de BUDGET.belgique : y0 2005, y1 2024, cat (soc, hea, edu, eco, int, def, sec, oth), tot, m0 2005, debt, defc (= deficit de l'extraction) et gdp sur 2005-2025 (relance l'extraction avec 2005 2025 pour ces trois séries ; ne garde que les années présentes, sans null en fin de série). Ne recopie aucun chiffre à la main. 2) Bandes « qui dirigeait » : pres = chefs du gouvernement depuis le 1er janvier 2005 jusqu'à aujourd'hui (fin 2026-12-31), [début, fin, nom, orientation l/c/r/n], dates exactes de prise de fonction lues sur une source officielle (site du gouvernement ou du parlement) ; orientation = celle du parti du chef du gouvernement selon la position gauche-droite de sa fiche parti si elle existe (même règle que Belgique et Italie : n = sans parti ou technocrate) ; pm = []. 3) Ajoute BUDGET.czechia dans budget.js après le dernier bloc, sans toucher aux autres. node -e sur budget.js. 4) Note de méthode du pays (champ method, en, fr, es) : une phrase sur la source Eurostat et l'année des données, si elle n'y est pas. 5) Contrôles habituels (prer_fr_all.py, static_all.py, allc.py BAD 0 / ERR 0) et captures de l'onglet gouvernement et des Chiffres clés à 390 et 1366 px. Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-budget.md.",
+   "note": "graphique budgétaire (Eurostat)",
+   "added": "2026-12-08"
+  },
+  {
+   "slug": "hungary",
+   "key": "hungary",
+   "status": "prog",
+   "kind": "budget",
+   "instructions": "Graphique budgétaire « Où va l'argent public » (décision de François, 08/12 ; modèle BUDGET.belgique et BUDGET.italy dans budget.js). 1) Données : python3 tools/budget/eurostat_extract.py HU 2005 2024 (fichiers Eurostat officiels de tools/budget/raw/, téléchargés le 08/12 ; extraction validée sur la France, 160 valeurs identiques). Construis BUDGET.hungary exactement au format de BUDGET.belgique : y0 2005, y1 2024, cat (soc, hea, edu, eco, int, def, sec, oth), tot, m0 2005, debt, defc (= deficit de l'extraction) et gdp sur 2005-2025 (relance l'extraction avec 2005 2025 pour ces trois séries ; ne garde que les années présentes, sans null en fin de série). Ne recopie aucun chiffre à la main. 2) Bandes « qui dirigeait » : pres = chefs du gouvernement depuis le 1er janvier 2005 jusqu'à aujourd'hui (fin 2026-12-31), [début, fin, nom, orientation l/c/r/n], dates exactes de prise de fonction lues sur une source officielle (site du gouvernement ou du parlement) ; orientation = celle du parti du chef du gouvernement selon la position gauche-droite de sa fiche parti si elle existe (même règle que Belgique et Italie : n = sans parti ou technocrate) ; pm = []. 3) Ajoute BUDGET.hungary dans budget.js après le dernier bloc, sans toucher aux autres. node -e sur budget.js. 4) Note de méthode du pays (champ method, en, fr, es) : une phrase sur la source Eurostat et l'année des données, si elle n'y est pas. 5) Contrôles habituels (prer_fr_all.py, static_all.py, allc.py BAD 0 / ERR 0) et captures de l'onglet gouvernement et des Chiffres clés à 390 et 1366 px. Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-budget.md.",
+   "note": "graphique budgétaire (Eurostat)",
+   "added": "2026-12-08"
+  },
+  {
+   "slug": "romania",
+   "key": "romania",
+   "status": "prog",
+   "kind": "budget",
+   "instructions": "Graphique budgétaire « Où va l'argent public » (décision de François, 08/12 ; modèle BUDGET.belgique et BUDGET.italy dans budget.js). 1) Données : python3 tools/budget/eurostat_extract.py RO 2005 2024 (fichiers Eurostat officiels de tools/budget/raw/, téléchargés le 08/12 ; extraction validée sur la France, 160 valeurs identiques). Construis BUDGET.romania exactement au format de BUDGET.belgique : y0 2005, y1 2024, cat (soc, hea, edu, eco, int, def, sec, oth), tot, m0 2005, debt, defc (= deficit de l'extraction) et gdp sur 2005-2025 (relance l'extraction avec 2005 2025 pour ces trois séries ; ne garde que les années présentes, sans null en fin de série). Ne recopie aucun chiffre à la main. 2) Bandes « qui dirigeait » : pres = chefs du gouvernement depuis le 1er janvier 2005 jusqu'à aujourd'hui (fin 2026-12-31), [début, fin, nom, orientation l/c/r/n], dates exactes de prise de fonction lues sur une source officielle (site du gouvernement ou du parlement) ; orientation = celle du parti du chef du gouvernement selon la position gauche-droite de sa fiche parti si elle existe (même règle que Belgique et Italie : n = sans parti ou technocrate) ; pm = []. 3) Ajoute BUDGET.romania dans budget.js après le dernier bloc, sans toucher aux autres. node -e sur budget.js. 4) Note de méthode du pays (champ method, en, fr, es) : une phrase sur la source Eurostat et l'année des données, si elle n'y est pas. 5) Contrôles habituels (prer_fr_all.py, static_all.py, allc.py BAD 0 / ERR 0) et captures de l'onglet gouvernement et des Chiffres clés à 390 et 1366 px. Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-budget.md.",
+   "note": "graphique budgétaire (Eurostat)",
+   "added": "2026-12-08"
+  },
+  {
    "slug": "azerbaijan",
    "key": "azerbaijan",
    "status": "prog",
