@@ -686,3 +686,37 @@ POWER.hungary={asOf:"2026-12-08",
    "Gobierno: el primer ministro y los 16 ministros que juraron el 12 de mayo de 2026 (Telex). Tisza gobierna en solitario; Telex no indica la afiliación de cada ministro, así que todos se cuentan bajo Tisza.")
  ]
 };
+// Romania: who holds power (8 Dec 2026). Semi-presidential system like France: no presidential flag.
+// The Chamber of Deputies' group page could not be read; the chart shows the Senate (official list of groups).
+POWER.romania={asOf:"2026-12-08",
+ chamber:{name:L3("Senate (elected 1 December 2024)","Sénat (élu le 1er décembre 2024)","Senado (elegido el 1 de diciembre de 2024)"),total:134,majority:68,
+  src:"https://www.senat.ro/EnumGrupuri.aspx",
+  groups:[
+   [L3("PSD","PSD","PSD"),44,"psd","gov"],
+   [L3("USR","USR","USR"),18,"usr","out"],
+   [L3("UDMR","UDMR","UDMR"),10,"udmr","out"],
+   [L3("PNL","PNL","PNL"),25,"pnl","out"],
+   [L3("Non-affiliated senators","Sénateurs non affiliés","Senadores no adscritos"),7,null,"out"],
+   [L3("AUR","AUR","AUR"),30,"aur","out"]
+  ]},
+ cabinet:{name:L3("Niculescu government (PSD and independents, since 20 October 2026)","Gouvernement Niculescu (PSD et indépendants, depuis le 20 octobre 2026)","Gobierno Niculescu (PSD e independientes, desde el 20 de octubre de 2026)"),total:18,
+  src:"https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-a-semnat-decretul-de-numire-a-guvernului-niculescu-costreie-si-neculaescu-eliberati-din-functiile-anterioare-4001119",
+  parts:[
+   [L3("PSD (incl. Deputy Prime Minister and Interior Minister Marian Neacșu)","PSD (dont le vice-Premier ministre et ministre de l'Intérieur Marian Neacșu)","PSD (incl. el vice primer ministro y ministro del Interior Marian Neacșu)"),12,"psd","gov"],
+   [L3("Independents (incl. Prime Minister Luca Niculescu and Finance Minister Alexandru Nazare)","Indépendants (dont le Premier ministre Luca Niculescu et le ministre des Finances Alexandru Nazare)","Independientes (incl. el primer ministro Luca Niculescu y el ministro de Hacienda Alexandru Nazare)"),6,null,"gov"]
+  ]},
+ head:L3("President: Nicușor Dan, directly elected in May 2025 for five years; he designates the Prime Minister. Prime Minister: Luca Niculescu (independent), since 20 October 2026. The government needs the confidence of the Chamber of Deputies and the Senate sitting together: it won 280 votes, with 233 needed.",
+  "Président : Nicușor Dan, élu au suffrage direct en mai 2025 pour cinq ans ; il désigne le Premier ministre. Premier ministre : Luca Niculescu (indépendant), depuis le 20 octobre 2026. Le gouvernement doit obtenir la confiance de la Chambre des députés et du Sénat réunis : il a obtenu 280 voix, pour 233 nécessaires.",
+  "Presidente: Nicușor Dan, elegido por sufragio directo en mayo de 2025 para cinco años; designa al primer ministro. Primer ministro: Luca Niculescu (independiente), desde el 20 de octubre de 2026. El Gobierno necesita la confianza de la Cámara de Diputados y el Senado reunidos: obtuvo 280 votos, cuando hacían falta 233."),
+ notes:[
+  L3("Why the Senate: the government is invested by both chambers together (331 deputies and 134 senators), and the Chamber of Deputies' official page of groups could not be read by our tools. Seats: the Senate's official list of groups, which gives no date (consulted on 8 December 2026). PSD now has 44 senators, against 37 elected in 2024; the 7 non-affiliated senators have no card and their place in the chart is indicative.",
+   "Pourquoi le Sénat : le gouvernement est investi par les deux chambres réunies (331 députés et 134 sénateurs), et la page officielle des groupes de la Chambre des députés n'a pas pu être lue par nos outils. Sièges : liste officielle des groupes du Sénat, non datée (consultée le 8 décembre 2026). Le PSD compte désormais 44 sénateurs, contre 37 élus en 2024 ; les 7 sénateurs non affiliés n'ont pas de fiche et leur place dans le graphique est indicative.",
+   "Por qué el Senado: el Gobierno lo invisten las dos cámaras reunidas (331 diputados y 134 senadores), y nuestras herramientas no pudieron leer la página oficial de grupos de la Cámara de Diputados. Escaños: lista oficial de grupos del Senado, sin fecha (consultada el 8 de diciembre de 2026). El PSD tiene ahora 44 senadores, frente a los 37 elegidos en 2024; los 7 senadores no adscritos no tienen ficha y su lugar en el gráfico es indicativo."),
+  L3("Outside the government: PNL, UDMR and the national minorities voted for the cabinet and stay outside it (Radio Romania International, 21 October 2026); PNL signed an agreement not to file or vote for a censure motion before 1 March 2027, unless the agreement is breached (Digi24). AUR and USR voted against. The chart shows only who is in the government.",
+   "Hors du gouvernement : le PNL, l'UDMR et les minorités nationales ont voté pour le cabinet sans y entrer (Radio Roumanie Internationale, 21 octobre 2026) ; le PNL a signé un accord par lequel il s'engage à ne déposer ni voter de motion de censure avant le 1er mars 2027, sauf manquement à l'accord (Digi24). L'AUR et l'USR ont voté contre. Le graphique indique seulement qui est au gouvernement.",
+   "Fuera del Gobierno: el PNL, la UDMR y las minorías nacionales votaron a favor del gabinete sin entrar en él (Radio Rumanía Internacional, 21 de octubre de 2026); el PNL firmó un acuerdo por el que se compromete a no presentar ni votar una moción de censura antes del 1 de marzo de 2027, salvo incumplimiento del acuerdo (Digi24). AUR y USR votaron en contra. El gráfico solo indica quién está en el Gobierno."),
+  L3("Government: the Prime Minister and the ministers named in the appointment decree of 20 October 2026 (Digi24): 12 PSD, including one delegate minister, and 7 independents. Energy Minister Dumitru Chisăliță (independent) resigned on 6 December 2026 and the Prime Minister holds the post in the interim, so 18 members are counted.",
+   "Gouvernement : le Premier ministre et les ministres nommés par le décret du 20 octobre 2026 (Digi24) : 12 PSD, dont un ministre délégué, et 7 indépendants. Le ministre de l'Énergie Dumitru Chisăliță (indépendant) a démissionné le 6 décembre 2026 et le Premier ministre assure l'intérim : 18 membres sont donc comptés.",
+   "Gobierno: el primer ministro y los ministros nombrados por el decreto del 20 de octubre de 2026 (Digi24): 12 del PSD, incluido un ministro delegado, y 7 independientes. El ministro de Energía Dumitru Chisăliță (independiente) dimitió el 6 de diciembre de 2026 y el primer ministro ocupa el cargo de forma interina, por lo que se cuentan 18 miembros.")
+ ]
+};
