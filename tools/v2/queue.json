@@ -1458,12 +1458,15 @@
   {
    "slug": "united-states",
    "key": "usa",
-   "status": "doing",
+   "status": "done",
    "kind": "maj",
    "instructions": "Mise à niveau au modèle France (audit du 3/12, décision de François) : ajoute seulement ce qui manque à cette fiche : note « Méthode et données manquantes » (champ method, règle countries/METHOD-NOTE-RULE.md) ; hémicycle et composition du gouvernement (POWER[k] dans power.js, modèle POWER.france ; presidential:1 si régime présidentiel). Référence : claude/checklist-fiche-pays.md (sections 18 et suivantes) et countries/BRIEF.md ; regarde l'implémentation France dans le code et fais pareil. Texte en anglais, français et espagnol (règle miroir : node tools/check-mirror.js doit passer). Sources officielles ou médias de media.rec de la fiche ; ce qui ne se source pas reste absent et est expliqué dans la note de méthode. Pour un pays non libre : médias d'État seulement pour les annonces officielles, faits sur le régime via l'ONU ou des publications officielles étrangères. Ne touche ni aux V2PROP, ni aux fiches partis, ni aux autres pays. Contrôles habituels (node, validate.js sur la fiche si elle est dans countries/, prer_fr_all.py, static_all.py, allc.py : BAD 0 / ERR 0, captures des onglets concernés). Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-maj.md (ce qui est ajouté, sources, ce qui manque et pourquoi).",
    "note": "mise à niveau modèle France : method, power",
    "since": "2026-12-08T11:44Z",
-   "by": "tâche planifiée (session_01K5LCGoUe235wZHudFXhkPT)"
+   "by": "tâche planifiée (session_01K5LCGoUe235wZHudFXhkPT)",
+   "done": "2026-12-08T12:20Z",
+   "date": "2026-12-08",
+   "result": "Mise à niveau : note de méthode (usa.method, EN/FR/ES, 222 mots en anglais) et POWER.usa (Chambre sortante, 119e Congrès : R 218, D 214, 1 indépendant, 2 vacants, Radio-TV Gallery au 30/11 ; presidential:1 ; pas de cabinet par parti, expliqué). À décider : fiches partis encore aux résultats AP du 12/11."
   },
   {
    "slug": "austria",
