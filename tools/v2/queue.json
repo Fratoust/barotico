@@ -1416,7 +1416,7 @@
   {
    "slug": "belarus",
    "key": "belarus",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "rpts"
    ],
@@ -1424,7 +1424,10 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-08T08:44Z",
-   "by": "tâche planifiée (session_01K5LCGrrAf5sS4nN6qwE75A)"
+   "by": "tâche planifiée (session_01K5LCGrrAf5sS4nN6qwE75A)",
+   "done": "2026-12-08T08:49Z",
+   "date": "2026-12-08",
+   "result": "rpts : aucun bloc 10 propositions (lien prog 2025 déjà présent, rien à ajouter). rpts.by/ru/2025, /en/2025 et /ru/priorities : texte du programme rendu en JavaScript, illisible ; PDF du programme 2023 sur minjust.gov.by : robots.txt injoignable ; aucune autre copie officielle trouvée. Le canal Telegram officiel du parti (t.me/rpts_by, message du 7 janvier 2025) confirme que le programme « Беларусь 2030 » est publié sur rpts.by/2025 : le lien existant est donc confirmé. Rien modifié dans main.js ni countries/belarus.js."
   },
   {
    "slug": "azerbaijan",
