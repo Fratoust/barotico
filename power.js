@@ -626,3 +626,37 @@ POWER.austria={asOf:"2026-12-08",
    "Gobierno: los 14 ministros, contados según el equipo de partido que los propuso en la jura del 3 de marzo de 2025 (ORF). La lista del Gobierno federal publicada por el Parlamento, modificada por última vez el 3 de octubre de 2026, nombra a las mismas personas; Claudia Plakolm (ÖVP) se llama ahora Claudia Bauer. No se cuentan los siete secretarios de Estado (ÖVP 3, SPÖ 3, NEOS 1).")
  ]
 };
+// Czechia: who holds power (8 Dec 2026). Parliamentary system: no presidential flag.
+POWER.czechia={asOf:"2026-12-08",
+ chamber:{name:L3("Chamber of Deputies (elected 3-4 October 2025)","Chambre des députés (élue les 3 et 4 octobre 2025)","Cámara de Diputados (elegida el 3 y 4 de octubre de 2025)"),total:200,majority:101,
+  src:"https://www.psp.cz/sqw/text/snem.sqw?id=165",
+  groups:[
+   [L3("Pirates (incl. 2 Greens)","Pirates (dont 2 Verts)","Piratas (incl. 2 Verdes)"),18,"pirati","out"],
+   [L3("STAN","STAN","STAN"),22,"stan","out"],
+   [L3("KDU-ČSL","KDU-ČSL","KDU-ČSL"),16,"kdu","out"],
+   [L3("ANO","ANO","ANO"),79,"ano","gov"],
+   [L3("Non-attached (David Pražák, ex-ANO)","Non-inscrit (David Pražák, ex-ANO)","No adscrito (David Pražák, ex-ANO)"),1,null,"out"],
+   [L3("TOP 09","TOP 09","TOP 09"),9,"top09","out"],
+   [L3("ODS","ODS","ODS"),27,"ods","out"],
+   [L3("Motoristé sobě","Motoristé sobě","Motoristé sobě"),13,"motoriste","gov"],
+   [L3("SPD","SPD","SPD"),15,"spd","gov"]
+  ]},
+ cabinet:{name:L3("Babiš government (ANO-SPD-Motoristé, since December 2025)","Gouvernement Babiš (ANO-SPD-Motoristé, depuis décembre 2025)","Gobierno Babiš (ANO-SPD-Motoristé, desde diciembre de 2025)"),total:16,
+  src:"https://vlada.gov.cz/en/clenove-vlady/ministri/",
+  parts:[
+   [L3("ANO (incl. Prime Minister Andrej Babiš)","ANO (dont le Premier ministre Andrej Babiš)","ANO (incl. el primer ministro Andrej Babiš)"),9,"ano","gov"],
+   [L3("Motoristé sobě (incl. Foreign Minister Petr Macinka)","Motoristé sobě (dont le ministre des Affaires étrangères Petr Macinka)","Motoristé sobě (incl. el ministro de Exteriores Petr Macinka)"),4,"motoriste","gov"],
+   [L3("Nominated by SPD (incl. Defence Minister Jaromír Zůna)","Proposés par le SPD (dont le ministre de la Défense Jaromír Zůna)","Propuestos por el SPD (incl. el ministro de Defensa Jaromír Zůna)"),3,"spd","gov"]
+  ]},
+ head:L3("President: Petr Pavel, directly elected for five years; he appoints the Prime Minister and, on the Prime Minister's proposal, the ministers. Prime Minister: Andrej Babiš (ANO), since December 2025; the government won the Chamber's confidence on 15 January 2026 with the 108 coalition votes.",
+  "Président : Petr Pavel, élu au suffrage direct pour cinq ans ; il nomme le Premier ministre et, sur sa proposition, les ministres. Premier ministre : Andrej Babiš (ANO), depuis décembre 2025 ; le gouvernement a obtenu la confiance de la Chambre le 15 janvier 2026 avec les 108 voix de la coalition.",
+  "Presidente: Petr Pavel, elegido por sufragio directo para cinco años; nombra al primer ministro y, a propuesta de este, a los ministros. Primer ministro: Andrej Babiš (ANO), desde diciembre de 2025; el Gobierno obtuvo la confianza de la Cámara el 15 de enero de 2026 con los 108 votos de la coalición."),
+ notes:[
+  L3("Seats: the Chamber's official list of members on 24 October 2026 (ANO 80, ODS 27, STAN 22, Pirates 18, KDU-ČSL 16, SPD 15, Motoristé 13, TOP 09 9), then one change: David Pražák left ANO at the end of October 2026 and stayed in the Chamber as a non-attached deputy (ČTK via CNN Prima News, 27 October; Seznam Zprávy, 6 December: he is the only one). The coalition clubs now hold 107 seats instead of the 108 won in 2025. He has no card; his place in the chart is indicative.",
+   "Sièges : liste officielle des députés au 24 octobre 2026 (ANO 80, ODS 27, STAN 22, Pirates 18, KDU-ČSL 16, SPD 15, Motoristé 13, TOP 09 9), puis un changement : David Pražák a quitté l'ANO fin octobre 2026 et reste à la Chambre comme député non inscrit (ČTK via CNN Prima News, 27 octobre ; Seznam Zprávy, 6 décembre : il est le seul). Les groupes de la coalition comptent désormais 107 sièges au lieu des 108 obtenus en 2025. Il n'a pas de fiche ; sa place dans le graphique est indicative.",
+   "Escaños: lista oficial de diputados a 24 de octubre de 2026 (ANO 80, ODS 27, STAN 22, Piratas 18, KDU-ČSL 16, SPD 15, Motoristé 13, TOP 09 9), y después un cambio: David Pražák dejó ANO a finales de octubre de 2026 y sigue en la Cámara como diputado no adscrito (ČTK vía CNN Prima News, 27 de octubre; Seznam Zprávy, 6 de diciembre: es el único). Los grupos de la coalición suman ahora 107 escaños en lugar de los 108 obtenidos en 2025. No tiene ficha; su lugar en el gráfico es indicativo."),
+  L3("Government: the Prime Minister and the 15 ministers listed by the Government Office (December 2026), counted by the party that nominated them (CNN Prima News, 15 December 2025): ANO 9, including Health Minister Adam Vojtěch, put forward by ANO; SPD 3; Motoristé 4, including Environment Minister Igor Červený, appointed on 23 February 2026 after the President refused to appoint Filip Turek.",
+   "Gouvernement : le Premier ministre et les 15 ministres listés par l'Office du gouvernement (décembre 2026), comptés selon le parti qui les a proposés (CNN Prima News, 15 décembre 2025) : ANO 9, dont le ministre de la Santé Adam Vojtěch, proposé par l'ANO ; SPD 3 ; Motoristé 4, dont le ministre de l'Environnement Igor Červený, nommé le 23 février 2026 après le refus du président de nommer Filip Turek.",
+   "Gobierno: el primer ministro y los 15 ministros que enumera la Oficina del Gobierno (diciembre de 2026), contados según el partido que los propuso (CNN Prima News, 15 de diciembre de 2025): ANO 9, incluido el ministro de Sanidad Adam Vojtěch, propuesto por ANO; SPD 3; Motoristé 4, incluido el ministro de Medio Ambiente Igor Červený, nombrado el 23 de febrero de 2026 después de que el presidente se negara a nombrar a Filip Turek.")
+ ]
+};
