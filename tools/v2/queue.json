@@ -1400,14 +1400,18 @@
   {
    "slug": "serbia",
    "key": "serbia",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "sns"
    ],
    "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
    "added": "2026-12-03",
    "kind": "prog",
-   "since": "2026-12-08T07:44Z"
+   "since": "2026-12-08T07:44Z",
+   "by": "tâche planifiée (session_01K5LCGqF7ULUQFfUgYw7BMT)",
+   "done": "2026-12-08T07:55Z",
+   "date": "2026-12-08",
+   "result": "sns : aucun lien ni bloc 10 propositions. Seul programme écrit repéré : « Bela knjiga – Programom do promena » (titre visible dans les résultats de recherche pour sns.org.rs/lat/o-nama/program-sns et sns.org.rs/o-nama/program-srpske-napredne-stranke), contenu et date non vérifiables : tout le domaine sns.org.rs refuse la lecture automatique (www, senta, medijana : erreur client) ; copie Wayback Machine non lue (autorisation d'accès non accordée en passage automatique). Plan « Srbija 2030/2035 » : stratégie nationale présentée par le président, connue par la presse, pas un programme du parti. Rapport préliminaire OSCE/BIDDH (26/10/2026) : campagne centrée sur la stabilité, l'économie, les infrastructures et la sécurité, sans mention d'un programme écrit. Rien modifié dans main.js ni countries/serbia.js."
   },
   {
    "slug": "belarus",
