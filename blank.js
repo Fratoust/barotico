@@ -720,3 +720,51 @@ BLANK.northkorea={
  note:L3("Barotico recommends no way of voting. This block only describes the rules and the official figures.","Barotico ne recommande aucune façon de voter. Ce bloc décrit seulement les règles et les chiffres officiels.","Barotico no recomienda ninguna forma de votar. Este bloque solo describe las normas y las cifras oficiales.")
 };
 })();
+// ---- Hungary (8 Dec 2026, upgrade to the France model) ----
+(function(){
+var U={
+ huVe:"https://njt.jog.gov.hu/jogszabaly/2013-36-00-00",
+ huHow:"https://telex.hu/belfold/2026/04/12/valasztasi-kisokos-aprilis-12-orszaggyulesi-valasztas-magyarazo-kerdesek-valaszok",
+ huNvi:"https://portal-api.valasztas.hu/files/697781cbaf353d0002c0b904/2026_press_fuzet.pdf",
+ huAlap:"https://njt.jog.gov.hu/jogszabaly/2011-4301-02-00",
+ huPost:"https://telex.hu/belfold/2026/04/16/84-szazalekot-kapott-a-fidesz-a-listakra-leadott-levelszavazatokban",
+ huRef22:"https://telex.hu/valasztas-2022/2022/04/04/nepszavazas-ervenytelen-szavazat-aranya-szazalek-hatter-tarsasag-kampany-lmbtq"
+};
+BLANK.hungary={
+ lead:L3("In Hungary, there is no blank vote: a ballot with no valid mark is invalid. In referendums, though, invalid ballots have already decided the outcome.",
+   "En Hongrie, il n'existe pas de vote blanc : un bulletin sans marque valable est invalide. Aux référendums, pourtant, les bulletins invalides ont déjà décidé de l'issue.",
+   "En Hungría no existe el voto en blanco: una papeleta sin marca válida es nula. En los referendos, sin embargo, las papeletas nulas ya han decidido el resultado."),
+ what:[
+  [L3("Valid vote: two crossing lines (+ or x) drawn in pen in the circle next to a candidate or above a list. Voters get two ballots, one for a district candidate and one for a party list.",
+     "Vote valable : deux traits qui se croisent (+ ou x), tracés au stylo dans le cercle à côté d'un candidat ou au-dessus d'une liste. Chaque électeur reçoit deux bulletins, l'un pour un candidat de circonscription, l'autre pour une liste.",
+     "Voto válido: dos líneas que se cruzan (+ o x), trazadas con bolígrafo en el círculo junto a un candidato o encima de una lista. Cada votante recibe dos papeletas, una para un candidato de distrito y otra para una lista."),U.huVe],
+  [L3("A filled-in circle, a dot or marks for more than one choice do not count, and a ballot without the official stamp is invalid.",
+     "Un cercle colorié, un point ou des marques pour plus d'un choix ne comptent pas, et un bulletin sans le cachet officiel est invalide.",
+     "Un círculo coloreado, un punto o marcas para más de una opción no cuentan, y una papeleta sin el sello oficial es nula."),U.huHow],
+  [L3("A ballot that contains no valid vote, such as one left empty, is invalid. Notes written on the ballot do not by themselves cancel a valid vote.",
+     "Un bulletin qui ne contient aucun vote valable, par exemple laissé vide, est invalide. Des mots écrits sur le bulletin n'annulent pas à eux seuls un vote valable.",
+     "Una papeleta sin ningún voto válido, por ejemplo vacía, es nula. Las notas escritas en la papeleta no anulan por sí solas un voto válido."),U.huVe]
+ ],
+ count:[
+  [L3("Invalid ballots are set aside and counted separately, with the reason written on the back. They go to no one: the 5% threshold for list seats is calculated on the valid votes cast for lists.",
+     "Les bulletins invalides sont mis à part et comptés séparément, avec le motif inscrit au dos. Ils ne vont à personne : le seuil de 5 % pour les sièges de liste se calcule sur les votes valables donnés aux listes.",
+     "Las papeletas nulas se apartan y se cuentan por separado, con el motivo escrito al dorso. No van a nadie: el umbral del 5 % para los escaños de lista se calcula sobre los votos válidos a las listas."),U.huNvi],
+  [L3("A national referendum is valid only if more than half of all registered voters cast a valid vote (Fundamental Law, Article 8). An invalid ballot does not count towards that threshold.",
+     "Un référendum national n'est valable que si plus de la moitié de l'ensemble des électeurs inscrits ont voté valablement (Loi fondamentale, article 8). Un bulletin invalide ne compte pas pour ce seuil.",
+     "Un referéndum nacional solo es válido si más de la mitad de todos los electores inscritos vota de forma válida (Ley Fundamental, artículo 8). Una papeleta nula no cuenta para ese umbral."),U.huAlap]
+ ],
+ nums:[
+  [5.3,L3("of the 356,332 postal vote packets received for the April 2026 election were rejected (18,893), because the identity declaration was invalid or missing, or for other defects such as a packet that arrived open.",
+     "des 356 332 enveloppes de vote par correspondance reçues pour les élections d'avril 2026 ont été écartées (18 893), parce que la déclaration d'identité était invalide ou manquait, ou pour d'autres défauts, comme une enveloppe arrivée ouverte.",
+     "de los 356.332 sobres de voto por correo recibidos para las elecciones de abril de 2026 fueron rechazados (18.893), porque la declaración de identidad era inválida o faltaba, o por otros defectos, como un sobre que llegó abierto."),U.huPost],
+  [30.4,L3("of ballots cast in the April 2022 referendum on four government questions were invalid: a record. Fourteen civil groups, including Háttér and Amnesty International, had urged voters to mark both yes and no; the previous record was about 6%, in the 2016 referendum.",
+     "des bulletins déposés au référendum d'avril 2022 sur quatre questions du gouvernement étaient invalides : un record. Quatorze associations, dont Háttér et Amnesty International, avaient appelé à cocher à la fois oui et non ; le précédent record était d'environ 6\u00a0%, au référendum de 2016.",
+     "de las papeletas depositadas en el referéndum de abril de 2022 sobre cuatro preguntas del Gobierno fueron nulas: un récord. Catorce organizaciones, entre ellas Háttér y Amnistía Internacional, habían llamado a marcar a la vez sí y no; el récord anterior era de un 6\u00a0% aproximadamente, en el referéndum de 2016."),U.huRef22]
+ ],
+ impact:[
+  [L3("In a parliamentary election, an invalid ballot changes no seat. In a referendum it can change the result: in 2022, “no” won about 95% of valid votes on each question, but the referendum was invalid because fewer than 4,107,652 voters, half of the electorate, voted validly.",
+     "À une élection législative, un bulletin invalide ne change aucun siège. À un référendum, il peut changer le résultat : en 2022, le « non » a obtenu environ 95 % des votes valables à chaque question, mais le référendum a été invalide, car moins de 4 107 652 électeurs, la moitié des inscrits, ont voté valablement.",
+     "En unas legislativas, una papeleta nula no cambia ningún escaño. En un referéndum puede cambiar el resultado: en 2022, el «no» obtuvo cerca del 95 % de los votos válidos en cada pregunta, pero el referéndum fue inválido porque menos de 4.107.652 electores, la mitad del censo, votaron de forma válida."),U.huRef22]
+ ]
+};
+})();

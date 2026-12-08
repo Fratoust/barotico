@@ -660,3 +660,29 @@ POWER.czechia={asOf:"2026-12-08",
    "Gobierno: el primer ministro y los 15 ministros que enumera la Oficina del Gobierno (diciembre de 2026), contados según el partido que los propuso (CNN Prima News, 15 de diciembre de 2025): ANO 9, incluido el ministro de Sanidad Adam Vojtěch, propuesto por ANO; SPD 3; Motoristé 4, incluido el ministro de Medio Ambiente Igor Červený, nombrado el 23 de febrero de 2026 después de que el presidente se negara a nombrar a Filip Turek.")
  ]
 };
+POWER.hungary={asOf:"2026-12-08",
+ chamber:{name:L3("National Assembly (Országgyűlés, elected 12 April 2026)","Assemblée nationale (Országgyűlés, élue le 12 avril 2026)","Asamblea Nacional (Országgyűlés, elegida el 12 de abril de 2026)"),total:199,majority:100,
+  src:"https://telex.hu/belfold/2026/04/27/parlamenti-kepviselok-keret-tiszteletdij-frakcio-tamogatas-tisza-part-fidesz",
+  groups:[
+   [L3("Tisza","Tisza","Tisza"),141,"tisza","gov"],
+   [L3("Fidesz","Fidesz","Fidesz"),44,"fidesz","out"],
+   [L3("KDNP (joint list with Fidesz)","KDNP (liste commune avec le Fidesz)","KDNP (lista conjunta con el Fidesz)"),8,"fidesz","out"],
+   [L3("Mi Hazánk","Mi Hazánk","Mi Hazánk"),6,"mihazank","out"]
+  ]},
+ cabinet:{name:L3("Magyar government (Tisza, since May 2026)","Gouvernement Magyar (Tisza, depuis mai 2026)","Gobierno de Magyar (Tisza, desde mayo de 2026)"),total:17,
+  src:"https://telex.hu/belfold/2026/05/12/felallt-magyar-peter-vezetesevel-az-uj-kormany",
+  parts:[
+   [L3("Tisza: Prime Minister Péter Magyar and 16 ministers","Tisza : le Premier ministre Péter Magyar et 16 ministres","Tisza: el primer ministro Péter Magyar y 16 ministros"),17,"tisza","gov"]
+  ]},
+ head:L3("President: András Baka, elected by Parliament on 11 August 2026 by 140 votes to 6, in office since 19 August; he can return a law to Parliament once or refer it to the Constitutional Court. Prime Minister: Péter Magyar (Tisza), elected by Parliament on 9 May 2026 by 140 votes to 54.",
+  "Président : András Baka, élu par le Parlement le 11 août 2026 par 140 voix contre 6, en fonction depuis le 19 août ; il peut renvoyer une loi une fois au Parlement ou la soumettre à la Cour constitutionnelle. Premier ministre : Péter Magyar (Tisza), élu par le Parlement le 9 mai 2026 par 140 voix contre 54.",
+  "Presidente: András Baka, elegido por el Parlamento el 11 de agosto de 2026 por 140 votos a 6, en el cargo desde el 19 de agosto; puede devolver una ley una vez al Parlamento o enviarla al Tribunal Constitucional. Primer ministro: Péter Magyar (Tisza), elegido por el Parlamento el 9 de mayo de 2026 por 140 votos a 54."),
+ notes:[
+  L3("Seats: group sizes announced when the new parliament was formed (Telex, 27 April 2026): Tisza 141, Fidesz 44, KDNP 8, Mi Hazánk 6. Fidesz and KDNP ran on a joint list and share one card, but sit as two groups; Bence Rétvári leads the KDNP group (Telex, 16 November 2026). The parliament's website could not be read automatically, so any later change of group is not shown.",
+   "Sièges : effectifs des groupes annoncés à la formation du nouveau Parlement (Telex, 27 avril 2026) : Tisza 141, Fidesz 44, KDNP 8, Mi Hazánk 6. Le Fidesz et le KDNP se sont présentés sur une liste commune et partagent une fiche, mais siègent en deux groupes ; Bence Rétvári dirige le groupe KDNP (Telex, 16 novembre 2026). Le site du Parlement n'a pas pu être lu automatiquement : un éventuel changement de groupe ultérieur n'apparaît pas.",
+   "Escaños: tamaño de los grupos anunciado al constituirse el nuevo Parlamento (Telex, 27 de abril de 2026): Tisza 141, Fidesz 44, KDNP 8, Mi Hazánk 6. Fidesz y KDNP concurrieron en una lista conjunta y comparten ficha, pero forman dos grupos; Bence Rétvári dirige el grupo del KDNP (Telex, 16 de noviembre de 2026). La web del Parlamento no pudo leerse de forma automática, así que no aparece ningún cambio de grupo posterior."),
+  L3("Government: the Prime Minister and the 16 ministers sworn in on 12 May 2026 (Telex). Tisza governs alone; Telex does not give each minister's party membership, so all are counted under Tisza.",
+   "Gouvernement : le Premier ministre et les 16 ministres assermentés le 12 mai 2026 (Telex). Tisza gouverne seul ; Telex n'indique pas l'appartenance partisane de chaque ministre, tous sont donc comptés sous Tisza.",
+   "Gobierno: el primer ministro y los 16 ministros que juraron el 12 de mayo de 2026 (Telex). Tisza gobierna en solitario; Telex no indica la afiliación de cada ministro, así que todos se cuentan bajo Tisza.")
+ ]
+};
