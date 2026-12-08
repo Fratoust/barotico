@@ -1378,7 +1378,7 @@
   {
    "slug": "israel",
    "key": "israel",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "likud",
     "democrats",
@@ -1392,7 +1392,10 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-08T06:44Z",
-   "by": "tâche planifiée (session_01K5LCGoUUq9)"
+   "by": "tâche planifiée (session_01K5LCGoUUq9)",
+   "done": "2026-12-08T07:05Z",
+   "date": "2026-12-08",
+   "result": "prog : 2 liens (Ra'am : site du parti, priorités 2026 ; Sionisme religieux : page « Party platform », 2022) ; 10 propositions : 0 partis sur 7 demandés (Likoud, Démocrates, Ra'am, Otzma, UTJ, Shas, RZP sans bloc : pas de programme complet lisible), 4 partis sur 11 au total"
   },
   {
    "slug": "serbia",

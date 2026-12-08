@@ -3,6 +3,8 @@
 var U = {
   jlPlat26: "https://jointlist.org.il/assets/files/platform-2026-he.pdf",
   ybPlat26: "https://beytenu.org.il/party-platform/",
+  raamSite: "https://www.almowhada.org/",
+  rzpPlatform: "https://zionutdatit.org.il/en/party-platform/",
   n12InquiryNoWar: "https://www.mako.co.il/news-n12_magazine/2026_q3/Article-2470cd225e96f91027.htm",
   n12Liberman: "https://www.mako.co.il/news-n12_magazine/eb54fba84b900a10/Article-49d5e7dba23f1a1026.htm",
   n12Budget21First: "https://www.mako.co.il/news-money/2021_q3/Article-62a52f62ab7ab71027.htm",
@@ -600,7 +602,7 @@ BAROTICO.add("israel", {
               "Si estás pensando en votar a Ra'am, conviene mirar más allá de los eslóganes.\n\nEl plan de 30 000 millones de séqueles que obtuvo en 2021 para las localidades árabes fue recortado por el Gobierno siguiente.\n\nFirmó una lista conjunta de todos los partidos árabes en enero de 2026 y luego se presentó solo.\n\nSu promesa de acabar con los asesinatos en la sociedad árabe no se ha puesto a prueba desde 2022; allí fueron asesinadas 210 personas en 2026 hasta finales de noviembre.\n\nPara ser justos, fue el primer partido árabe en entrar en una coalición de gobierno, y sus votos sacaron adelante los primeros presupuestos en tres años y medio."),
   fin: { y: "2024", s: "State Comptroller, audit of Knesset factions' current accounts for 2024 (June 2026)", src: U.mev24, p: null,
          n: L3("Accumulated deficit of NIS 12.1 million at the end of 2024, the second largest after Likud; positive audit opinion.","Déficit cumulé de 12,1 millions de shekels fin 2024, le deuxième après le Likoud ; avis d'audit positif.","Déficit acumulado de 12,1 millones de séqueles a finales de 2024, el segundo tras el Likud; dictamen positivo.") },
-  prog: [] },
+  prog: [["2026", U.raamSite]] },
     { id: "yisraelbeitenu", born: {"y": 1999, "gov": "partner", "u": U.presYB}, name: "Yisrael Beitenu", full: "ישראל ביתנו", leader: "Avigdor Liberman",
   seats: L3("7 seats of 120 (Oct 2026)","7 sièges sur 120 (oct. 2026)","7 escaños de 120 (oct. 2026)"), role: "opp",
   pos: 0.7, style: "lean",
@@ -819,6 +821,6 @@ BAROTICO.add("israel", {
               "Si estás pensando en votar a Sionismo Religioso, conviene mirar más allá de los eslóganes.\n\nEn asentamientos cumplió: se aprobaron 22 nuevos en mayo de 2025. La soberanía, su «siguiente paso», no ha llegado.\n\nSu líder dirigió Finanzas. Prometió no subir impuestos; el IVA subió y los tramos se congelaron.\n\nLa Knéset, con votos del Likud, anuló su exención del IVA a las importaciones.\n\nAntes de votar, conviene preguntarse: ¿sus actos están a la altura de sus promesas?"),
   fin: { y: "2024", s: "State Comptroller, audit of Knesset factions' current accounts for 2024 (June 2026)", src: U.mev24, p: null,
          n: L3("Listed as National Union-Tkuma: accumulated surplus of NIS 10.5 million at the end of 2024; positive audit opinion. Zehut, its 2026 partner, had no seat and is not covered.","Inscrit sous le nom d'Union nationale-Tkuma : excédent cumulé de 10,5 millions de shekels fin 2024 ; avis d'audit positif. Zehout, son partenaire de 2026, n'avait pas de siège et n'est pas couvert.","Inscrito como Unión Nacional-Tkuma: superávit acumulado de 10,5 millones de séqueles a finales de 2024; dictamen positivo. Zehut, su socio en 2026, no tenía escaño y no figura.") },
-  prog: [] }
+  prog: [["2022", U.rzpPlatform]] }
   ]
 });
