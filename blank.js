@@ -768,3 +768,59 @@ BLANK.hungary={
  ]
 };
 })();
+// ---- Türkiye (9 Dec 2026, upgrade to the France model) ----
+(function(){
+var U={
+ trLaw298:"https://www.ysk.gov.tr/doc/dosyalar/docs/24Haziran2018/2018SecimTakvimi/298-Secim.pdf",
+ trRes23:"https://www.ysk.gov.tr/doc/dosyalar/docs/14Mayis2023/KesinSecimSonuclari/ULKE_GENELI_TOPLAMI_MM24.pdf",
+ trYsk1255:"https://www.ysk.gov.tr/doc/karar/dosya/45639002/2023-1255.pdf",
+ trYsk1269:"https://www.ysk.gov.tr/doc/karar/dosya/46610370/2023-1269.pdf",
+ trLaw7393:"https://cdn.tbmm.gov.tr/KKBSPublicFile/D27/Y5/T2/KanunMetni/6930f34e-39ca-41eb-b518-6998954157fc.html",
+ trLaw6271:"https://www.icisleri.gov.tr/kurumlar/icisleri.gov.tr/IcSite/illeridaresi/Secim_Mevzuati/43-6271-Sayili-Cumhurbaskani-Secimi-Kanunu.pdf",
+ trOdihr23:"https://odihr.osce.org/sites/default/files/f/documents/1/f/553966.pdf",
+ trOdihr17:"https://odihr.osce.org/sites/default/files/f/documents/6/2/324816.pdf"
+};
+BLANK.turkey={
+ lead:L3("In Türkiye, there is no blank vote: a ballot without the “Evet” stamp is invalid, and all invalid ballots are counted together, whatever the reason.",
+   "En Turquie, il n'existe pas de vote blanc : un bulletin sans le tampon « Evet » est invalide, et tous les bulletins invalides sont comptés ensemble, quel qu'en soit le motif.",
+   "En Turquía no existe el voto en blanco: una papeleta sin el sello «Evet» es nula, y todas las papeletas nulas se cuentan juntas, sea cual sea el motivo."),
+ what:[
+  [L3("Valid vote: in the booth, the voter presses the stamp marked “Evet” (“Yes”) or “Tercih” (“Choice”) in the box of one party or one candidate. The vote goes to the party or candidate whose box carries the stamp.",
+     "Vote valable : dans l'isoloir, l'électeur appose le tampon marqué « Evet » (« Oui ») ou « Tercih » (« Choix ») dans la case d'un seul parti ou d'un seul candidat. Le vote va au parti ou au candidat dont la case porte le tampon.",
+     "Voto válido: en la cabina, el votante estampa el sello con la palabra «Evet» («Sí») o «Tercih» («Elección») en la casilla de un solo partido o candidato. El voto va al partido o candidato cuya casilla lleva el sello."),U.trLaw298],
+  [L3("Invalid ballot: no stamp anywhere (an empty ballot), stamps in more than one box, a stamp spilling over into another party's box, any other sign, name, word, number or drawing, a badly torn ballot, or a ballot without the YSK watermark or the polling station's seal on the back.",
+     "Bulletin invalide : aucun tampon (bulletin vide), des tampons dans plusieurs cases, un tampon qui déborde sur la case d'un autre parti, tout autre signe, nom, mot, chiffre ou dessin, un bulletin très déchiré, ou un bulletin sans le filigrane du YSK ou sans le cachet du bureau de vote au dos.",
+     "Papeleta nula: ningún sello (papeleta vacía), sellos en más de una casilla, un sello que invade la casilla de otro partido, cualquier otra señal, nombre, palabra, número o dibujo, una papeleta muy rota, o una papeleta sin la marca de agua del YSK o sin el sello de la mesa al dorso."),U.trLaw298],
+  [L3("Still valid: a stain made without intent, stamp ink transferred when the ballot is folded, or several stamps in the same box. Since a 2018 law change, a watermarked ballot or envelope that the polling station forgot to seal also counts.",
+     "Reste valable : une tache faite sans intention, l'encre du tampon reportée par le pliage, ou plusieurs tampons dans la même case. Depuis une modification de la loi en 2018, un bulletin ou une enveloppe filigranés que le bureau a oublié de tamponner comptent aussi.",
+     "Sigue siendo válida: una mancha hecha sin intención, la tinta del sello transferida al doblar la papeleta, o varios sellos en la misma casilla. Desde una reforma de la ley en 2018, también cuenta una papeleta o un sobre con marca de agua que la mesa olvidó sellar."),U.trLaw298]
+ ],
+ count:[
+  [L3("Invalid ballots are counted and written in the polling station's report, with the reason. Official results show only valid and invalid votes: an empty ballot is mixed with all the others.",
+     "Les bulletins invalides sont comptés et inscrits au procès-verbal du bureau de vote, avec leur motif. Les résultats officiels ne distinguent que les votes valables et invalides : un bulletin vide est mêlé à tous les autres.",
+     "Las papeletas nulas se cuentan y se anotan en el acta de la mesa, con el motivo. Los resultados oficiales solo distinguen votos válidos y nulos: una papeleta vacía se mezcla con todas las demás."),U.trRes23],
+  [L3("They go to no one. The 7% threshold for seats is calculated on valid votes, and a presidential candidate needs more than half of the valid votes; otherwise a run-off is held between the top two.",
+     "Ils ne vont à personne. Le seuil de 7 % pour obtenir des sièges se calcule sur les votes valables, et un candidat à la présidence doit obtenir plus de la moitié des votes valables ; sinon, un second tour oppose les deux premiers.",
+     "No van a nadie. El umbral del 7 % para obtener escaños se calcula sobre los votos válidos, y un candidato presidencial necesita más de la mitad de los votos válidos; si no, hay segunda vuelta entre los dos primeros."),U.trLaw7393],
+  [L3("Voting is compulsory in parliamentary elections: the law provides a fine for voters who stay away without a legitimate excuse. According to OSCE observers, this provision has not been enforced for many years.",
+     "Voter est obligatoire aux élections législatives : la loi prévoit une amende pour les électeurs qui s'abstiennent sans excuse valable. Selon les observateurs de l'OSCE, cette règle n'est plus appliquée depuis de nombreuses années.",
+     "Votar es obligatorio en las elecciones legislativas: la ley prevé una multa para quien no vote sin una excusa legítima. Según los observadores de la OSCE, esta norma no se aplica desde hace muchos años."),U.trOdihr23]
+ ],
+ nums:[
+  [2.5,L3("of the ballots cast in the parliamentary election of 14 May 2023 were invalid: 1,393,307 out of 55,835,895 (Supreme Election Council, YSK).",
+     "des bulletins déposés aux législatives du 14 mai 2023 étaient invalides : 1 393 307 sur 55 835 895 (Conseil électoral suprême, YSK).",
+     "de las papeletas depositadas en las legislativas del 14 de mayo de 2023 fueron nulas: 1.393.307 de 55.835.895 (Consejo Electoral Supremo, YSK)."),U.trYsk1255],
+  [1.3,L3("of the ballots cast in the presidential run-off of 28 May 2023 were invalid: 684,288 out of 54,023,601 (YSK).",
+     "des bulletins déposés au second tour de la présidentielle du 28 mai 2023 étaient invalides : 684 288 sur 54 023 601 (YSK).",
+     "de las papeletas depositadas en la segunda vuelta presidencial del 28 de mayo de 2023 fueron nulas: 684.288 de 54.023.601 (YSK)."),U.trYsk1269]
+ ],
+ impact:[
+  [L3("An invalid ballot weighs on no result: seats and the presidential majority are calculated on valid votes only. In the 2023 run-off, Recep Tayyip Erdoğan's 52.18% was a share of the 53,339,313 valid votes.",
+     "Un bulletin invalide ne pèse sur aucun résultat : les sièges et la majorité présidentielle se calculent sur les seuls votes valables. Au second tour de 2023, les 52,18 % de Recep Tayyip Erdoğan étaient une part des 53 339 313 votes valables.",
+     "Una papeleta nula no pesa en ningún resultado: los escaños y la mayoría presidencial se calculan solo sobre los votos válidos. En la segunda vuelta de 2023, el 52,18 % de Recep Tayyip Erdoğan era una parte de los 53.339.313 votos válidos."),U.trYsk1269],
+  [L3("Ballot validity has already been disputed: during the count of the constitutional referendum of 16 April 2017, the YSK decided to accept ballots and envelopes without the polling station's seal. OSCE observers wrote that this went against the law and “undermined an important safeguard against fraud”; the number of ballots concerned was never given. A 2018 law change then made such watermarked ballots valid.",
+     "La validité des bulletins a déjà été contestée : pendant le dépouillement du référendum constitutionnel du 16 avril 2017, le YSK a décidé d'accepter des bulletins et des enveloppes sans le cachet du bureau de vote. Les observateurs de l'OSCE ont écrit que cette décision contredisait la loi et « affaiblissait une garantie importante contre la fraude » ; le nombre de bulletins concernés n'a jamais été communiqué. Une modification de la loi en 2018 a ensuite rendu valables ces bulletins filigranés.",
+     "La validez de las papeletas ya se ha disputado: durante el recuento del referéndum constitucional del 16 de abril de 2017, el YSK decidió aceptar papeletas y sobres sin el sello de la mesa. Los observadores de la OSCE escribieron que esa decisión contradecía la ley y «debilitaba una salvaguarda importante contra el fraude»; nunca se dio el número de papeletas afectadas. Una reforma de la ley en 2018 hizo después válidas esas papeletas con marca de agua."),U.trOdihr17]
+ ]
+};
+})();

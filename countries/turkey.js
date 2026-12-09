@@ -273,6 +273,93 @@ BAROTICO.add("turkey", {
                "Les liens vers les programmes sont laissés vides : nous n'avons pas ouvert les pages de programme des partis eux-mêmes. Les valeurs affichées viennent des manifestes, discours de congrès et déclarations des dirigeants rapportés par la presse nationale ; les montants d'aide publique viennent de la répartition 2026 publiée dans la presse.",
                "Los enlaces a programas quedan vacíos: no abrimos las páginas de programa de los propios partidos. Los valores declarados vienen de manifiestos, discursos de congreso y declaraciones de los dirigentes recogidos por la prensa nacional; las cifras de ayuda pública vienen del reparto de 2026 publicado en la prensa."),
 
+  srcs: {
+    fun: [
+      [L3("Halk TV: Özgür Özel and 91 deputies resign from the CHP and found YENİ Parti (24 Jul 2026)",
+          "Halk TV : Özgür Özel et 91 députés quittent le CHP et fondent YENİ Parti (24 juil. 2026)",
+          "Halk TV: Özgür Özel y 91 diputados dejan el CHP y fundan YENİ Parti (24 jul. 2026)"),
+        "https://halktv.com.tr/siyaset/son-dakika-ozgur-ozel-chpden-istifa-etti-video-paylasti-1044515h"],
+      [L3("Grand National Assembly of Türkiye: seat distribution by party (consulted 8 Dec 2026)",
+          "Grande Assemblée nationale de Turquie : répartition des sièges par parti (consultée le 8 déc. 2026)",
+          "Gran Asamblea Nacional de Turquía: reparto de escaños por partido (consultado el 8 dic. 2026)"),
+        "https://www.tbmm.gov.tr/sandalyedagilimi"]
+    ],
+    levels: [
+      [L3("Constitution of the Republic of Türkiye, official English translation (Articles 75, 101, 104, 106, 127, 146-148)",
+          "Constitution de la République de Turquie, traduction anglaise officielle (articles 75, 101, 104, 106, 127, 146 à 148)",
+          "Constitución de la República de Turquía, traducción oficial al inglés (artículos 75, 101, 104, 106, 127, 146 a 148)"),
+        "https://www.anayasa.gov.tr/media/7258/anayasa_eng.pdf"],
+      [L3("Grand National Assembly of Türkiye: seat distribution by party (consulted 8 Dec 2026)",
+          "Grande Assemblée nationale de Turquie : répartition des sièges par parti (consultée le 8 déc. 2026)",
+          "Gran Asamblea Nacional de Turquía: reparto de escaños por partido (consultado el 8 dic. 2026)"),
+        "https://www.tbmm.gov.tr/sandalyedagilimi"],
+      [L3("Supreme Election Council (YSK): decision 2023/1269, final results of the presidential run-off",
+          "Conseil électoral suprême (YSK) : décision 2023/1269, résultats définitifs du second tour de la présidentielle",
+          "Consejo Electoral Supremo (YSK): decisión 2023/1269, resultados definitivos de la segunda vuelta presidencial"),
+        "https://www.ysk.gov.tr/doc/karar/dosya/46610370/2023-1269.pdf"]
+    ],
+    law: [
+      [L3("Constitution of the Republic of Türkiye, official English translation (Articles 88, 89 and 104)",
+          "Constitution de la République de Turquie, traduction anglaise officielle (articles 88, 89 et 104)",
+          "Constitución de la República de Turquía, traducción oficial al inglés (artículos 88, 89 y 104)"),
+        "https://www.anayasa.gov.tr/media/7258/anayasa_eng.pdf"]
+    ],
+    hard: [
+      [L3("Parliamentary Assembly of the Council of Europe: PACE calls for the immediate release of the Mayor of Istanbul",
+          "Assemblée parlementaire du Conseil de l'Europe : l'APCE demande la libération immédiate du maire d'Istanbul",
+          "Asamblea Parlamentaria del Consejo de Europa: la APCE pide la liberación inmediata del alcalde de Estambul"),
+        "https://pace.coe.int/news/9851/pace-calls-for-the-immediate-release-of-the-mayor-of-istanbul-whose-arrest-and-detention-appear-politically-motivated-"],
+      [L3("Halk TV: Özgür Özel and 91 deputies resign from the CHP and found YENİ Parti (24 Jul 2026)",
+          "Halk TV : Özgür Özel et 91 députés quittent le CHP et fondent YENİ Parti (24 juil. 2026)",
+          "Halk TV: Özgür Özel y 91 diputados dejan el CHP y fundan YENİ Parti (24 jul. 2026)"),
+        "https://halktv.com.tr/siyaset/son-dakika-ozgur-ozel-chpden-istifa-etti-video-paylasti-1044515h"]
+    ],
+    why: [
+      [L3("Constitution of the Republic of Türkiye (1982), official English translation, as amended by Act No. 6771 of 2017",
+          "Constitution de la République de Turquie (1982), traduction anglaise officielle, modifiée par la loi n° 6771 de 2017",
+          "Constitución de la República de Turquía (1982), traducción oficial al inglés, modificada por la Ley n.º 6771 de 2017"),
+        "https://www.anayasa.gov.tr/media/7258/anayasa_eng.pdf"],
+      [L3("OSCE/ODIHR: final report on the constitutional referendum of 16 April 2017",
+          "OSCE/BIDDH : rapport final sur le référendum constitutionnel du 16 avril 2017",
+          "OSCE/OIDDH: informe final sobre el referéndum constitucional del 16 de abril de 2017"),
+        "https://odihr.osce.org/sites/default/files/f/documents/6/2/324816.pdf"]
+    ],
+    vote: [
+      [L3("Law No. 6271 on presidential elections (Ministry of the Interior)",
+          "Loi n° 6271 sur l'élection présidentielle (ministère de l'Intérieur)",
+          "Ley n.º 6271 de elección presidencial (Ministerio del Interior)"),
+        "https://www.icisleri.gov.tr/kurumlar/icisleri.gov.tr/IcSite/illeridaresi/Secim_Mevzuati/43-6271-Sayili-Cumhurbaskani-Secimi-Kanunu.pdf"],
+      [L3("Law No. 7393 of 2022: national threshold lowered from 10% to 7% (Grand National Assembly)",
+          "Loi n° 7393 de 2022 : seuil national abaissé de 10 % à 7 % (Grande Assemblée nationale)",
+          "Ley n.º 7393 de 2022: umbral nacional rebajado del 10 % al 7 % (Gran Asamblea Nacional)"),
+        "https://cdn.tbmm.gov.tr/KKBSPublicFile/D27/Y5/T2/KanunMetni/6930f34e-39ca-41eb-b518-6998954157fc.html"],
+      [L3("Supreme Election Council (YSK): decision 2023/1269, final results of the presidential run-off of 28 May 2023",
+          "Conseil électoral suprême (YSK) : décision 2023/1269, résultats définitifs du second tour du 28 mai 2023",
+          "Consejo Electoral Supremo (YSK): decisión 2023/1269, resultados definitivos de la segunda vuelta del 28 de mayo de 2023"),
+        "https://www.ysk.gov.tr/doc/karar/dosya/46610370/2023-1269.pdf"],
+      [L3("OSCE/ODIHR: final report on the presidential and parliamentary elections of 14 and 28 May 2023",
+          "OSCE/BIDDH : rapport final sur les élections présidentielle et législatives des 14 et 28 mai 2023",
+          "OSCE/OIDDH: informe final sobre las elecciones presidenciales y legislativas del 14 y 28 de mayo de 2023"),
+        "https://odihr.osce.org/sites/default/files/f/documents/1/f/553966.pdf"]
+    ],
+    gov: [
+      [L3("Supreme Election Council (YSK): decision 2023/1269, final results of the presidential run-off of 28 May 2023",
+          "Conseil électoral suprême (YSK) : décision 2023/1269, résultats définitifs du second tour du 28 mai 2023",
+          "Consejo Electoral Supremo (YSK): decisión 2023/1269, resultados definitivos de la segunda vuelta del 28 de mayo de 2023"),
+        "https://www.ysk.gov.tr/doc/karar/dosya/46610370/2023-1269.pdf"],
+      [L3("Supreme Election Council (YSK): final results of the parliamentary election of 14 May 2023, national totals",
+          "Conseil électoral suprême (YSK) : résultats définitifs des législatives du 14 mai 2023, totaux nationaux",
+          "Consejo Electoral Supremo (YSK): resultados definitivos de las legislativas del 14 de mayo de 2023, totales nacionales"),
+        "https://www.ysk.gov.tr/doc/dosyalar/docs/14Mayis2023/KesinSecimSonuclari/ULKE_GENELI_TOPLAMI_MM24.pdf"],
+      [L3("Grand National Assembly of Türkiye: seat distribution by party (consulted 8 Dec 2026)",
+          "Grande Assemblée nationale de Turquie : répartition des sièges par parti (consultée le 8 déc. 2026)",
+          "Gran Asamblea Nacional de Turquía: reparto de escaños por partido (consultado el 8 dic. 2026)"),
+        "https://www.tbmm.gov.tr/sandalyedagilimi"]
+    ]
+  },
+  method: L3("Party cards: seven cards, for the parties that hold a group in parliament (20 deputies or more). No other party reached this site's 3% rule in 2023 (Yeniden Refah 2.8%). Seats on the cards are the October 2026 figures; the seat chart uses the parliament's official table, consulted on 8 December 2026. No split of ministers by party is shown, because no official list of their party membership was found.\n\nLeft-right positions use a scale from -2 to +2, with the same 1.5 threshold for \"far left\" and \"far right\". Real weight is each party's 2023 votes divided by all 64,145,504 registered voters, in Türkiye and abroad; YENİ Parti and Yeni Yol have not yet run in an election, and the CHP figure predates the July 2026 split. Rejection is not shown: no poll asking the same question about every party is used here. Pluralism and polarisation use V-Party data from 2015 for the AKP, CHP and MHP (the 2018 wave rated their alliances, not the parties) and from 2018 for the HDP, the DEM Parti's predecessor; there is no score for İYİ, YENİ Parti or Yeni Yol.\n\nGovernment: popularity comes from a MetroPOLL telephone survey (June 2026); no comparable survey of trust in the government is shown.\n\nBlank vote: official results merge empty ballots with all other invalid ones, so the number of blank ballots cannot be given.",
+    "Fiches de partis : sept fiches, pour les partis qui ont un groupe au parlement (20 députés ou plus). Aucun autre parti n'a atteint la règle des 3 % de ce site en 2023 (Yeniden Refah 2,8 %). Les sièges des fiches sont les chiffres d'octobre 2026 ; l'hémicycle reprend le tableau officiel du parlement, consulté le 8 décembre 2026. Aucune répartition des ministres par parti n'est affichée, faute de liste officielle de leur appartenance partisane.\n\nLes positions gauche-droite utilisent une échelle de -2 à +2, avec le même seuil de 1,5 pour « extrême gauche » et « extrême droite ». Le poids réel est le nombre de voix de chaque parti en 2023 divisé par l'ensemble des 64 145 504 inscrits, en Turquie et à l'étranger ; YENİ Parti et Yeni Yol ne se sont pas encore présentés à une élection, et le chiffre du CHP précède la scission de juillet 2026. Le rejet n'est pas affiché : aucun sondage posant la même question pour tous les partis n'est utilisé ici. Le pluralisme et la polarisation reprennent les données V-Party de 2015 pour l'AKP, le CHP et le MHP (la vague de 2018 a évalué leurs alliances, pas les partis) et de 2018 pour le HDP, prédécesseur du DEM Parti ; il n'existe pas de note pour İYİ, YENİ Parti ni Yeni Yol.\n\nGouvernement : la popularité vient d'une enquête téléphonique de MetroPOLL (juin 2026) ; aucune enquête comparable sur la confiance dans le gouvernement n'est affichée.\n\nVote blanc : les résultats officiels mêlent les bulletins vides à tous les autres bulletins invalides ; le nombre de bulletins blancs ne peut donc pas être donné.",
+    "Fichas de partidos: siete fichas, para los partidos que tienen grupo en el parlamento (20 diputados o más). Ningún otro partido alcanzó la regla del 3 % de este sitio en 2023 (Yeniden Refah 2,8 %). Los escaños de las fichas son las cifras de octubre de 2026; el hemiciclo usa la tabla oficial del parlamento, consultada el 8 de diciembre de 2026. No se muestra un desglose de los ministros por partido, porque no se encontró una lista oficial de su afiliación.\n\nLas posiciones izquierda-derecha usan una escala de -2 a +2, con el mismo umbral de 1,5 para «extrema izquierda» y «extrema derecha». El peso real son los votos de cada partido en 2023 divididos entre los 64.145.504 electores inscritos, en Turquía y en el exterior; YENİ Parti y Yeni Yol aún no se han presentado a unas elecciones, y la cifra del CHP es anterior a la escisión de julio de 2026. El rechazo no se muestra: no se usa ninguna encuesta que haga la misma pregunta sobre todos los partidos. El pluralismo y la polarización usan datos de V-Party de 2015 para el AKP, el CHP y el MHP (la ola de 2018 evaluó sus alianzas, no los partidos) y de 2018 para el HDP, predecesor del DEM Parti; no hay puntuación para İYİ, YENİ Parti ni Yeni Yol.\n\nGobierno: la popularidad procede de una encuesta telefónica de MetroPOLL (junio de 2026); no se muestra ninguna encuesta comparable sobre la confianza en el gobierno.\n\nVoto en blanco: los resultados oficiales mezclan las papeletas vacías con todas las demás nulas, por lo que no puede darse el número de votos en blanco."),
   parties: [
     { id: "akp", born: {"y": 2001, "m": 8, "gov": "lead", "u": "https://www.dha.com.tr/politika/desticiden-ak-partinin-25inci-kurulus-yil-donumu-mesaji-2927123"}, name: "AKP", full: "Adalet ve Kalkınma Partisi (Justice and Development Party)", leader: "Recep Tayyip Erdoğan",
       seats: L3("281 seats of 600 (October 2026); 268 won in 2023 with 35.62%", "281 sièges sur 600 (octobre 2026) ; 268 obtenus en 2023 avec 35,62 %", "281 escaños de 600 (octubre de 2026); 268 obtenidos en 2023 con el 35,62 %"),
