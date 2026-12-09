@@ -1629,10 +1629,12 @@
   {
    "slug": "serbia",
    "key": "serbia",
-   "status": "prog",
+   "status": "doing",
    "kind": "maj",
    "instructions": "Mise à niveau au modèle France (audit du 3/12, décision de François) : ajoute seulement ce qui manque à cette fiche : sources par bloc (C.srcs : fun, levels, law, hard, why, vote, gov ; section « Sources au plus près ») ; note « Méthode et données manquantes » (champ method, règle countries/METHOD-NOTE-RULE.md) ; hémicycle et composition du gouvernement (POWER[k] dans power.js, modèle POWER.france ; presidential:1 si régime présidentiel). Référence : claude/checklist-fiche-pays.md (sections 18 et suivantes) et countries/BRIEF.md ; regarde l'implémentation France dans le code et fais pareil. Texte en anglais, français et espagnol (règle miroir : node tools/check-mirror.js doit passer). Sources officielles ou médias de media.rec de la fiche ; ce qui ne se source pas reste absent et est expliqué dans la note de méthode. Pour un pays non libre : médias d'État seulement pour les annonces officielles, faits sur le régime via l'ONU ou des publications officielles étrangères. Ne touche ni aux V2PROP, ni aux fiches partis, ni aux autres pays. Contrôles habituels (node, validate.js sur la fiche si elle est dans countries/, prer_fr_all.py, static_all.py, allc.py : BAD 0 / ERR 0, captures des onglets concernés). Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-maj.md (ce qui est ajouté, sources, ce qui manque et pourquoi).",
-   "note": "mise à niveau modèle France : srcs, method, power"
+   "note": "mise à niveau modèle France : srcs, method, power",
+   "orig_status": "prog",
+   "since": "2026-12-09T15:44Z"
   },
   {
    "slug": "senegal",
