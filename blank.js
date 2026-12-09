@@ -869,3 +869,51 @@ BLANK.ukraine={
  ]
 };
 })();
+// ---- Israel (9 Dec 2026, upgrade to the France model) ----
+(function(){
+var U={
+ ilGuide:"https://www.gov.il/BlobFolder/news/elections-25/en/Guide-to-Knesset-Elections-en.pdf",
+ ilApp26:"https://www.gov.il/BlobFolder/generalpage/mandates/he/results_Appendix_to_the_memorandum_26th%20Knesset%20Elections.pdf",
+ ilIdiInv:"https://www.idi.org.il/articles/33720"
+};
+BLANK.israel={
+ lead:L3("In Israel, there is no blank vote: a white slip left empty or an envelope with no slip is invalid, and it is counted with all the other invalid votes.",
+   "En Israël, il n'existe pas de vote blanc : un bulletin blanc laissé vide ou une enveloppe sans bulletin est nul, et il est compté avec tous les autres votes nuls.",
+   "En Israel no existe el voto en blanco: una papeleta blanca vacía o un sobre sin papeleta es nulo, y se cuenta junto con todos los demás votos nulos."),
+ what:[
+  [L3("Valid vote: alone in the booth, the voter puts the printed slip of one list into the envelope, seals it and drops it into the ballot box in front of the polling committee. The booth also has blank white slips and a blue pen: the voter can write the name or letters of a list on one, by hand, in Hebrew or Arabic.",
+     "Vote valable : seul dans l'isoloir, l'électeur glisse dans l'enveloppe le bulletin imprimé d'une seule liste, la ferme et la dépose dans l'urne devant la commission du bureau de vote. L'isoloir contient aussi des bulletins blancs et un stylo bleu : l'électeur peut y écrire à la main, en hébreu ou en arabe, le nom ou les lettres d'une liste.",
+     "Voto válido: solo en la cabina, el votante mete en el sobre la papeleta impresa de una sola lista, lo cierra y lo deposita en la urna ante la comisión de la mesa. La cabina también tiene papeletas blancas y un bolígrafo azul: el votante puede escribir a mano en una de ellas, en hebreo o en árabe, el nombre o las letras de una lista."),U.ilGuide],
+  [L3("Invalid vote: a white slip left blank, an envelope holding slips of different lists, or an envelope holding more than three slips. Two or three slips of the same list in one envelope still count, as a single vote.",
+     "Vote nul : un bulletin blanc laissé vide, une enveloppe contenant des bulletins de listes différentes, ou une enveloppe contenant plus de trois bulletins. Deux ou trois bulletins de la même liste dans une enveloppe restent valables et comptent pour une seule voix.",
+     "Voto nulo: una papeleta blanca vacía, un sobre con papeletas de listas distintas o un sobre con más de tres papeletas. Dos o tres papeletas de la misma lista en un sobre siguen siendo válidas y cuentan como un solo voto."),U.ilGuide],
+  [L3("Section 78 of the Knesset Elections Law also voids an envelope not supplied by the Central Elections Committee, a slip that does not meet its requirements (size, colour) and any mark that could identify the voter (Israel Democracy Institute).",
+     "L'article 78 de la loi sur les élections à la Knesset annule aussi une enveloppe qui n'a pas été fournie par la Commission électorale centrale, un bulletin qui ne respecte pas ses exigences (taille, couleur) et toute marque qui pourrait permettre d'identifier l'électeur (Israel Democracy Institute).",
+     "El artículo 78 de la ley de elecciones a la Knesset también anula un sobre que no haya facilitado la Comisión Electoral Central, una papeleta que no cumpla sus requisitos (tamaño, color) y cualquier marca que pueda identificar al votante (Israel Democracy Institute)."),U.ilIdiInv]
+ ],
+ count:[
+  [L3("Invalid votes and envelopes without a slip are counted together and published as one total: the official results do not say how many envelopes were empty.",
+     "Les votes nuls et les enveloppes sans bulletin sont comptés ensemble et publiés en un seul total : les résultats officiels ne disent pas combien d'enveloppes étaient vides.",
+     "Los votos nulos y los sobres sin papeleta se cuentan juntos y se publican en un solo total: los resultados oficiales no dicen cuántos sobres estaban vacíos."),U.ilApp26],
+  [L3("They go to no one. The 3.25% threshold is calculated on valid votes only: in 2026, a list needed 184,971 votes to share in the seats.",
+     "Ils ne vont à personne. Le seuil de 3,25 % se calcule sur les seuls votes valables : en 2026, une liste devait obtenir 184 971 voix pour participer à la répartition des sièges.",
+     "No van a nadie. El umbral del 3,25 % se calcula solo sobre los votos válidos: en 2026, una lista necesitaba 184.971 votos para participar en el reparto de escaños."),U.ilApp26],
+  [L3("An empty slip is not recognised as a protest vote or an abstention. According to the Israel Democracy Institute, invalid votes do not affect the result at all; they count only in the turnout figure.",
+     "Un bulletin vide n'est pas reconnu comme un vote de protestation ni comme une abstention. Selon l'Israel Democracy Institute, les votes nuls ne pèsent pas du tout sur le résultat ; ils ne comptent que dans le taux de participation.",
+     "Una papeleta vacía no se reconoce como voto de protesta ni como abstención. Según el Israel Democracy Institute, los votos nulos no influyen en absoluto en el resultado; solo cuentan en la cifra de participación."),U.ilIdiInv]
+ ],
+ nums:[
+  [0.5,L3("of the votes cast in the Knesset election of 27 October 2026 were invalid or envelopes without a slip: 25,971 out of 5,717,397 (Central Elections Committee).",
+     "des votes déposés aux élections à la Knesset du 27 octobre 2026 étaient nuls ou des enveloppes sans bulletin : 25 971 sur 5 717 397 (Commission électorale centrale).",
+     "de los votos emitidos en las elecciones a la Knesset del 27 de octubre de 2026 fueron nulos o sobres sin papeleta: 25.971 de 5.717.397 (Comisión Electoral Central)."),U.ilApp26],
+  [0.5,L3("of the votes cast in the Knesset election of March 2020 were invalid: 25,073 (0.54%, Israel Democracy Institute).",
+     "des votes déposés aux élections à la Knesset de mars 2020 étaient nuls : 25 073 (0,54 %, Israel Democracy Institute).",
+     "de los votos emitidos en las elecciones a la Knesset de marzo de 2020 fueron nulos: 25.073 (0,54 %, Israel Democracy Institute)."),U.ilIdiInv]
+ ],
+ impact:[
+  [L3("An invalid vote goes to no list. In 2026, Likud's 20.5% was a share of the 5,691,426 valid votes, not of all the votes cast.",
+     "Un vote nul ne va à aucune liste. En 2026, les 20,5 % du Likoud étaient une part des 5 691 426 votes valables, pas de tous les votes déposés.",
+     "Un voto nulo no va a ninguna lista. En 2026, el 20,5 % del Likud era una parte de los 5.691.426 votos válidos, no de todos los votos emitidos."),U.ilApp26]
+ ]
+};
+})();
