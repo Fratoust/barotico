@@ -824,3 +824,48 @@ BLANK.turkey={
  ]
 };
 })();
+// ---- Ukraine (9 Dec 2026, upgrade to the France model) ----
+(function(){
+var U={
+ uaCvk:"https://www.cvk.gov.ua/chasti-zapitannya.html",
+ uaOdihr19:"https://www2.osce.org/files/f/documents/6/9/439634_0.pdf",
+ uaFh:"https://www.ecoi.net/en/document/2138129.html"
+};
+BLANK.ukraine={
+ lead:L3("In Ukraine, a ballot left without any mark is invalid: it goes to no one and is counted with all the other invalid ballots.",
+   "En Ukraine, un bulletin laissé sans aucune marque est invalide : il ne va à personne et il est compté avec tous les autres bulletins invalides.",
+   "En Ucrania, una papeleta sin ninguna marca es nula: no va a nadie y se cuenta junto con todas las demás papeletas nulas."),
+ what:[
+  [L3("Valid vote: a “+”, a tick or another clear mark in the empty box next to one candidate (presidential election) or one party (parliamentary election). For the Rada, the voter can also write the number of one candidate on that party's list; without a number, the vote still counts for the party.",
+     "Vote valable : un « + », une coche ou une autre marque claire dans la case vide en face d'un seul candidat (présidentielle) ou d'un seul parti (législatives). Pour la Rada, l'électeur peut aussi inscrire le numéro d'un candidat de la liste de ce parti ; sans numéro, le vote compte quand même pour le parti.",
+     "Voto válido: un «+», una marca de verificación u otra señal clara en la casilla vacía junto a un solo candidato (presidenciales) o un solo partido (legislativas). Para la Rada, el votante puede además escribir el número de un candidato de la lista de ese partido; sin número, el voto cuenta igualmente para el partido."),U.uaCvk],
+  [L3("Invalid ballot: no mark at all (an empty ballot), marks for several candidates or parties, a mark from which the voter's choice cannot be determined, or a ballot without the polling station commission's stamp or without its control stub.",
+     "Bulletin invalide : aucune marque (bulletin vide), des marques pour plusieurs candidats ou partis, une marque qui ne permet pas de savoir quel est le choix de l'électeur, ou un bulletin sans le tampon de la commission du bureau de vote ou sans son talon de contrôle.",
+     "Papeleta nula: ninguna marca (papeleta vacía), marcas para varios candidatos o partidos, una marca que no permite saber cuál es la elección del votante, o una papeleta sin el sello de la comisión de la mesa o sin su talón de control."),U.uaCvk],
+  [L3("A voter who spoils a ballot can ask the commission in writing for a new one, but only once. The ballot must be filled in with a pen, not a pencil.",
+     "L'électeur qui abîme son bulletin peut demander par écrit à la commission un nouveau bulletin, mais une seule fois. Le bulletin se remplit au stylo, pas au crayon.",
+     "Quien estropea su papeleta puede pedir por escrito a la comisión una nueva, pero solo una vez. La papeleta se rellena con bolígrafo, no con lápiz."),U.uaCvk]
+ ],
+ count:[
+  [L3("Invalid ballots are counted and reported as a single total: the official results do not say how many were left empty.",
+     "Les bulletins invalides sont comptés et publiés en un seul total : les résultats officiels ne disent pas combien étaient vides.",
+     "Las papeletas nulas se cuentan y se publican en un solo total: los resultados oficiales no dicen cuántas estaban vacías."),U.uaOdihr19],
+  [L3("They go to no one. In 2019, a party needed at least 5% of the votes to win seats on the national lists.",
+     "Ils ne vont à personne. En 2019, un parti devait obtenir au moins 5 % des voix pour gagner des sièges sur les listes nationales.",
+     "No van a nadie. En 2019, un partido necesitaba al menos el 5 % de los votos para obtener escaños en las listas nacionales."),U.uaOdihr19],
+  [L3("Under martial law, in force since February 2022, no national or local election can be called or held: these rules will next apply at the first vote after it ends.",
+     "Sous la loi martiale, en vigueur depuis février 2022, aucune élection nationale ou locale ne peut être convoquée ni organisée : ces règles s'appliqueront de nouveau au premier scrutin après sa levée.",
+     "Bajo la ley marcial, vigente desde febrero de 2022, no puede convocarse ni celebrarse ninguna elección nacional o local: estas reglas volverán a aplicarse en la primera votación después de su fin."),U.uaFh]
+ ],
+ nums:[
+  [1.0,L3("of the voters who took part in the party-list vote of 21 July 2019 cast an invalid ballot: 146,269 out of 14,759,548 (Central Election Commission figures, annexed to the OSCE/ODIHR report).",
+     "des électeurs ayant voté pour les listes de partis le 21 juillet 2019 ont déposé un bulletin invalide : 146 269 sur 14 759 548 (chiffres de la Commission électorale centrale, annexés au rapport de l'OSCE/BIDDH).",
+     "de los votantes que participaron en la votación de listas del 21 de julio de 2019 depositaron una papeleta nula: 146.269 de 14.759.548 (cifras de la Comisión Electoral Central, anexas al informe de la OSCE/OIDDH)."),U.uaOdihr19]
+ ],
+ impact:[
+  [L3("An invalid ballot goes to no party. In 2019, Servant of the People's 43.16% was a share of the 14,613,286 votes for the parties on the ballot.",
+     "Un bulletin invalide ne va à aucun parti. En 2019, les 43,16 % de Serviteur du peuple étaient une part des 14 613 286 voix obtenues par les partis en lice.",
+     "Una papeleta nula no va a ningún partido. En 2019, el 43,16 % de Servidor del Pueblo era una parte de los 14.613.286 votos obtenidos por los partidos en liza."),U.uaOdihr19]
+ ]
+};
+})();
