@@ -1000,3 +1000,44 @@ BLANK.tunisia={
  ]
 };
 })();
+(function(){
+// Egypt (10 Dec 2026). Law: Constitution 2014 rev. 2019 (Constitute Project translation) and Law 45 of 2014 on the exercise of political rights (text published by lawyeregypt.net). Figures: National Election Authority results for 2023 as published by Masrawy.
+var U={
+ egConst:"https://www.constituteproject.org/constitution/Egypt_2019.html",
+ egLaw:"https://lawyeregypt.net/?p=3770",
+ egP23:"https://www.masrawy.com/news/news_egypt/details/2023/12/18/2511836/%D8%A8%D9%80-89-6-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D9%8A%D9%81%D9%88%D8%B2-%D8%A8%D9%81%D8%AA%D8%B1%D8%A9-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D8%AF%D8%AA%D9%87%D8%A7-6-%D8%B3%D9%86%D9%88%D8%A7%D8%AA"
+};
+BLANK.egypt={
+ lead:L3("In Egypt, the electoral law says nothing about blank ballots: results count only valid and void votes, and percentages are worked out on valid votes alone. Voting is also a legal obligation, backed by a fine.",
+  "En Égypte, la loi électorale ne dit rien du bulletin blanc : les résultats ne comptent que des voix valables et des voix nulles, et les pourcentages se calculent sur les seules voix valables. Voter est aussi une obligation légale, assortie d'une amende.",
+  "En Egipto, la ley electoral no dice nada de la papeleta en blanco: los resultados solo cuentan votos válidos y nulos, y los porcentajes se calculan solo sobre los válidos. Votar es además una obligación legal, con multa."),
+ what:[
+  [L3("Voting is in person: Article 1 of Law 45 of 2014 says every Egyptian aged 18 or over must exercise his or her political rights personally. The voter marks the ballot behind the screen, then puts it in the box (Article 44).",
+    "Le vote se fait en personne : l'article 1 de la loi 45 de 2014 dit que tout Égyptien de 18 ans ou plus doit exercer lui-même ses droits politiques. L'électeur remplit son bulletin derrière l'isoloir, puis le glisse dans l'urne (article 44).",
+    "Se vota en persona: el artículo 1 de la ley 45 de 2014 dice que todo egipcio de 18 años o más debe ejercer por sí mismo sus derechos políticos. El votante marca la papeleta tras la cortina y luego la deposita en la urna (artículo 44)."),U.egLaw],
+  [L3("Void vote (Article 47): a vote subject to a condition, a ballot marked for more or fewer candidates than required, a mark that identifies the voter, or a vote on a ballot other than the one handed out. Marking in pencil is not allowed. The law has no separate category for a blank ballot.",
+    "Voix nulle (article 47) : un vote assorti d'une condition, un bulletin qui désigne plus ou moins de candidats que prévu, un signe qui permet d'identifier l'électeur, ou un vote sur un autre bulletin que celui remis. Le crayon à papier est interdit. La loi ne prévoit pas de catégorie à part pour le bulletin blanc.",
+    "Voto nulo (artículo 47): un voto sujeto a condición, una papeleta que marca más o menos candidatos de los previstos, una marca que identifica al votante o un voto en otra papeleta distinta de la entregada. No se permite marcar con lápiz. La ley no prevé una categoría aparte para la papeleta en blanco."),U.egLaw],
+  [L3("Not voting is punishable: a registered voter who does not vote without an excuse faces a fine of up to 500 Egyptian pounds (Article 57). The Constitution calls taking part in public life a national duty (Article 87).",
+    "Ne pas voter est sanctionné : l'inscrit qui ne vote pas sans excuse encourt une amende pouvant aller jusqu'à 500 livres égyptiennes (article 57). La Constitution fait de la participation à la vie publique un devoir national (article 87).",
+    "No votar está sancionado: el inscrito que no vota sin excusa se expone a una multa de hasta 500 libras egipcias (artículo 57). La Constitución define la participación en la vida pública como un deber nacional (artículo 87)."),U.egLaw]
+ ],
+ count:[
+  [L3("Each polling committee's count records the registered voters, the valid votes, the void votes and the votes for each candidate or list (Article 49). Only the electoral authority announces the final results (Article 51).",
+    "Le décompte de chaque commission indique les inscrits, les voix valables, les voix nulles et les voix de chaque candidat ou liste (article 49). Seule l'autorité électorale proclame les résultats définitifs (article 51).",
+    "El recuento de cada comisión indica los inscritos, los votos válidos, los nulos y los votos de cada candidato o lista (artículo 49). Solo la autoridad electoral proclama los resultados definitivos (artículo 51)."),U.egLaw],
+  [L3("The President is elected by an absolute majority of valid votes (Article 143 of the Constitution). In 2023 the candidates' shares (Sisi 89.6%, Hazem Omar 4.5%, Farid Zahran 4%, Abdel Sanad Yamama 1.9%) were worked out on valid votes only.",
+    "Le président est élu à la majorité absolue des voix valables (article 143 de la Constitution). En 2023, les pourcentages des candidats (Sissi 89,6 %, Hazem Omar 4,5 %, Farid Zahran 4 %, Abdel Sanad Yamama 1,9 %) ont été calculés sur les seules voix valables.",
+    "El presidente se elige por mayoría absoluta de los votos válidos (artículo 143 de la Constitución). En 2023, los porcentajes de los candidatos (Sisi 89,6 %, Hazem Omar 4,5 %, Farid Zahran 4 %, Abdel Sanad Yamama 1,9 %) se calcularon solo sobre los votos válidos."),U.egP23]
+ ],
+ nums:[
+  [1.1,L3("of voters cast a void ballot in the 2023 presidential election (489,307 of 44,777,668); no separate figure for blank ballots is published","des votants ont glissé un bulletin nul à la présidentielle de 2023 (489 307 sur 44 777 668) ; aucun chiffre à part n'est publié pour les blancs","de los votantes depositaron una papeleta nula en la presidencial de 2023 (489.307 de 44.777.668); no se publica una cifra aparte de votos en blanco"),U.egP23],
+  [66.8,L3("turnout in the 2023 presidential election (67,032,437 registered voters)","de participation à la présidentielle de 2023 (67 032 437 inscrits)","de participación en la presidencial de 2023 (67.032.437 inscritos)"),U.egP23]
+ ],
+ impact:[
+  [L3("A ballot left blank goes to no candidate and is not among the valid votes on which the absolute majority is worked out: on the result it weighs no more than staying at home. Unlike staying at home, it does not expose the voter to the fine for not voting.",
+    "Un bulletin laissé blanc ne va à aucun candidat et ne fait pas partie des voix valables sur lesquelles se calcule la majorité absolue : sur le résultat, il ne pèse pas plus qu'une abstention. Contrairement à l'abstention, il n'expose pas l'électeur à l'amende pour non-vote.",
+    "Una papeleta en blanco no va a ningún candidato y no forma parte de los votos válidos sobre los que se calcula la mayoría absoluta: en el resultado no pesa más que la abstención. A diferencia de la abstención, no expone al votante a la multa por no votar."),U.egLaw]
+ ]
+};
+})();

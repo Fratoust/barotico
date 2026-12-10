@@ -72,7 +72,14 @@ var U = {
   esdpBorn: "https://carnegieendowment.org/ar/middle-east/posts/2011/11/egyptian-social-democratic-party",
   wafdBorn: "https://carnegieendowment.org/ar/india/posts/2011/09/wafd-party",
   rdBorn: "https://carnegieendowment.org/ar/posts/2010/09/reform-and-development-party",
-  tagBorn: "https://carnegieendowment.org/ar/posts/2011/09/tagammu-party"
+  tagBorn: "https://carnegieendowment.org/ar/posts/2011/09/tagammu-party",
+  const19: "https://www.constituteproject.org/constitution/Egypt_2019.html",
+  ahramMap: "https://gate.ahram.org.eg/daily/News/205465/12/1005188/%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%87%D8%B1%D8%A7%D9%85/%D8%A8%D8%B9%D8%AF--%D9%8A%D9%88%D9%85%D8%A7-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%AC%D9%84.aspx",
+  ahramHouse: "https://gate.ahram.org.eg/News/5458655.aspx",
+  pres23: "https://www.masrawy.com/news/news_egypt/details/2023/12/18/2511836/%D8%A8%D9%80-89-6-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D9%8A%D9%81%D9%88%D8%B2-%D8%A8%D9%81%D8%AA%D8%B1%D8%A9-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D8%AF%D8%AA%D9%87%D8%A7-6-%D8%B3%D9%86%D9%88%D8%A7%D8%AA",
+  law45: "https://lawyeregypt.net/?p=3770",
+  ipu: "https://data.ipu.org/parliament/EG",
+  cpin: "https://www.gov.uk/government/publications/egypt-country-policy-and-information-notes/country-policy-and-information-note-opposition-to-the-state-egypt-march-2026-accessible"
 };
 
 BAROTICO.add("egypt", {
@@ -175,6 +182,93 @@ BAROTICO.add("egypt", {
           "Depuis la révolution de 1952 menée par les Officiers libres, l'Égypte est dirigée par une présidence forte adossée à un parti dominant (l'Union socialiste arabe, puis le Parti national démocrate sous Hosni Moubarak). Le soulèvement de 2011 a mis fin à 30 ans de pouvoir de Moubarak ; Mohamed Morsi, des Frères musulmans, a été élu en 2012. En juillet 2013, après des manifestations massives, l'armée menée par le ministre de la Défense Abdel Fattah al-Sissi l'a destitué. La Constitution de 2014 a maintenu une présidence forte, et les amendements de 2019 ont allongé les mandats et recréé un Sénat. Ses partisans présentent le système comme une garantie de stabilité après des années de troubles et de terrorisme ; ses critiques y voient un retour à l'ère du parti unique, une expression employée en 2025 par les fondateurs mêmes du parti du Front national.",
           "Desde la revolución de 1952 encabezada por los Oficiales Libres, Egipto está gobernado por una presidencia fuerte respaldada por un partido dominante (la Unión Socialista Árabe y luego el Partido Nacional Democrático de Hosni Mubarak). El levantamiento de 2011 puso fin a 30 años de Mubarak; Mohamed Morsi, de los Hermanos Musulmanes, fue elegido en 2012. En julio de 2013, tras protestas masivas, el ejército encabezado por el ministro de Defensa Abdel Fattah al-Sisi lo destituyó. La Constitución de 2014 mantuvo una presidencia fuerte, y las enmiendas de 2019 alargaron los mandatos y recrearon un Senado. Sus partidarios presentan el sistema como garantía de estabilidad tras años de disturbios y terrorismo; sus críticos ven una vuelta a la era del partido único, expresión que usaron en 2025 los propios fundadores del partido Frente Nacional."),
 
+  srcs: {
+    levels: [
+      [L3("Constitution of 2014 as revised in 2019 (Constitute Project translation): Articles 140 and 241 bis (six-year term, two terms), 102 (up to 5% of the House appointed by the President), 146 (Prime Minister and confidence vote), 123 (the President may object to a law), 192 (Supreme Constitutional Court), 208-209 (National Election Authority run by judges), 248-250 (Senate, a third appointed), 180 (elected local councils)",
+          "Constitution de 2014 révisée en 2019 (traduction Constitute Project) : articles 140 et 241 bis (mandat de six ans, deux mandats), 102 (jusqu'à 5 % de la Chambre nommés par le président), 146 (Premier ministre et vote de confiance), 123 (le président peut s'opposer à une loi), 192 (Haute Cour constitutionnelle), 208-209 (Autorité nationale des élections dirigée par des magistrats), 248-250 (Sénat, un tiers nommé), 180 (conseils locaux élus)",
+          "Constitución de 2014 reformada en 2019 (traducción de Constitute Project): artículos 140 y 241 bis (mandato de seis años, dos mandatos), 102 (hasta el 5 % de la Cámara designado por el presidente), 146 (primer ministro y voto de confianza), 123 (el presidente puede objetar una ley), 192 (Tribunal Constitucional Supremo), 208-209 (Autoridad Nacional Electoral dirigida por jueces), 248-250 (Senado, un tercio designado), 180 (consejos locales electos)"),
+        U.const19],
+      [L3("Inter-Parliamentary Union (Parline): House of Representatives, 596 members (568 elected, 28 appointed by the President), figures updated November 2025; speaker elected on 12 January 2026",
+          "Union interparlementaire (Parline) : Chambre des représentants, 596 membres (568 élus, 28 nommés par le président), chiffres mis à jour en novembre 2025 ; président de la Chambre élu le 12 janvier 2026",
+          "Unión Interparlamentaria (Parline): Cámara de Representantes, 596 miembros (568 electos, 28 designados por el presidente), cifras actualizadas en noviembre de 2025; presidente de la Cámara elegido el 12 de enero de 2026"),
+        U.ipu],
+      [L3("Freedom House, Freedom in the World 2026: Egypt (judicial independence, indicator F1: 1 out of 4)",
+          "Freedom House, Freedom in the World 2026 : Égypte (indépendance de la justice, indicateur F1 : 1 sur 4)",
+          "Freedom House, Freedom in the World 2026: Egipto (independencia judicial, indicador F1: 1 sobre 4)"),
+        U.fh]
+    ],
+    law: [
+      [L3("Constitution of 2014 as revised in 2019 (Constitute Project translation): Articles 122 (bills from the President, the Cabinet or any member of the House), 123 (the President may object; the law goes back to the House within 30 days), 124 (budget before the House at least 90 days before the fiscal year), 192 (Supreme Constitutional Court rules on the constitutionality of laws), 249 (bills on which the Senate gives its opinion)",
+          "Constitution de 2014 révisée en 2019 (traduction Constitute Project) : articles 122 (projets du président, du gouvernement ou de tout membre de la Chambre), 123 (le président peut s'opposer ; la loi revient à la Chambre sous 30 jours), 124 (budget déposé au moins 90 jours avant l'exercice), 192 (la Haute Cour constitutionnelle juge la constitutionnalité des lois), 249 (textes sur lesquels le Sénat donne son avis)",
+          "Constitución de 2014 reformada en 2019 (traducción de Constitute Project): artículos 122 (proyectos del presidente, del gobierno o de cualquier miembro de la Cámara), 123 (el presidente puede objetar; la ley vuelve a la Cámara en 30 días), 124 (presupuesto presentado al menos 90 días antes del ejercicio), 192 (el Tribunal Constitucional Supremo decide sobre la constitucionalidad de las leyes), 249 (textos sobre los que el Senado da su opinión)"),
+        U.const19]
+    ],
+    hard: [
+      [L3("Freedom House, Freedom in the World 2026: Egypt (18/100, Not Free; election of the head of government 0 out of 4, of the legislature 1 out of 4; 'meaningful political opposition is virtually nonexistent')",
+          "Freedom House, Freedom in the World 2026 : Égypte (18/100, non libre ; élection du chef de l'exécutif 0 sur 4, du Parlement 1 sur 4 ; « une opposition politique réelle est quasi inexistante »)",
+          "Freedom House, Freedom in the World 2026: Egipto (18/100, no libre; elección del jefe del ejecutivo 0 sobre 4, del Parlamento 1 sobre 4; «una oposición política real es prácticamente inexistente»)"),
+        U.fh],
+      [L3("Human Rights Watch (4 Feb. 2026): the 2025 parliamentary elections were held 'under an environment of severe repression and in the absence of genuine competition'; trials began in May for some 6,000 people referred by the Supreme State Security Prosecution",
+          "Human Rights Watch (4 févr. 2026) : les législatives de 2025 se sont tenues « dans un climat de répression sévère et en l'absence de réelle concurrence » ; en mai, les procès de quelque 6 000 personnes renvoyées par le parquet suprême de la sûreté de l'État ont commencé",
+          "Human Rights Watch (4 feb. 2026): las legislativas de 2025 se celebraron «en un clima de represión severa y sin competencia real»; en mayo empezaron los juicios de unas 6.000 personas remitidas por la Fiscalía Suprema de Seguridad del Estado"),
+        U.hrw],
+      [L3("Al-Ahram daily (12 Jan. 2026): the new House after 99 days of elections; turnout 32.4% over all rounds; seats by party and 105 independents",
+          "Al-Ahram, quotidien (12 janv. 2026) : la nouvelle Chambre après 99 jours d'élections ; participation de 32,4 % sur l'ensemble des tours ; sièges par parti et 105 indépendants",
+          "Al-Ahram, diario (12 ene. 2026): la nueva Cámara tras 99 días de elecciones; participación del 32,4 % en el conjunto de las vueltas; escaños por partido y 105 independientes"),
+        U.ahramMap],
+      [L3("UK Home Office, country note 'Opposition to the state', Egypt, March 2026: the Muslim Brotherhood was outlawed in 2013 as a terrorist organisation and its political party banned",
+          "Ministère britannique de l'Intérieur, note pays « Opposition à l'État », Égypte, mars 2026 : les Frères musulmans ont été interdits en 2013 comme organisation terroriste et leur parti politique dissous",
+          "Ministerio del Interior británico, nota país «Oposición al Estado», Egipto, marzo de 2026: los Hermanos Musulmanes fueron prohibidos en 2013 como organización terrorista y su partido político, disuelto"),
+        U.cpin]
+    ],
+    why: [
+      [L3("UK Home Office, country note 'Opposition to the state', Egypt, March 2026: the overthrow of Hosni Mubarak in 2011; Sisi 'seized power in a 2013 coup while serving as Egypt's defense minister'; a 2019 amendment added two years to presidential terms",
+          "Ministère britannique de l'Intérieur, note pays « Opposition à l'État », Égypte, mars 2026 : le renversement de Hosni Moubarak en 2011 ; Sissi « a pris le pouvoir lors d'un coup d'État en 2013 alors qu'il était ministre de la Défense » ; un amendement de 2019 a ajouté deux ans aux mandats présidentiels",
+          "Ministerio del Interior británico, nota país «Oposición al Estado», Egipto, marzo de 2026: el derrocamiento de Hosni Mubarak en 2011; Sisi «tomó el poder en un golpe de 2013 cuando era ministro de Defensa»; una enmienda de 2019 añadió dos años a los mandatos presidenciales"),
+        U.cpin],
+      [L3("Freedom House, Freedom in the World 2026: Egypt (Sisi 'first took power in a 2013 coup')",
+          "Freedom House, Freedom in the World 2026 : Égypte (Sissi « a pris le pouvoir lors d'un coup d'État en 2013 »)",
+          "Freedom House, Freedom in the World 2026: Egipto (Sisi «llegó al poder en un golpe de 2013»)"),
+        U.fh],
+      [L3("Constitution of 2014 as revised in 2019 (Constitute Project translation): presidency (Articles 140-146), Senate (Articles 248-250)",
+          "Constitution de 2014 révisée en 2019 (traduction Constitute Project) : présidence (articles 140 à 146), Sénat (articles 248 à 250)",
+          "Constitución de 2014 reformada en 2019 (traducción de Constitute Project): presidencia (artículos 140 a 146), Senado (artículos 248 a 250)"),
+        U.const19]
+    ],
+    vote: [
+      [L3("Constitution of 2014 as revised in 2019 (Constitute Project translation): Articles 87 (every citizen has the right to vote; taking part in public life is a national duty), 102 (House, up to 5% appointed), 143 (President elected by an absolute majority of valid votes), 250 (two thirds of the Senate elected)",
+          "Constitution de 2014 révisée en 2019 (traduction Constitute Project) : articles 87 (tout citoyen a le droit de voter ; participer à la vie publique est un devoir national), 102 (Chambre, jusqu'à 5 % de membres nommés), 143 (président élu à la majorité absolue des suffrages valables), 250 (deux tiers du Sénat élus)",
+          "Constitución de 2014 reformada en 2019 (traducción de Constitute Project): artículos 87 (todo ciudadano tiene derecho a votar; participar en la vida pública es un deber nacional), 102 (Cámara, hasta un 5 % de miembros designados), 143 (presidente elegido por mayoría absoluta de los votos válidos), 250 (dos tercios del Senado electos)"),
+        U.const19],
+      [L3("Law 45 of 2014 on the exercise of political rights (text as published by lawyeregypt.net): Articles 1 (every Egyptian aged 18 must exercise these rights in person), 44 (vote behind the screen) and 57 (fine of up to 500 pounds for a registered voter who does not vote without an excuse)",
+          "Loi 45 de 2014 sur l'exercice des droits politiques (texte publié par lawyeregypt.net) : articles 1 (tout Égyptien de 18 ans doit exercer ces droits en personne), 44 (vote derrière l'isoloir) et 57 (amende jusqu'à 500 livres pour l'inscrit qui ne vote pas sans excuse)",
+          "Ley 45 de 2014 sobre el ejercicio de los derechos políticos (texto publicado por lawyeregypt.net): artículos 1 (todo egipcio de 18 años debe ejercer estos derechos en persona), 44 (voto tras la cortina) y 57 (multa de hasta 500 libras al inscrito que no vota sin excusa)"),
+        U.law45],
+      [L3("Al-Ahram daily (12 Jan. 2026): 568 elected seats, 284 by list and 284 individual; about 22.7 million voters, 32.4% of registered voters",
+          "Al-Ahram, quotidien (12 janv. 2026) : 568 sièges élus, 284 de liste et 284 individuels ; environ 22,7 millions de votants, soit 32,4 % des inscrits",
+          "Al-Ahram, diario (12 ene. 2026): 568 escaños electos, 284 de lista y 284 individuales; unos 22,7 millones de votantes, el 32,4 % de los inscritos"),
+        U.ahramMap],
+      [L3("Masrawy, results announced by the National Election Authority (18 Dec. 2023): Sisi 89.6%, turnout 66.8%",
+          "Masrawy, résultats annoncés par l'Autorité nationale des élections (18 déc. 2023) : Sissi 89,6 %, participation 66,8 %",
+          "Masrawy, resultados anunciados por la Autoridad Nacional Electoral (18 dic. 2023): Sisi 89,6 %, participación del 66,8 %"),
+        U.pres23]
+    ],
+    gov: [
+      [L3("Masrawy, results announced by the National Election Authority (18 Dec. 2023): Sisi 39,702,451 votes (89.6%), Hazem Omar 4.5%, Farid Zahran 4%, Abdel Sanad Yamama 1.9%; turnout 66.8%",
+          "Masrawy, résultats annoncés par l'Autorité nationale des élections (18 déc. 2023) : Sissi 39 702 451 voix (89,6 %), Hazem Omar 4,5 %, Farid Zahran 4 %, Abdel Sanad Yamama 1,9 % ; participation 66,8 %",
+          "Masrawy, resultados anunciados por la Autoridad Nacional Electoral (18 dic. 2023): Sisi 39.702.451 votos (89,6 %), Hazem Omar 4,5 %, Farid Zahran 4 %, Abdel Sanad Yamama 1,9 %; participación del 66,8 %"),
+        U.pres23],
+      [L3("Constitution of 2014 as revised in 2019 (Constitute Project translation): Article 146 (the President asks a Prime Minister to form the government, which needs the confidence of a majority of the House)",
+          "Constitution de 2014 révisée en 2019 (traduction Constitute Project) : article 146 (le président charge un Premier ministre de former le gouvernement, qui doit obtenir la confiance de la majorité de la Chambre)",
+          "Constitución de 2014 reformada en 2019 (traducción de Constitute Project): artículo 146 (el presidente encarga a un primer ministro formar gobierno, que necesita la confianza de la mayoría de la Cámara)"),
+        U.const19],
+      [L3("Al-Ahram daily (12 Jan. 2026): Mostaqbal Watan 227 seats, Homat Watan 86, National Front 65, in the lead of the new House",
+          "Al-Ahram, quotidien (12 janv. 2026) : Mostaqbal Watan 227 sièges, Homat Watan 86, Front national 65, en tête de la nouvelle Chambre",
+          "Al-Ahram, diario (12 ene. 2026): Mostaqbal Watan 227 escaños, Homat Watan 86, Frente Nacional 65, a la cabeza de la nueva Cámara"),
+        U.ahramMap]
+    ]
+  },
+
   gov: {
     who: L3("President Abdel Fattah al-Sisi (no party), in office since 2014, re-elected in December 2023 for a term ending in 2030; Prime Minister Mostafa Madbouly, whose cabinet was reshuffled with 13 new ministers in February 2026.",
             "Le président Abdel Fattah al-Sissi (sans parti), en fonction depuis 2014, réélu en décembre 2023 pour un mandat qui s'achève en 2030 ; le Premier ministre Mostafa Madbouly, dont le gouvernement a été remanié avec 13 nouveaux ministres en février 2026.",
@@ -256,6 +350,10 @@ BAROTICO.add("egypt", {
   progNote: L3("Programme links are given only for Adl (its 2025-2030 electoral programme) and Reform and Development (an undated political programme written before 2011, the only one on its site): we could not open a current national programme on the other parties' own sites. Stated values come from founding statements, congresses, campaign events and parliamentary positions reported by the Egyptian press. All nine parties ran candidates on the same National List in 2025, so 'government' and 'opposition' here describe how each party presents itself, not two competing camps at the ballot box.",
                "Les liens vers les programmes ne sont donnés que pour Adl (son programme électoral 2025-2030) et Réforme et Développement (un programme politique non daté, rédigé avant 2011, le seul publié sur son site) : nous n'avons pu ouvrir aucun programme national à jour sur le site des autres partis. Les valeurs affichées viennent de déclarations fondatrices, de congrès, d'événements de campagne et de positions parlementaires rapportées par la presse égyptienne. Les neuf partis avaient des candidats sur la même Liste nationale en 2025 : « gouvernement » et « opposition » décrivent ici la façon dont chaque parti se présente, pas deux camps rivaux dans les urnes.",
                "Solo se enlazan los programas de Adl (su programa electoral 2025-2030) y de Reforma y Desarrollo (un programa político sin fecha, redactado antes de 2011, el único publicado en su sitio): no pudimos abrir un programa nacional vigente en el sitio de los demás partidos. Los valores declarados vienen de declaraciones fundacionales, congresos, actos de campaña y posiciones parlamentarias recogidas por la prensa egipcia. Los nueve partidos tenían candidatos en la misma Lista Nacional en 2025, así que «gobierno» y «oposición» describen cómo se presenta cada partido, no dos bandos rivales en las urnas."),
+
+  method: L3("Party cards: parties are ranked by elected seats and capped at nine cards, which leaves out six parties with 1 to 6 seats and the independents. Only two of the nine cards link to a programme. No party publishes audited accounts. No national poll on trust in the government or on rejection of each party was found, and no independent promise tracker. The homicide rate (2017) comes from a site relaying UN data.\n\nPower block: the National Election Authority did not publish the party of each winner. Seats by party come from Al-Ahram's count of 12 January 2026, whose figures add up to 567 of the 568 elected seats; the gap is shown as one seat not accounted for. The 28 members appointed by the President are shown as one block. No source read for this page gives the party of each minister, so no party is shown as in government.\n\nBlock sources come from the Constitution, the Inter-Parliamentary Union, Freedom House, Human Rights Watch, the UK Home Office, Al-Ahram and Masrawy. None read for this update covers the one-list Senate vote of 2025, the 19 and 29 annulled districts, the President's statement on the results, the 1952 revolution and the dominant parties that followed, or the appointment of governors; those sentences keep only the page's general sources. Blank-vote rules come from Law 45 of 2014; no source on how often the fine for not voting is applied, and no reform proposal, was found.",
+          "Fiches de partis : les partis sont classés par sièges élus, dans la limite de neuf fiches, ce qui laisse de côté six partis de 1 à 6 sièges et les indépendants. Seules deux des neuf fiches renvoient à un programme. Aucun parti ne publie de comptes audités. Aucun sondage national sur la confiance dans le gouvernement ou sur le rejet de chaque parti n'a été trouvé, ni aucun suivi indépendant des promesses. Le taux d'homicides (2017) vient d'un site qui relaie des données de l'ONU.\n\nBloc sur le pouvoir : l'Autorité nationale des élections n'a pas publié le parti de chaque élu. Les sièges par parti viennent du décompte d'Al-Ahram du 12 janvier 2026, dont les chiffres font 567 des 568 sièges élus ; l'écart figure comme un siège non attribué. Les 28 membres nommés par le président forment un seul bloc. Aucune source lue pour cette page ne donne le parti de chaque ministre : aucun parti n'est donc présenté comme au gouvernement.\n\nLes sources sous chaque bloc viennent de la Constitution, de l'Union interparlementaire, de Freedom House, de Human Rights Watch, du ministère britannique de l'Intérieur, d'Al-Ahram et de Masrawy. Aucune de celles lues pour cette mise à jour ne couvre le Sénat élu sur liste unique en 2025, les 19 et 29 circonscriptions annulées, la déclaration du président sur les résultats, la révolution de 1952 et les partis dominants qui ont suivi, ni la nomination des gouverneurs ; ces phrases ne gardent que les sources générales de la page. Les règles du vote blanc viennent de la loi 45 de 2014 ; aucune source sur l'application réelle de l'amende pour abstention, ni aucune proposition de réforme, n'a été trouvée.",
+          "Fichas de partidos: los partidos se ordenan por escaños electos, con un máximo de nueve fichas, lo que deja fuera a seis partidos de 1 a 6 escaños y a los independientes. Solo dos de las nueve fichas enlazan a un programa. Ningún partido publica cuentas auditadas. No se encontró ninguna encuesta nacional sobre la confianza en el gobierno o el rechazo a cada partido, ni ningún verificador independiente de promesas. La tasa de homicidios (2017) procede de un sitio que difunde datos de la ONU.\n\nBloque sobre el poder: la Autoridad Nacional Electoral no publicó el partido de cada electo. Los escaños por partido proceden del recuento de Al-Ahram del 12 de enero de 2026, cuyas cifras suman 567 de los 568 escaños electos; la diferencia figura como un escaño no atribuido. Los 28 miembros designados por el presidente forman un solo bloque. Ninguna fuente leída para esta página da el partido de cada ministro, por lo que ningún partido figura en el gobierno.\n\nLas fuentes bajo cada bloque proceden de la Constitución, la Unión Interparlamentaria, Freedom House, Human Rights Watch, el Ministerio del Interior británico, Al-Ahram y Masrawy. Ninguna de las leídas para esta actualización cubre el Senado elegido con lista única en 2025, los 19 y 29 distritos anulados, la declaración del presidente sobre los resultados, la revolución de 1952 y los partidos dominantes que la siguieron, ni el nombramiento de los gobernadores; esas frases conservan solo las fuentes generales de la página. Las reglas del voto en blanco proceden de la ley 45 de 2014; no se encontró ninguna fuente sobre la aplicación real de la multa por abstención ni ninguna propuesta de reforma."),
 
   parties: [
     { id: "mw", born: { y: 2014, m: 8, gov: "never", u: U.mwBorn }, name: "Mostaqbal Watan", full: "Mostaqbal Watan (Nation's Future Party)", leader: "Abdel Wahab Abdel Razek (president); Ahmed Abdel Gawad (secretary general)",

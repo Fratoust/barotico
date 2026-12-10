@@ -883,3 +883,36 @@ POWER.tunisia={asOf:"2026-12-10",presidential:1,
    "Los diputados forman bloques que no corresponden a partidos; no se encontró ninguna lista oficial actualizada de esos bloques, de ahí un solo bloque en el gráfico. La lista oficial de miembros del gobierno (Presidencia del Gobierno) no indica ninguna etiqueta de partido y ocupa tres páginas, de las que solo pudo leerse la primera: la composición del gobierno no se muestra. Páginas consultadas el 10 de diciembre de 2026.")
  ]
 };
+// Egypt (10 Dec 2026). Seats: Al-Ahram daily count of 12 Jan 2026 (the National Election Authority did not publish winners' parties); 28 appointed members: IPU Parline and Al-Ahram Gate. Government needs the House's confidence (Art. 146): no presidential flag.
+// Groups ordered left to right by the cards' positions; parties without a card, independents, the unattributed seat and appointed members at the end (place indicative).
+POWER.egypt={asOf:"2026-12-10",
+ chamber:{name:L3("House of Representatives (elected in 2025, term 2026-2031)","Chambre des représentants (élue en 2025, mandat 2026-2031)","Cámara de Representantes (elegida en 2025, mandato 2026-2031)"),total:596,majority:299,
+  src:"https://gate.ahram.org.eg/daily/News/205465/12/1005188/%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%87%D8%B1%D8%A7%D9%85/%D8%A8%D8%B9%D8%AF--%D9%8A%D9%88%D9%85%D8%A7-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D9%81%D9%89-%D8%A7%D9%84%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%AC%D9%84.aspx",
+  // [label, seats, party card id or null, "gov"|"out"|"vac"]
+  groups:[
+   [L3("Tagammu","Tagammu","Tagammu"),5,"tagammu","out"],
+   [L3("Egyptian Social Democratic Party","Parti social-démocrate égyptien","Partido Socialdemócrata Egipcio"),11,"esdp","out"],
+   [L3("Adl","Adl","Adl"),11,"adl","out"],
+   [L3("Reform and Development","Réforme et développement","Reforma y Desarrollo"),9,"rd","out"],
+   [L3("National Front","Front national","Frente Nacional"),65,"nf","out"],
+   [L3("Mostaqbal Watan","Mostaqbal Watan","Mostaqbal Watan"),227,"mw","out"],
+   [L3("Republican People's Party","Parti républicain du peuple","Partido Republicano del Pueblo"),24,"rpp","out"],
+   [L3("Wafd","Wafd","Wafd"),9,"wafd","out"],
+   [L3("Homat Watan","Homat Watan","Homat Watan"),86,"hw","out"],
+   [L3("Parties without a card (Al-Nour 6, Conference 4, Egyptian Freedom 2, Conservatives 1, Irada Geel 1, Al-Wa'y 1)","Partis sans fiche (Al-Nour 6, Conférence 4, Liberté égyptienne 2, Conservateurs 1, Irada Geel 1, Al-Waï 1)","Partidos sin ficha (Al-Nour 6, Conferencia 4, Libertad Egipcia 2, Conservadores 1, Irada Geel 1, Al-Wa'y 1)"),15,null,"out"],
+   [L3("Independents","Indépendants","Independientes"),105,null,"out"],
+   [L3("Elected seat not accounted for in the published count","Siège élu non attribué dans le décompte publié","Escaño electo no atribuido en el recuento publicado"),1,null,"out"],
+   [L3("Members appointed by the President","Membres nommés par le président","Miembros designados por el presidente"),28,null,"out"]
+  ]},
+ govNote:L3("No party is shown as in government. The President asks a Prime Minister to form the government, which must then win the confidence of a majority of the House (Article 146 of the Constitution) (currently Mostafa Madbouly). Mostaqbal Watan alone has 227 of the 596 seats; with Homat Watan and the National Front, the three leading parties have 378. No source read for this page gives the party of each minister, and the chart says nothing about how deputies vote.",
+  "Aucun parti n'est présenté comme au gouvernement. Le président charge un Premier ministre de former le gouvernement, qui doit ensuite obtenir la confiance de la majorité de la Chambre (article 146 de la Constitution) (aujourd'hui Mostafa Madbouly). Mostaqbal Watan détient à lui seul 227 des 596 sièges ; avec Homat Watan et le Front national, les trois premiers partis en ont 378. Aucune source lue pour cette page ne donne le parti de chaque ministre, et le graphique ne dit rien de la façon dont votent les députés.",
+  "Ningún partido figura en el gobierno. El presidente encarga a un primer ministro formar gobierno, que después debe obtener la confianza de la mayoría de la Cámara (artículo 146 de la Constitución) (hoy Mostafa Madbouly). Mostaqbal Watan tiene por sí solo 227 de los 596 escaños; con Homat Watan y el Frente Nacional, los tres primeros partidos suman 378. Ninguna fuente leída para esta página da el partido de cada ministro, y el gráfico no dice nada de cómo votan los diputados."),
+ notes:[
+  L3("The National Election Authority did not publish the party of each winner. Seats by party come from Al-Ahram's count of 12 January 2026, after 99 days of elections: its figures add up to 567 of the 568 elected seats (it gives 24 seats to the Republican People's Party but 16 list and 7 individual seats), so one seat is shown as not accounted for. The party cards keep their own counts (25 for the Republican People's Party).",
+   "L'Autorité nationale des élections n'a pas publié le parti de chaque élu. Les sièges par parti viennent du décompte d'Al-Ahram du 12 janvier 2026, après 99 jours d'élections : ses chiffres font 567 des 568 sièges élus (il donne 24 sièges au Parti républicain du peuple, mais 16 de liste et 7 individuels), d'où un siège présenté comme non attribué. Les fiches des partis gardent leur propre décompte (25 pour le Parti républicain du peuple).",
+   "La Autoridad Nacional Electoral no publicó el partido de cada electo. Los escaños por partido proceden del recuento de Al-Ahram del 12 de enero de 2026, tras 99 días de elecciones: sus cifras suman 567 de los 568 escaños electos (da 24 escaños al Partido Republicano del Pueblo, pero 16 de lista y 7 individuales), por lo que un escaño figura como no atribuido. Las fichas de los partidos conservan su propio recuento (25 para el Partido Republicano del Pueblo)."),
+  L3("The President appoints up to 5% of the House (Article 102): 28 members, for 596 in all (Inter-Parliamentary Union, figures updated November 2025; Al-Ahram Gate, 12 January 2026). Al-Ahram Gate counts 23 of them as party members and 5 as independents, without a breakdown by party, so they are shown as one block. Pages consulted on 10 December 2026.",
+   "Le président nomme jusqu'à 5 % de la Chambre (article 102) : 28 membres, pour 596 au total (Union interparlementaire, chiffres mis à jour en novembre 2025 ; Al-Ahram Gate, 12 janvier 2026). Al-Ahram Gate en compte 23 membres de partis et 5 indépendants, sans répartition par parti : ils forment donc un seul bloc. Pages consultées le 10 décembre 2026.",
+   "El presidente designa hasta el 5 % de la Cámara (artículo 102): 28 miembros, 596 en total (Unión Interparlamentaria, cifras actualizadas en noviembre de 2025; Al-Ahram Gate, 12 de enero de 2026). Al-Ahram Gate cuenta 23 de ellos como miembros de partidos y 5 como independientes, sin desglose por partido, así que forman un solo bloque. Páginas consultadas el 10 de diciembre de 2026.")
+ ]
+};
