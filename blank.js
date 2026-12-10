@@ -956,3 +956,47 @@ BLANK.morocco={
  ]
 };
 })();
+(function(){
+// Tunisia (10 Dec 2026). Law: organic law 2014-16 (2014 text, ACE) and its text as amended up to 2023 (annex to UNDP Tunisia, 2024, Arabic). Figures: ISIE.
+var U={
+ tnLaw:"https://www.undp.org/sites/g/files/zskgke326/files/2024-05/1_matiere_electorale_a5_2024_v2.pdf",
+ tnLaw14:"https://aceproject.org/ero-en/regions/africa/TN/tunisie-loi-organique-nb0-2014-16-du-26-mai-2014",
+ tnP24:"https://www.isie.tn/en/elections_en/%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a7%d9%84%d8%b1%d8%a6%d8%a7%d8%b3%d9%8a%d8%a9-2024/",
+ tnL22:"https://www.isie.tn/en/elections_en/2022-parliamentary-elections/"
+};
+BLANK.tunisia={
+ lead:L3("In Tunisia, the law defines the blank ballot and the ISIE publishes how many there are, but blank ballots count for no candidate: in 2024 the candidates' shares added up to 100%.",
+  "En Tunisie, la loi définit le bulletin blanc et l'ISIE publie leur nombre, mais les blancs ne comptent pour aucun candidat : en 2024, les pourcentages des candidats faisaient 100 % à eux seuls.",
+  "En Túnez, la ley define la papeleta en blanco y la ISIE publica cuántas hay, pero no cuentan para ningún candidato: en 2024 los porcentajes de los candidatos sumaban por sí solos el 100 %."),
+ what:[
+  [L3("Blank ballot (Article 3 of the electoral law, as amended up to 2023): any ballot paper with no mark of any kind.",
+    "Bulletin blanc (article 3 de la loi électorale, telle que modifiée jusqu'en 2023) : tout bulletin de vote qui ne porte aucune marque, de quelque nature que ce soit.",
+    "Papeleta en blanco (artículo 3 de la ley electoral, modificada hasta 2023): toda papeleta sin ninguna marca, de cualquier tipo."),U.tnLaw],
+  [L3("Cancelled ballot (same article): a ballot that does not clearly express the voter's choice, or that goes against the principles of Article 2. The 2014 text of Article 136 lists among them a ballot not stamped by the head of the polling station, one bearing a sign that identifies the voter, and one marked for more than one presidential candidate.",
+    "Bulletin annulé (même article) : un bulletin qui n'exprime pas clairement le choix de l'électeur, ou qui contredit les principes de l'article 2. Le texte de 2014 de l'article 136 cite notamment le bulletin non cacheté par le président du bureau de vote, celui qui porte un signe permettant d'identifier l'électeur et celui qui désigne plus d'un candidat à la présidentielle.",
+    "Papeleta anulada (mismo artículo): la que no expresa claramente la elección del votante o contradice los principios del artículo 2. El texto de 2014 del artículo 136 cita, entre otras, la papeleta sin el sello del presidente de la mesa, la que lleva un signo que identifica al votante y la que marca a más de un candidato presidencial."),U.tnLaw14],
+  [L3("Voting is in person, without proxies, with the national identity card or a passport; once the head of the polling station has stamped the ballot, the voter goes into the booth, then puts it in the box and signs next to his or her name (2014 text, Articles 118 and 130).",
+    "Le vote se fait en personne, sans procuration, avec la carte d'identité nationale ou le passeport ; une fois le bulletin cacheté par le président du bureau, l'électeur passe dans l'isoloir, puis le glisse dans l'urne et signe en face de son nom (texte de 2014, articles 118 et 130).",
+    "Se vota en persona, sin poder, con el documento nacional de identidad o el pasaporte; una vez sellada la papeleta por el presidente de la mesa, el votante pasa a la cabina, la deposita en la urna y firma junto a su nombre (texto de 2014, artículos 118 y 130)."),U.tnLaw14]
+ ],
+ count:[
+  [L3("The counting record of each polling station gives the number of blank ballots (Article 138). Cancelled ballots are not counted among the votes declared (Article 136).",
+    "Le procès-verbal de dépouillement de chaque bureau indique le nombre de bulletins blancs (article 138). Les bulletins annulés ne sont pas comptés parmi les voix déclarées (article 136).",
+    "El acta de escrutinio de cada mesa indica el número de papeletas en blanco (artículo 138). Las papeletas anuladas no se cuentan entre los votos declarados (artículo 136)."),U.tnLaw],
+  [L3("The President is elected by an absolute majority of the votes declared (Article 111). The 2014 text said blank ballots counted among the ballots cast; the text as amended up to 2023 no longer says so. In the 2024 results, Kaïs Saïed (90.69%), Ayachi Zammel (7.35%) and Zouhaier Maghzaoui (1.97%) add up to 100%, so blank ballots were left out of the percentages.",
+    "Le président est élu à la majorité absolue des voix déclarées (article 111). Le texte de 2014 disait que le bulletin blanc comptait parmi les bulletins exprimés ; le texte modifié jusqu'en 2023 ne le dit plus. Dans les résultats de 2024, Kaïs Saïed (90,69 %), Ayachi Zammel (7,35 %) et Zouhaier Maghzaoui (1,97 %) font 100 % : les blancs sont restés en dehors des pourcentages.",
+    "El presidente se elige por mayoría absoluta de los votos declarados (artículo 111). El texto de 2014 decía que la papeleta en blanco contaba entre las emitidas; el texto modificado hasta 2023 ya no lo dice. En los resultados de 2024, Kaïs Saïed (90,69 %), Ayachi Zammel (7,35 %) y Zouhaier Maghzaoui (1,97 %) suman el 100 %: las papeletas en blanco quedaron fuera de los porcentajes."),U.tnP24]
+ ],
+ nums:[
+  [1.22,L3("of voters cast a blank ballot in the 2024 presidential election (34,187 of 2,808,548)","des votants ont glissé un bulletin blanc à la présidentielle de 2024 (34 187 sur 2 808 548)","de los votantes depositaron una papeleta en blanco en la presidencial de 2024 (34.187 de 2.808.548)"),U.tnP24],
+  [3.02,L3("of voters cast an invalid ballot in the 2024 presidential election (84,953)","des votants ont glissé un bulletin nul à la présidentielle de 2024 (84 953)","de los votantes depositaron una papeleta nula en la presidencial de 2024 (84.953)"),U.tnP24],
+  [1.94,L3("blank ballots in the second round of the 2023 legislative elections (17,374 of 895,002 voters)","de bulletins blancs au second tour des législatives de 2023 (17 374 sur 895 002 votants)","de papeletas en blanco en la segunda vuelta de las legislativas de 2023 (17.374 de 895.002 votantes)"),U.tnL22],
+  [2.65,L3("invalid ballots in the second round of the 2023 legislative elections (23,747)","de bulletins nuls au second tour des législatives de 2023 (23 747)","de papeletas nulas en la segunda vuelta de las legislativas de 2023 (23.747)"),U.tnL22]
+ ],
+ impact:[
+  [L3("A blank ballot goes to no candidate and, as the 2024 percentages show, does not raise the number of votes needed for an absolute majority: on the result it weighs no more than abstaining. It shows in turnout and in the ISIE's published count of blank ballots.",
+    "Un bulletin blanc ne va à aucun candidat et, comme le montrent les pourcentages de 2024, ne relève pas le nombre de voix nécessaire à la majorité absolue : sur le résultat, il ne pèse pas plus qu'une abstention. Il apparaît dans la participation et dans le nombre de bulletins blancs publié par l'ISIE.",
+    "Una papeleta en blanco no va a ningún candidato y, como muestran los porcentajes de 2024, no aumenta el número de votos necesario para la mayoría absoluta: en el resultado no pesa más que la abstención. Aparece en la participación y en el número de papeletas en blanco que publica la ISIE."),U.tnP24]
+ ]
+};
+})();

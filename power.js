@@ -862,3 +862,24 @@ POWER.serbia={asOf:"2026-12-09",
    "«En el gobierno»: la lista encabezada por el SNS, cuyo primer ministro saliente, Đuro Macut, sigue en funciones hasta que se elija un nuevo gobierno. No se muestra un desglose de los 30 ministros por partido: la lista oficial de miembros del gobierno no indica su partido. La Lista Estudiantil y los diputados sin grupo figuran fuera del gobierno; el gráfico no dice nada de cómo votan.")
  ]
 };
+// Tunisia (10 Dec 2026). Seats: Inter-Parliamentary Union (Parline), 161 statutory seats, 153 members in office (undated). Deputies elected as individuals; no party groups. Presidential system.
+POWER.tunisia={asOf:"2026-12-10",presidential:1,
+ chamber:{name:L3("Assembly of the Representatives of the People (elected in 2022-2023)","Assemblée des représentants du peuple (élue en 2022-2023)","Asamblea de Representantes del Pueblo (elegida en 2022-2023)"),total:161,majority:81,
+  src:"https://data.ipu.org/parliament/TN",
+  // [label, seats, party card id or null, "gov"|"out"|"vac"]
+  groups:[
+   [L3("Deputies in office, elected as individuals (their blocs are not parties)","Députés en fonctions, élus à titre individuel (leurs blocs ne sont pas des partis)","Diputados en ejercicio, elegidos a título individual (sus bloques no son partidos)"),153,null,"out"],
+   [L3("Seats not filled","Sièges non pourvus","Escaños no ocupados"),8,null,"vac"]
+  ]},
+ govNote:L3("No party sits in the government: the President appoints the head of government and can end the government's functions, and the government answers to him, not to parliament (Articles 101, 102 and 112 of the 2022 Constitution). The two chambers together can bring it down only by a two-thirds majority (Article 115).",
+  "Aucun parti ne siège au gouvernement : le président nomme le chef du gouvernement et peut mettre fin à ses fonctions, et le gouvernement est responsable devant lui, pas devant le Parlement (articles 101, 102 et 112 de la Constitution de 2022). Les deux chambres réunies ne peuvent le renverser qu'à la majorité des deux tiers (article 115).",
+  "Ningún partido forma parte del gobierno: el presidente nombra al jefe de gobierno y puede poner fin a sus funciones, y el gobierno responde ante él, no ante el Parlamento (artículos 101, 102 y 112 de la Constitución de 2022). Las dos cámaras reunidas solo pueden derribarlo por mayoría de dos tercios (artículo 115)."),
+ notes:[
+  L3("The Inter-Parliamentary Union gives 161 statutory seats (10 for Tunisians abroad) and 153 members in office, without dating that count. The ISIE results show 23 deputies elected in the first round of December 2022 and 131 in the second round of 2023, 154 in all; partial elections have been held since, such as El Kabaria in June 2026.",
+   "L'Union interparlementaire indique 161 sièges prévus (dont 10 pour les Tunisiens de l'étranger) et 153 membres en fonctions, sans dater ce décompte. Les résultats de l'ISIE donnent 23 députés élus au premier tour de décembre 2022 et 131 au second tour de 2023, soit 154 ; des élections partielles ont eu lieu depuis, comme à El Kabaria en juin 2026.",
+   "La Unión Interparlamentaria indica 161 escaños previstos (10 para los tunecinos en el exterior) y 153 miembros en ejercicio, sin fechar ese recuento. Los resultados de la ISIE dan 23 diputados elegidos en la primera vuelta de diciembre de 2022 y 131 en la segunda vuelta de 2023, 154 en total; desde entonces ha habido elecciones parciales, como en El Kabaria en junio de 2026."),
+  L3("Deputies form blocs that do not match parties; no current official list of these blocs was found, so the chart shows one block. The official list of government members (Presidency of the Government) gives no party label and runs over three pages, of which only the first could be read, so the government's make-up is not shown. Pages consulted on 10 December 2026.",
+   "Les députés forment des blocs qui ne correspondent pas à des partis ; aucune liste officielle à jour de ces blocs n'a été trouvée, d'où un seul bloc sur le graphique. La liste officielle des membres du gouvernement (Présidence du gouvernement) n'indique aucune étiquette de parti et tient sur trois pages, dont seule la première a pu être lue : la composition du gouvernement n'est donc pas représentée. Pages consultées le 10 décembre 2026.",
+   "Los diputados forman bloques que no corresponden a partidos; no se encontró ninguna lista oficial actualizada de esos bloques, de ahí un solo bloque en el gráfico. La lista oficial de miembros del gobierno (Presidencia del Gobierno) no indica ninguna etiqueta de partido y ocupa tres páginas, de las que solo pudo leerse la primera: la composición del gobierno no se muestra. Páginas consultadas el 10 de diciembre de 2026.")
+ ]
+};
