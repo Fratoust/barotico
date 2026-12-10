@@ -917,3 +917,42 @@ BLANK.israel={
  ]
 };
 })();
+(function(){
+var U={
+ maLo:"https://adala.justice.gov.ma/api/uploads/2026/07/13/Dahir%20n%E2%81%B01-11-165%20%20portant%20promulgation%20de%20la%20loi%20organique%20n%E2%81%B0%2027-11%20relative%20%C3%A0%20la%20Chambre%20des%20repr%C3%A9sentants-1783941574681.pdf",
+ maConst:"https://adala.justice.gov.ma/api/uploads/2024/02/28/costitution-1709118294788.pdf",
+ maRes:"https://www.maroc.ma/index.php/fr/actualites/legislatives-2026-les-resultats-definitifs-correspondent-parfaitement-aux-resultats-generaux"
+};
+BLANK.morocco={
+ lead:L3("In Morocco, there is no blank vote: a ballot left without a mark is null, and null ballots do not count in the results. Seats are shared out on the basis of registered voters, not of the votes cast.",
+  "Au Maroc, il n'existe pas de vote blanc : un bulletin laissé sans marque est nul, et les bulletins nuls n'entrent pas dans les résultats. Les sièges sont répartis à partir du nombre d'inscrits, pas des votes exprimés.",
+  "En Marruecos no existe el voto en blanco: una papeleta sin marcar es nula, y las papeletas nulas no cuentan en los resultados. Los escaños se reparten a partir del número de inscritos, no de los votos emitidos."),
+ what:[
+  [L3("Valid vote: the voter takes a single ballot paper, goes into the booth and puts a mark in the space of the list of his or her choice (Articles 71, 75 and 77 of organic law 27-11). At the entrance, the voter shows the national identity card.",
+    "Vote valable : l'électeur prend un bulletin unique, passe dans l'isoloir et met une marque à l'endroit réservé à la liste de son choix (articles 71, 75 et 77 de la loi organique 27-11). À l'entrée, il présente sa carte nationale d'identité.",
+    "Voto válido: el elector toma una papeleta única, entra en la cabina y pone una marca en el espacio de la lista que elige (artículos 71, 75 y 77 de la ley orgánica 27-11). A la entrada, presenta su documento nacional de identidad."),U.maLo],
+  [L3("Null ballot (Article 79): a ballot found in the box with no mark, a mark for more than one list, one or more names crossed out, a sign that could break the secrecy of the vote, insulting words, the voter's name, or no stamp of the local authority. The law has no separate category for a blank ballot.",
+    "Bulletin nul (article 79) : un bulletin trouvé dans l'urne sans marque, une marque pour plus d'une liste, un ou plusieurs noms rayés, un signe pouvant nuire au secret du vote, des inscriptions injurieuses, le nom du votant ou l'absence du timbre de l'autorité locale. La loi ne prévoit pas de catégorie à part pour le bulletin blanc.",
+    "Papeleta nula (artículo 79): una papeleta hallada en la urna sin marca, una marca para más de una lista, uno o varios nombres tachados, un signo que pueda vulnerar el secreto del voto, inscripciones injuriosas, el nombre del votante o la falta del sello de la autoridad local. La ley no prevé una categoría aparte para la papeleta en blanco."),U.maLo],
+  [L3("Article 30 of the Constitution calls voting “a personal right and a national duty”.",
+    "L'article 30 de la Constitution qualifie le vote de « droit personnel et devoir national ».",
+    "El artículo 30 de la Constitución define el voto como «un derecho personal y un deber nacional»."),U.maConst]
+ ],
+ count:[
+  [L3("Null ballots do not count in the results. They are put in a sealed envelope annexed to the polling station's record, with the reason for each one; a disputed ballot that the polling station accepts as valid is counted as “contested”.",
+    "Les bulletins nuls n'entrent pas en compte dans les résultats. Ils sont placés dans une enveloppe scellée annexée au procès-verbal du bureau de vote, avec le motif de chacun ; un bulletin discuté que le bureau reconnaît valable est compté comme « contesté ».",
+    "Las papeletas nulas no cuentan en los resultados. Se guardan en un sobre sellado anexo al acta de la mesa, con el motivo de cada una; una papeleta discutida que la mesa reconoce como válida se cuenta como «impugnada»."),U.maLo],
+  [L3("Seats: in each constituency, the electoral quotient is the number of registered voters divided by the number of seats; the remaining seats go to the largest remainders (Article 84). Null ballots and abstentions therefore do not change the quotient.",
+    "Sièges : dans chaque circonscription, le quotient électoral est le nombre d'inscrits divisé par le nombre de sièges ; les sièges restants vont aux plus forts restes (article 84). Les bulletins nuls et l'abstention ne changent donc pas le quotient.",
+    "Escaños: en cada circunscripción, el cociente electoral es el número de inscritos dividido entre el número de escaños; los restantes van a los mayores restos (artículo 84). Las papeletas nulas y la abstención no cambian, por tanto, el cociente."),U.maLo],
+  [L3("The final results of 23 September 2026 published on the national portal give the seats of each party, without a figure for null ballots.",
+    "Les résultats définitifs du 23 septembre 2026 publiés sur le portail national donnent les sièges de chaque parti, sans chiffre de bulletins nuls.",
+    "Los resultados definitivos del 23 de septiembre de 2026 publicados en el portal nacional dan los escaños de cada partido, sin cifra de papeletas nulas."),U.maRes]
+ ],
+ impact:[
+  [L3("A null ballot goes to no list and does not change the number of votes a list needs: since 2021 that number depends on registered voters, so voting null weighs on the result no more than abstaining. It shows only in the number of voters.",
+    "Un bulletin nul ne va à aucune liste et ne change pas le nombre de voix dont une liste a besoin : depuis 2021, ce nombre dépend des inscrits, si bien que voter nul ne pèse pas plus sur le résultat que s'abstenir. Il n'apparaît que dans le nombre de votants.",
+    "Una papeleta nula no va a ninguna lista y no cambia el número de votos que necesita una lista: desde 2021 ese número depende de los inscritos, de modo que votar nulo no pesa más en el resultado que abstenerse. Solo aparece en el número de votantes."),U.maLo]
+ ]
+};
+})();
