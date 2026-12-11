@@ -1869,14 +1869,16 @@
   {
    "slug": "czechia",
    "key": "czechia",
-   "status": "doing",
+   "status": "done",
    "kind": "budget",
    "instructions": "Graphique budgétaire « Où va l'argent public » (décision de François, 08/12 ; modèle BUDGET.belgique et BUDGET.italy dans budget.js). 1) Données : python3 tools/budget/eurostat_extract.py CZ 2005 2024 (fichiers Eurostat officiels de tools/budget/raw/, téléchargés le 08/12 ; extraction validée sur la France, 160 valeurs identiques). Construis BUDGET.czechia exactement au format de BUDGET.belgique : y0 2005, y1 2024, cat (soc, hea, edu, eco, int, def, sec, oth), tot, m0 2005, debt, defc (= deficit de l'extraction) et gdp sur 2005-2025 (relance l'extraction avec 2005 2025 pour ces trois séries ; ne garde que les années présentes, sans null en fin de série). Ne recopie aucun chiffre à la main. 2) Bandes « qui dirigeait » : pres = chefs du gouvernement depuis le 1er janvier 2005 jusqu'à aujourd'hui (fin 2026-12-31), [début, fin, nom, orientation l/c/r/n], dates exactes de prise de fonction lues sur une source officielle (site du gouvernement ou du parlement) ; orientation = celle du parti du chef du gouvernement selon la position gauche-droite de sa fiche parti si elle existe (même règle que Belgique et Italie : n = sans parti ou technocrate) ; pm = []. 3) Ajoute BUDGET.czechia dans budget.js après le dernier bloc, sans toucher aux autres. node -e sur budget.js. 4) Note de méthode du pays (champ method, en, fr, es) : une phrase sur la source Eurostat et l'année des données, si elle n'y est pas. 5) Contrôles habituels (prer_fr_all.py, static_all.py, allc.py BAD 0 / ERR 0) et captures de l'onglet gouvernement et des Chiffres clés à 390 et 1366 px. Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-budget.md.",
    "note": "graphique budgétaire (Eurostat)",
    "added": "2026-12-08",
    "origin": "prog",
    "since": "2026-12-11T15:45Z",
-   "by": "tâche planifiée (session_01K5LCGrsm8v)"
+   "by": "tâche planifiée (session_01K5LCGrsm8v)",
+   "done": "2026-12-11T16:05Z",
+   "result": "BUDGET.czechia ajouté (Eurostat CZ 2005-2024/2025, 10 bandes de gouvernements vlada.gov.cz) ; note de méthode complétée ; ČSSD sans fiche : orientation gauche (SOCDEM sur les listes Stačilo!), à confirmer"
   },
   {
    "slug": "hungary",
