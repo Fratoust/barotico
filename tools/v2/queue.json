@@ -1945,7 +1945,7 @@
   {
    "slug": "morocco",
    "key": "morocco",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "istiqlal",
     "pjd",
@@ -1955,7 +1955,9 @@
    "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
    "added": "2026-12-03",
    "kind": "prog",
-   "since": "2026-12-14T10:45Z"
+   "since": "2026-12-14T10:45Z",
+   "done": "2026-12-14T11:02Z",
+   "result": "PPS : bloc ajouté (résumé officiel 2027-2031, mesures 01 à 10). PJD : lien du programme 2026 ajouté, pas de bloc (texte du PDF illisible, encodage arabe cassé). Istiqlal : aucun programme 2026 du parti trouvé. UC : programme sur uc2026.org, inaccessible à l'outil."
   },
   {
    "slug": "tunisia",
