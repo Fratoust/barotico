@@ -1982,7 +1982,7 @@
   {
    "slug": "senegal",
    "key": "senegal",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "pastef",
     "takkuwallu",
@@ -1992,7 +1992,9 @@
    "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu. Décision de François (08/12) : pour Pastef, la copie tierce la plus fiable du programme présidentiel 2024 « Le Projet » (IPAR ou vie-publique.sn) est acceptée, comme pour l'Indonésie : l'indiquer dans doc et ajouter un avertissement (champ warn, modèle indonesia).",
    "added": "2026-12-03",
    "kind": "prog",
-   "since": "2026-12-14T12:45Z"
+   "since": "2026-12-14T12:45Z",
+   "done": "2026-12-14T12:49Z",
+   "result": "Pastef : lien et bloc ajoutés (copie IPAR de « Le Projet », avec avertissement) ; Takku Wallu, Jamm ak Njariñ, Sàmm Sa Kaddu : aucun programme publié trouvé"
   },
   {
    "slug": "benin",

@@ -586,7 +586,7 @@ BAROTICO.add("senegal", {
       fin: FIN_SN(L3("No audited breakdown published. Under law 81-17 (amended in 1989) parties may be funded only by dues, gifts and bequests from national members and sympathisers and by their own events; there is no public funding scheme in force. In April 2026 the Interior minister said only 20 of 397 parties had filed their 2025 accounts, without naming them.",
                      "Aucune ventilation auditée publiée. Selon la loi 81-17 (modifiée en 1989), les partis ne peuvent être financés que par les cotisations, dons et legs de leurs adhérents et sympathisants nationaux et par leurs manifestations ; aucun financement public n'est en vigueur. En avril 2026, le ministre de l'Intérieur a indiqué que seuls 20 partis sur 397 avaient déposé leurs comptes 2025, sans les nommer.",
                      "No se publica ningún desglose auditado. Según la ley 81-17 (modificada en 1989), los partidos solo pueden financiarse con cuotas, donaciones y legados de sus afiliados y simpatizantes nacionales y con sus propios actos; no hay financiación pública en vigor. En abril de 2026 el ministro del Interior dijo que solo 20 de 397 partidos habían presentado sus cuentas de 2025, sin nombrarlos.")),
-      prog: [] },
+      prog: [["2024 · Le Projet, B. D. Faye (IPAR)", "https://ipar.sn/wp-content/uploads/2024/09/programme_bassirou_diomaye_faye_vf.pdf"]] },
 
     /* ---------------- TAKKU WALLU ---------------- */
     { id: "takkuwallu", born: { y: 2008, gov: "lead", u: U.bornApr }, name: "Takku Wallu Sénégal", full: "Coalition Takku Wallu Sénégal (APR of Macky Sall, with the PDS)", leader: "Macky Sall (APR president, head of the 2024 national list)",
