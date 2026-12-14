@@ -2033,14 +2033,17 @@
   {
    "slug": "new-zealand",
    "key": "newzealand",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "tpm"
    ],
    "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
    "added": "2026-12-03",
    "kind": "prog",
-   "since": "2026-12-14T15:45Z"
+   "since": "2026-12-14T15:45Z",
+   "done": "2026-12-14T15:58Z",
+   "date": "2026-12-14",
+   "result": "prog : 1 lien (Te Pāti Māori, page officielle « Policy », 2026) ; 10 propositions : 6 partis sur 7, tpm toujours sans bloc (page d'index officielle lisible, 20 rubriques sans liste prioritaire ni date : la règle demande au moins 10 lectures, au-delà du budget de 6)"
   },
   {
    "slug": "singapore",
