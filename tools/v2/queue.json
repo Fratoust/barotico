@@ -2026,7 +2026,7 @@
    "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
    "added": "2026-12-03",
    "kind": "prog",
-   "since": "2026-12-14T15:45Z",
+   "since": "2026-12-14T14:45Z",
    "done": "2026-12-14T14:52Z",
    "result": "Aucun ajout. ECiDé : projet de société officiel trouvé (ecide.org, PDF) mais illisible pour l'outil (robots.txt) : ligne n° 32 dans textes-a-coller. MLC : site mlc-rdc.org illisible (boucle http/https) : ligne n° 33. UDPS : programme 2023 seulement sur un site de presse (refusé) ; le site de suivi de la présidence (CPVS) est protégé par mot de passe. UNC, AB, Ensemble : aucun document officiel trouvé."
   },
