@@ -1962,7 +1962,7 @@
   {
    "slug": "tunisia",
    "key": "tunisia",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "saied",
     "echaab",
@@ -1975,7 +1975,9 @@
    "note": "Complément demandé par François (03/12, « continue ») : seulement les étapes 4b et 4c, seulement pour les partis du champ parties ; les autres entrées V2PROP du pays existent déjà, ne les modifie pas. Ces partis ont souvent déjà été tentés sans succès (site fermé à la lecture automatique, PDF illisible, pas de programme) : essaie d'autres adresses officielles (version HTML, page « programme » ou « propositions », dépôt à la commission électorale), et si la source reste inaccessible ou absente, note précisément pourquoi dans le compte rendu.",
    "added": "2026-12-03",
    "kind": "prog",
-   "since": "2026-12-14T11:45Z"
+   "since": "2026-12-14T11:45Z",
+   "done": "2026-12-14T11:51Z",
+   "result": "aucun lien ni bloc ajouté : ennahdha.tn hors ligne depuis octobre 2021 (Business News, 26/10/2021) ; afektounes.tn absent des résultats de recherche, le parti ne communique plus que par Facebook et LinkedIn ; Echaab sans site (page Facebook seulement) ni programme publié ; PDL : programme économique de 2022 et programme présidentiel 2024 connus seulement par la presse ; FSN : aucun programme ; Attayar : motion économique et sociale 2026 en attente de la décision de François (compte rendu du 01/12) ; camp Saïed : pas un parti"
   },
   {
    "slug": "senegal",
