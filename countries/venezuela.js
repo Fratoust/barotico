@@ -180,7 +180,7 @@ BAROTICO.add("venezuela", {
             "Inscríbete en el CNE con tu cédula y consulta tu centro de votación antes de cada elección. El voto no es obligatorio. Los venezolanos en el exterior solo votan en un consulado si están inscritos allí, lo que en la práctica exige residencia legal; la mayoría de los millones de emigrados no está inscrita.") },
 
   progNote: L3("Programme links are left empty: we could not verify a current national programme on any party's own site. Stated values come from campaigns, founding statements and official declarations quoted in the press.",
-               "Deux liens sont donnés, tous deux publiés sur le site de Vente Venezuela : le programme de gouvernement de María Corina Machado (2024) et l'accord de principes signé en juillet 2024 par Edmundo González, María Corina Machado et les partis de la Plateforme unitaire. Aucun programme national à jour n'a été trouvé sur le site du PSUV, d'Alianza Democrática ni d'UNT. Les valeurs affichées viennent des campagnes, déclarations fondatrices et prises de position citées par la presse.",
+               "Trois liens sont donnés. Deux documents sont publiés sur le site de Vente Venezuela : le programme de gouvernement de María Corina Machado (2024) et l'accord de principes signé en juillet 2024 par Edmundo González, María Corina Machado et les partis de la Plateforme unitaire. Le troisième est le « Plan de la Patria de las 7T », remis au Conseil national électoral en mars 2024 par Nicolás Maduro, candidat du Gran Polo Patriótico ; le texte lié est publié par le ministère de la Planification, et non par le parti. Aucun programme d'Alianza Democrática ni d'UNT n'a été trouvé. Les valeurs affichées viennent des campagnes, déclarations fondatrices et prises de position citées par la presse.",
                "Los enlaces a programas quedan vacíos: no pudimos verificar un programa nacional vigente en el sitio de ningún partido. Los valores declarados vienen de campañas, declaraciones fundacionales y posiciones citadas por la prensa."),
 
   srcs: {
@@ -440,7 +440,9 @@ BAROTICO.add("venezuela", {
         n: L3("The 1999 Constitution bans public funds for parties, and no party publishes audited accounts that we could find; the ruling party's funding is not documented by any control body.",
               "La Constitution de 1999 interdit le financement public des partis, et aucun parti ne publie de comptes audités que nous ayons trouvés ; le financement du parti au pouvoir n'est documenté par aucun organe de contrôle.",
               "La Constitución de 1999 prohíbe el financiamiento público de los partidos y no encontramos cuentas auditadas publicadas por ninguno; el financiamiento del partido de gobierno no está documentado por ningún órgano de control.") },
-      prog: [] },
+      prog: [
+        ["2024 · Plan de la Patria de las 7T (Nicolás Maduro)", "https://mppp.gob.ve/wp-content/uploads/2024/09/Plan-de-la-Patria-de-las-7T-uv.pdf"]
+      ] },
 
     { id: "ad", born: {"y": 2020, "gov": "lead", "u": "https://diariodelosandes.com/alianza-democratica-presento-los-candidatos-de-merida-para-la-an"}, name: "Alianza Democrática", full: "Alianza Democrática (Acción Democrática and COPEI under court-appointed boards, El Cambio, Avanzada Progresista and others)", leader: "Bernabé Gutiérrez (AD, court-appointed board)",
       seats: L3("13 of 285 seats (2026-2031 Assembly)", "13 sièges sur 285 (Assemblée 2026-2031)", "13 de 285 escaños (Asamblea 2026-2031)"),
