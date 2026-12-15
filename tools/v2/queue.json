@@ -2109,7 +2109,7 @@
   {
    "slug": "belgium",
    "key": "belgique",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "engages",
     "cdv"
@@ -2117,7 +2117,7 @@
    "note": "Complément « lectures supplémentaires » (décision de François, 08/12) : seulement l'étape 4c, seulement pour les partis du champ parties ; la source officielle est lisible mais longue : budget porté à 12 lectures par parti. Ne modifie pas les autres entrées V2PROP.",
    "added": "2026-12-08",
    "kind": "prog",
-   "since": "2026-12-15T10:45Z"
+   "date": "2026-12-15"
   },
   {
    "slug": "poland",
