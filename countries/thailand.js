@@ -225,7 +225,7 @@ BAROTICO.add("thailand", {
             "Los ciudadanos tailandeses de 18 años o más figuran en el censo a través del registro civil. El voto anticipado y el voto desde el extranjero requieren inscribirse antes ante la Comisión Electoral (ect.go.th, línea 1444).") },
 
   progNote: L3("Links to the parties’ own programme pages could not be verified. Promises and costings come from the figures each party filed with the Election Commission, as compiled by Thai PBS Policy Watch with TDRI comments (2 February 2026).",
-               "Les liens vers les pages de programme des partis n’ont pas pu être vérifiés. Les promesses et chiffrages viennent des montants déposés par chaque parti auprès de la Commission électorale, compilés par Thai PBS Policy Watch avec les commentaires du TDRI (2 février 2026).",
+               "Pour le Setthakij, le lien mène au site officiel du parti, qui présente ses politiques ; pour les autres partis, il n’y a pas encore de bouton « Lire le programme ». Les promesses et chiffrages viennent des montants déposés par chaque parti auprès de la Commission électorale, compilés par Thai PBS Policy Watch avec les commentaires du TDRI (2 février 2026).",
                "No se pudieron verificar los enlaces a las páginas de programa de los partidos. Las promesas y sus costes proceden de las cifras que cada partido presentó a la Comisión Electoral, recopiladas por Thai PBS Policy Watch con comentarios del TDRI (2 de febrero de 2026)."),
 
   parties: [
@@ -542,7 +542,7 @@ BAROTICO.add("thailand", {
                     "Si estás pensando en votar a Setthakij, conviene mirar más allá de los eslóganes.\n\nSu programa fue el más caro presentado por un partido: 5,99 billones de bahts, 5,5 billones para megaproyectos.\n\nPrometió acuerdos con China en el mes siguiente a ganar la mayoría. Obtuvo 3 escaños y ahora apoya el gobierno de Bhumjaithai.\n\nEn el contador de promesas, el Ocean Link, la pena de muerte por corrupción y los acuerdos con China están por probar.\n\nPara ser justos, presentó a la Comisión Electoral cifras para sus planes contra la corrupción y para la justicia, lo que permitió a los analistas compararlos con los de los demás."),
       fin: { y: "2026", s: "Election Commission of Thailand (donation reports)", src: U.trDon, p: null,
              n: L3("No breakdown of income by source was found. For February 2026 the Election Commission listed 15,000 baht in donations of 5,000 baht or more from 2 donors.", "Aucune répartition des recettes par origine n’a été trouvée. Pour février 2026, la Commission électorale a recensé 15 000 bahts de dons d’au moins 5 000 bahts venant de 2 donateurs.", "No se encontró ningún desglose de ingresos por origen. Para febrero de 2026, la Comisión Electoral registró 15.000 bahts en donaciones de 5.000 bahts o más de 2 donantes.") },
-      prog: [] }
+      prog: [["2026 · นโยบาย (Policies)", "https://www.economicparty.org/"]] }
   ],
 
   media: {
