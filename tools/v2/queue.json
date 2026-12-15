@@ -2134,24 +2134,27 @@
   {
    "slug": "morocco",
    "key": "morocco",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "pps"
    ],
    "note": "Complément « lectures supplémentaires » (décision de François, 08/12) : seulement l'étape 4c, seulement pour les partis du champ parties ; la source officielle est lisible mais longue : budget porté à 12 lectures par parti. Ne modifie pas les autres entrées V2PROP.",
    "added": "2026-12-08",
    "kind": "prog",
-   "since": "2026-12-15T12:45Z"
+   "done": "2026-12-15",
+   "result": "Sans objet : le bloc V2PROP.morocco.pps a été ajouté par le passage du 14/12 (claude/v2-phase2/2026-12-14-morocco-programmes.md). Aucun contenu modifié."
   },
   {
    "slug": "israel",
    "key": "israel",
-   "status": "prog",
+   "status": "doing",
    "parties": [
     "rzp"
    ],
    "note": "Complément « lectures supplémentaires » (décision de François, 08/12) : seulement l'étape 4c, seulement pour les partis du champ parties ; la source officielle est lisible mais longue : budget porté à 12 lectures par parti. Ne modifie pas les autres entrées V2PROP.",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "kind": "prog",
+   "since": "2026-12-15T12:45Z"
   },
   {
    "slug": "brazil",
