@@ -292,7 +292,7 @@
    "status": "done",
    "since": "2026-11-26T12:52Z",
    "by": "session_01K5LCGsACNG-2",
-   "done": "2026-11-26T13:04Z"
+   "date": "2026-11-26T13:04Z"
   },
   {
    "slug": "tunisia",
@@ -875,8 +875,7 @@
    "kind": "prog",
    "since": "2026-12-01T13:45Z",
    "by": "tâche planifiée (session_01K5LCGnfaYhZy6G6riAkWoq)",
-   "done": "2026-12-01T13:56Z",
-   "date": "2026-12-01",
+   "date": "2026-12-01T13:56Z",
    "result": "prog : 5 liens (PAM, RNI, MP, USFP, PPS) ; 10 propositions : pam, rni, mp, usfp (4 partis sur 8) ; sans bloc : istiqlal (programme 2026 introuvable sur istiqlal.info), pjd (barnamaj2026.pjd.ma illisible, articles partiels), pps (PDF lu en partie, axe IV et suite de l'axe III non lus), uc (aucune source du parti)"
   },
   {
@@ -1660,7 +1659,7 @@
    "instructions": "Mise à niveau au modèle France (audit du 3/12, décision de François) : ajoute seulement ce qui manque à cette fiche : sources par bloc (C.srcs : fun, levels, law, hard, why, vote, gov ; section « Sources au plus près ») ; note « Méthode et données manquantes » (champ method, règle countries/METHOD-NOTE-RULE.md) ; bloc vote blanc (BLANK[k] dans blank.js, modèle BLANK.france ; 5 points de la checklist). Référence : claude/checklist-fiche-pays.md (sections 18 et suivantes) et countries/BRIEF.md ; regarde l'implémentation France dans le code et fais pareil. Texte en anglais, français et espagnol (règle miroir : node tools/check-mirror.js doit passer). Sources officielles ou médias de media.rec de la fiche ; ce qui ne se source pas reste absent et est expliqué dans la note de méthode. Pour un pays non libre : médias d'État seulement pour les annonces officielles, faits sur le régime via l'ONU ou des publications officielles étrangères. Ne touche ni aux V2PROP, ni aux fiches partis, ni aux autres pays. Contrôles habituels (node, validate.js sur la fiche si elle est dans countries/, prer_fr_all.py, static_all.py, allc.py : BAD 0 / ERR 0, captures des onglets concernés). Compte rendu : claude/v2-phase2/AAAA-MM-JJ-<slug>-maj.md (ce qui est ajouté, sources, ce qui manque et pourquoi).",
    "note": "mise à niveau modèle France : srcs, method, blank",
    "since": "2026-12-10T07:44:35Z",
-   "done": "2026-12-10"
+   "date": "2026-12-10"
   },
   {
    "slug": "tunisia",
@@ -1956,8 +1955,8 @@
    "added": "2026-12-03",
    "kind": "prog",
    "since": "2026-12-14T10:45Z",
-   "done": "2026-12-14T11:02Z",
-   "result": "PPS : bloc ajouté (résumé officiel 2027-2031, mesures 01 à 10). PJD : lien du programme 2026 ajouté, pas de bloc (texte du PDF illisible, encodage arabe cassé). Istiqlal : aucun programme 2026 du parti trouvé. UC : programme sur uc2026.org, inaccessible à l'outil."
+   "result": "PPS : bloc ajouté (résumé officiel 2027-2031, mesures 01 à 10). PJD : lien du programme 2026 ajouté, pas de bloc (texte du PDF illisible, encodage arabe cassé). Istiqlal : aucun programme 2026 du parti trouvé. UC : programme sur uc2026.org, inaccessible à l'outil.",
+   "date": "2026-12-14T11:02Z"
   },
   {
    "slug": "tunisia",
@@ -2141,20 +2140,21 @@
    "note": "Complément « lectures supplémentaires » (décision de François, 08/12) : seulement l'étape 4c, seulement pour les partis du champ parties ; la source officielle est lisible mais longue : budget porté à 12 lectures par parti. Ne modifie pas les autres entrées V2PROP.",
    "added": "2026-12-08",
    "kind": "prog",
-   "done": "2026-12-15",
-   "result": "Sans objet : le bloc V2PROP.morocco.pps a été ajouté par le passage du 14/12 (claude/v2-phase2/2026-12-14-morocco-programmes.md). Aucun contenu modifié."
+   "result": "Sans objet : le bloc V2PROP.morocco.pps a été ajouté par le passage du 14/12 (claude/v2-phase2/2026-12-14-morocco-programmes.md). Aucun contenu modifié.",
+   "date": "2026-12-15"
   },
   {
    "slug": "israel",
    "key": "israel",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "rzp"
    ],
    "note": "Complément « lectures supplémentaires » (décision de François, 08/12) : seulement l'étape 4c, seulement pour les partis du champ parties ; la source officielle est lisible mais longue : budget porté à 12 lectures par parti. Ne modifie pas les autres entrées V2PROP.",
    "added": "2026-12-08",
    "kind": "prog",
-   "since": "2026-12-15T12:45Z"
+   "date": "2026-12-15",
+   "result": "Bloc V2PROP.israel.rzp ajouté (plans de travail de 2022). Budget de 12 lectures atteint : l'ordre des mesures des plans 2, 3, 6 et 9 reste à contrôler (voir claude/v2-phase2/2026-12-15-israel-programmes.md)."
   },
   {
    "slug": "brazil",
