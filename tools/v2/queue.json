@@ -2159,7 +2159,7 @@
   {
    "slug": "brazil",
    "key": "brazil",
-   "status": "doing",
+   "status": "done",
    "parties": [
     "pt",
     "psb"
@@ -2167,7 +2167,8 @@
    "note": "Complément « lectures supplémentaires » (décision de François, 08/12) : seulement l'étape 4c, seulement pour les partis du champ parties ; la source officielle est lisible mais longue : budget porté à 12 lectures par parti. Ne modifie pas les autres entrées V2PROP. Source : https://fpabramo.org.br/wp-content/uploads/2026/08/planodegoverno2026.pdf (plan de la coalition, lisible). Décision de François (08/12) : le PSB reprend le même plan de coalition (même bloc que le PT, en le précisant dans doc).",
    "added": "2026-12-08",
    "kind": "prog",
-   "since": "2026-12-15T13:46Z"
+   "date": "2026-12-15",
+   "result": "Blocs V2PROP.brazil.pt et V2PROP.brazil.psb ajoutés (même plan de coalition, 1re mesure concrète des parties 1 à 10). Voir claude/v2-phase2/2026-12-15-brazil-programmes.md."
   }
  ]
 }
