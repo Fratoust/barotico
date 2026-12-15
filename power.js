@@ -1060,3 +1060,80 @@ POWER.china={asOf:"2026-12-11",
   L3("No breakdown of the State Council by party is published, so no government block is shown. The source pages were consulted on 11 December 2026.","Aucune répartition du Conseil des affaires d'État par parti n'est publiée : aucun bloc gouvernement n'est affiché. Les pages sources ont été consultées le 11 décembre 2026.","No se publica el reparto del Consejo de Estado por partido, así que no se muestra ningún bloque de gobierno. Las páginas de origen se consultaron el 11 de diciembre de 2026.")
  ]
 };
+
+// Canada (15 Dec 2026). Seats: House of Commons party standings after the 7 December 2026 by-elections. Parliamentary system.
+POWER.canada={
+  asOf: "2026-12-15",
+  chamber: {
+    name: L3("House of Commons (45th Parliament, elected 28 April 2025)",
+       "Chambre des communes (45e législature, élue le 28 avril 2025)",
+       "Cámara de los Comunes (45.ª legislatura, elegida el 28 de abril de 2025)"),
+    total: 343,
+    majority: 172,
+    src: "https://www.ourcommons.ca/members/en/party-standings",
+    groups: [
+      [
+        L3("NDP",
+           "NPD",
+           "NDP"),
+        7,
+        "ndp",
+        "out"
+      ],
+      [
+        L3("Greens",
+           "Verts",
+           "Verdes"),
+        1,
+        null,
+        "out"
+      ],
+      [
+        L3("Bloc Québécois",
+           "Bloc Québécois",
+           "Bloc Québécois"),
+        21,
+        "bq",
+        "out"
+      ],
+      [
+        L3("Liberals",
+           "Libéraux",
+           "Liberales"),
+        176,
+        "lpc",
+        "gov"
+      ],
+      [
+        L3("Conservatives",
+           "Conservateurs",
+           "Conservadores"),
+        137,
+        "cpc",
+        "out"
+      ],
+      [
+        L3("Vacant",
+           "Vacant",
+           "Vacante"),
+        1,
+        null,
+        "vac"
+      ]
+    ]
+  },
+  head: L3("Prime Minister: Mark Carney (Liberal). No Deputy Prime Minister appears on the official Cabinet list. Leader of the Opposition: Pierre Poilievre (Conservative). Head of state: King Charles III, represented by Governor General Louise Arbour since 8 June 2026.",
+     "Premier ministre : Mark Carney (Parti libéral). Aucun vice-Premier ministre ne figure sur la liste officielle du Cabinet. Chef de l’opposition : Pierre Poilievre (Parti conservateur). Chef de l’État : le roi Charles III, représenté par la gouverneure générale Louise Arbour depuis le 8 juin 2026.",
+     "Primer ministro: Mark Carney (Partido Liberal). En la lista oficial del Gabinete no figura ningún viceprimer ministro. Líder de la oposición: Pierre Poilievre (Partido Conservador). Jefe del Estado: el rey Carlos III, representado por la gobernadora general Louise Arbour desde el 8 de junio de 2026."),
+  notes: [
+    L3("Seats: House of Commons website, read on 15 December 2026, after the by-elections of 7 December. At the general election of 28 April 2025 the result was: Liberals 169, Conservatives 144, Bloc Québécois 22, NDP 7, Greens 1. MPs who changed party, resignations and by-elections explain the difference. The vacant seat is Parry Sound—Muskoka (Ontario).",
+       "Sièges : site de la Chambre des communes, consulté le 15 décembre 2026, après les élections partielles du 7 décembre. À l’élection générale du 28 avril 2025, le résultat était : libéraux 169, conservateurs 144, Bloc Québécois 22, NPD 7, Verts 1. Des députés qui ont changé de parti, des démissions et des élections partielles expliquent l’écart. Le siège vacant est Parry Sound—Muskoka (Ontario).",
+       "Escaños: web de la Cámara de los Comunes, consultada el 15 de diciembre de 2026, tras las elecciones parciales del 7 de diciembre. En las elecciones generales del 28 de abril de 2025 el resultado fue: liberales 169, conservadores 144, Bloc Québécois 22, NDP 7, Verdes 1. Los diputados que cambiaron de partido, las dimisiones y las elecciones parciales explican la diferencia. El escaño vacante es Parry Sound—Muskoka (Ontario)."),
+    L3("“In government”: the Liberal Party governs alone, with 4 seats more than the majority of 172. A party needs at least 12 MPs to be recognised in House proceedings: the NDP (7) and the Greens (1) are below that number.",
+       "« Au gouvernement » : le Parti libéral gouverne seul, avec 4 sièges de plus que la majorité de 172. Il faut au moins 12 députés pour être un parti reconnu dans les travaux de la Chambre : le NPD (7) et les Verts (1) sont en dessous.",
+       "«En el gobierno»: el Partido Liberal gobierna solo, con 4 escaños más que la mayoría de 172. Hacen falta al menos 12 diputados para ser un partido reconocido en los trabajos de la Cámara: el NDP (7) y los Verdes (1) están por debajo."),
+    L3("Senate (105 seats, not shown): senators are appointed, not elected, on the Prime Minister’s advice. A bill must be passed in the same form by both chambers. No breakdown by group is given, because the official table could not be read.",
+       "Sénat (105 sièges, non représenté) : les sénateurs sont nommés, et non élus, sur l’avis du Premier ministre. Un projet de loi doit être adopté dans les mêmes termes par les deux chambres. La répartition par groupe n’est pas donnée, car le tableau officiel n’a pas pu être lu.",
+       "Senado (105 escaños, no representado): los senadores son nombrados, no elegidos, a propuesta del primer ministro. Un proyecto de ley debe aprobarse con el mismo texto en ambas cámaras. No se da el reparto por grupos porque no se pudo leer la tabla oficial.")
+  ]
+};

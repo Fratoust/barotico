@@ -2169,6 +2169,16 @@
    "kind": "prog",
    "date": "2026-12-15",
    "result": "Blocs V2PROP.brazil.pt et V2PROP.brazil.psb ajoutés (même plan de coalition, 1re mesure concrète des parties 1 à 10). Voir claude/v2-phase2/2026-12-15-brazil-programmes.md."
+  },
+  {
+   "slug": "canada",
+   "key": "canada",
+   "status": "done",
+   "kind": "new",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "note": "Nouveau pays demandé par François le 15/12/2026 (« Faire le Canada »).",
+   "result": "Fiche complète en EN, FR, ES, dans l'aperçu seulement. Voir claude/v2-phase2/2026-12-15-canada.md."
   }
  ]
 }

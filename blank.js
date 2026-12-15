@@ -1210,3 +1210,80 @@ BLANK.china={
  note:L3("Barotico recommends no way of voting. This block only describes the rules and the official figures.","Barotico ne recommande aucune façon de voter. Ce bloc décrit seulement les règles et les chiffres officiels.","Barotico no recomienda ninguna forma de votar. Este bloque solo describe las reglas y las cifras oficiales.")
 };
 })();
+
+// ---- Canada (15 Dec 2026) ----
+BLANK.canada={
+  lead: L3("In Canada’s federal elections, there is no official blank vote. A ballot put in the box without a mark is counted as “rejected”.",
+     "Aux élections fédérales canadiennes, le vote blanc n’existe pas officiellement. Un bulletin déposé sans marque est compté comme « rejeté ».",
+     "En las elecciones federales de Canadá no existe oficialmente el voto en blanco. Una papeleta depositada sin marca se cuenta como «rechazada»."),
+  what: [
+    [
+      L3("Rejected ballot: at the count, officials must set aside a ballot that is not marked, is marked for more than one candidate, or carries a mark that could identify the voter.",
+         "Bulletin rejeté : au dépouillement, on doit écarter un bulletin qui n’est pas marqué, qui est marqué pour plusieurs candidats ou qui porte un signe permettant de reconnaître l’électeur.",
+         "Papeleta rechazada: en el recuento hay que apartar la papeleta que no está marcada, la que está marcada para varios candidatos o la que lleva una señal que permita identificar al elector."),
+      "https://laws-lois.justice.gc.ca/eng/acts/E-2.01/page-22.html"
+    ],
+    [
+      L3("Spoiled ballot: if you make a mistake, you hand the ballot back and get a new one, once only. The spoiled ballot goes into a separate envelope, not into the box.",
+         "Bulletin annulé : si l’on se trompe, on rend son bulletin et on en reçoit un nouveau, une seule fois. Le bulletin annulé va dans une enveloppe à part, pas dans l’urne.",
+         "Papeleta inutilizada: si uno se equivoca, la devuelve y recibe otra, una sola vez. La papeleta inutilizada va a un sobre aparte, no a la urna."),
+      "https://www.elections.ca/content.aspx?section=emp&dir=trng%2Fguide%2Fdro%2Fman1&document=p3&lang=e"
+    ],
+    [
+      L3("Refusing a ballot: Elections Canada’s guide for poll workers says there is no process for protesting or refusing a ballot in federal elections. If a voter hands it back unused, it goes in the box, will be rejected at the count, and the voter is marked as having voted.",
+         "Refuser son bulletin : le guide d’Élections Canada pour le personnel des bureaux de vote indique qu’aucune procédure ne permet de protester ou de refuser un bulletin aux élections fédérales. Si l’électeur le rend sans l’utiliser, il est mis dans l’urne, sera rejeté au dépouillement, et l’électeur est noté comme ayant voté.",
+         "Rechazar la papeleta: la guía de Elections Canada para el personal de las mesas indica que no hay ningún procedimiento para protestar o rechazar una papeleta en las elecciones federales. Si el elector la devuelve sin usarla, se introduce en la urna, se rechazará en el recuento y consta que el elector ha votado."),
+      "https://www.elections.ca/content.aspx?section=emp&dir=trng%2Fguide%2Fdro%2Fman1&document=p3&lang=e"
+    ],
+    [
+      L3("Some provinces do it differently: Ontario counts “declined” ballots separately from unmarked and rejected ones.",
+         "Certaines provinces font autrement : l’Ontario compte les bulletins « refusés » à part des bulletins sans marque et des bulletins rejetés.",
+         "Algunas provincias lo hacen de otro modo: Ontario cuenta las papeletas «declinadas» aparte de las que no llevan marca y de las rechazadas."),
+      "https://results.elections.on.ca/api/report-groups/48/report-outputs/1088/pdf/en"
+    ]
+  ],
+  count: [
+    [
+      L3("Rejected ballots go to no candidate. They are part of the ballots cast, so they count in turnout, but not in the valid votes used to calculate each party’s share.",
+         "Les bulletins rejetés ne vont à aucun candidat. Ils font partie des bulletins déposés, donc de la participation, mais pas des votes valides qui servent à calculer la part de chaque parti.",
+         "Las papeletas rechazadas no van a ningún candidato. Forman parte de las papeletas depositadas y, por tanto, de la participación, pero no de los votos válidos con los que se calcula el porcentaje de cada partido."),
+      "https://elections.ca/res/rep/off/ovrGE45/62/table3E.html"
+    ],
+    [
+      L3("Elections Canada does not publish why ballots were rejected: a blank ballot left on purpose and a mistake end up in the same figure.",
+         "Élections Canada ne publie pas les raisons du rejet : un bulletin laissé vide exprès et une erreur se retrouvent dans le même chiffre.",
+         "Elections Canada no publica los motivos del rechazo: una papeleta en blanco a propósito y un error acaban en la misma cifra."),
+      "https://globalnews.ca/news/8177688/canada-election-unhappy-federal-candidates-none-of-the-above/"
+    ]
+  ],
+  nums: [
+    [
+      0.9,
+      L3("of ballots were rejected at the federal election of 28 April 2025 (169,857 of 19,811,520), for a turnout of 69.0% of registered voters.",
+         "des bulletins ont été rejetés à l’élection fédérale du 28 avril 2025 (169 857 sur 19 811 520), pour une participation de 69,0 % des inscrits.",
+         "de las papeletas fueron rechazadas en las elecciones federales del 28 de abril de 2025 (169.857 de 19.811.520), con una participación del 69,0 % de los inscritos."),
+      "https://elections.ca/res/rep/off/ovrGE45/62/table3E.html"
+    ],
+    [
+      0.11,
+      L3("of ballots were officially declined at Ontario’s provincial election of February 2025: 5,706, plus 11,296 unmarked and 17,789 rejected (our calculation of the share).",
+         "des bulletins ont été officiellement refusés à l’élection provinciale de l’Ontario en février 2025 : 5 706, en plus de 11 296 sans marque et 17 789 rejetés (part calculée par nous).",
+         "de las papeletas fueron declinadas oficialmente en las elecciones provinciales de Ontario de febrero de 2025: 5.706, además de 11.296 sin marca y 17.789 rechazadas (porcentaje calculado por nosotros)."),
+      "https://results.elections.on.ca/api/report-groups/48/report-outputs/1088/pdf/en"
+    ]
+  ],
+  impact: [
+    [
+      L3("A rejected ballot does not change who wins: in each riding, the seat goes to the candidate with the most valid votes, whatever the number of rejected ballots.",
+         "Un bulletin rejeté ne change pas le gagnant : dans chaque circonscription, le siège va au candidat qui a le plus de votes valides, quel que soit le nombre de bulletins rejetés.",
+         "Una papeleta rechazada no cambia quién gana: en cada circunscripción, el escaño es para el candidato con más votos válidos, sea cual sea el número de papeletas rechazadas."),
+      "https://www.elections.ca/content.aspx?section=res&dir=ces&document=part1&lang=e"
+    ],
+    [
+      L3("An Elections Canada spokesperson explained in 2021 that a blank ballot is not recorded as a protest: it is simply counted among rejected ballots.",
+         "Une porte-parole d’Élections Canada expliquait en 2021 qu’un bulletin vide n’est pas enregistré comme une protestation : il est simplement compté parmi les bulletins rejetés.",
+         "Una portavoz de Elections Canada explicaba en 2021 que una papeleta en blanco no se registra como protesta: simplemente se cuenta entre las rechazadas."),
+      "https://globalnews.ca/news/8177688/canada-election-unhappy-federal-candidates-none-of-the-above/"
+    ]
+  ]
+};

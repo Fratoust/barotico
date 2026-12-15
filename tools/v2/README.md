@@ -12,3 +12,6 @@ Variable `BAROTICO_ROOT` = racine du dépôt (par défaut `/home/claude/barotico
    - `links.py` : liens internes ;
    - `prod.py` : hôte de production simulé (pas de bandeau d'aperçu).
 4. Mettre à jour `?v=` sur tous les fichiers HTML, puis pousser sur `preview-v2` (aperçu). Ne jamais pousser sur `main` sans le « publie » de François.
+
+## Nouveau pays
+`new_country.py <clé> <slug> <clé modèle> <slug modèle>` crée les pages EN, FR et ES (ex. `canada canada ireland ireland`) une fois `countries/<clé>.js`, `registry.js`, `meta.js`, `power.js`, `blank.js`, `gbdata.js`, `gov.js`, `demo.js` et les blocs V2 de `main.js` remplis. Ajouter ensuite le pays aux menus de toutes les pages, à `sitemap.xml` et à `llms.txt`, puis re-rendre accueil, comparateur, médias et « Pourquoi voter ».
