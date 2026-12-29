@@ -56,7 +56,7 @@ var U = {
   senate26: "https://www.e15.cz/vysledky-voleb-a-referend/volby-do-senatu/vysledky-senatnich-voleb-2026-2-kolo-1436508",
   pres28: "https://www.e15.cz/volby/prezidentske-volby/prezidentske-volby-2028-kdy-budou-pavel-zvazuje-obhajobu-babis-prezidentku-1430444",
   pop: "https://csu.gov.cz/rychle-informace/pohyb-obyvatelstva-1-pololeti-2026",
-  hdr: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf",
+  hdr: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf",
   crime: "https://csu.gov.cz/produkty/kriminalita-v-cesku-loni-mirne-klesla-pribylo-vyhruzek-nasilim",
   rsf: "https://rsf.org/en/country-czechia",
   rsfCz: "https://www.mediaguru.cz/rsf-svoboda-medii-ve-svete-je-nejnizsi-za-25-let",
@@ -71,7 +71,7 @@ var U = {
 
 BAROTICO.add("czechia", {
   iso: "CZ", continent: "europe", region: "eu",
-  updated: "2026-11-01",
+  updated: "2026-12-29",
   name: L3("Czechia","Tchéquie","Chequia"),
   sub: L3("Parliamentary republic · 10.9 million people (ČSÚ, 30 June 2026)",
           "République parlementaire · 10,9 millions d'habitants (ČSÚ, 30 juin 2026)",
@@ -87,11 +87,11 @@ BAROTICO.add("czechia", {
     short: L3("January 2028 (date not set)","Janvier 2028 (date non fixée)","Enero de 2028 (sin fecha)"),
     src: { t: "E15, presidential election 2028: when it will be held", u: U.pres28 } },
 
-  val: { life: 79.8, school: 16.8, hdi: [29, 0.915], hom: [1.4, 2024], rsf: [11, 83.01], fh: [95, "F"], cpi: [59, 39] },
+  val: { life: 80.1, school: 16.2, hdi: [36, 0.910], hom: [1.4, 2024], rsf: [11, 83.01], fh: [95, "F"], cpi: [59, 39] },
   valSrc: {
-    life: { t: "UNDP, Human Development Report 2025", u: U.hdr },
-    school: { t: "UNDP, Human Development Report 2025 (expected years of schooling)", u: U.hdr },
-    hdi: { t: "UNDP, Human Development Report 2025", u: U.hdr },
+    life: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
+    school: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
+    hdi: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
     hom: { t: "ČSÚ: 151 murders recorded in 2024, divided by 10.9 million inhabitants (own calculation)", u: U.crime },
     rsf: { t: "RSF 2026 World Press Freedom Index, Czechia page", u: U.rsf },
     fh: { t: "Freedom House, Freedom in the World 2026", u: U.fh },
@@ -342,9 +342,9 @@ BAROTICO.add("czechia", {
     ] },
 
   watch: [
-    [null, L3("Chamber vote on the 2027 state budget, drafted with a CZK 389 billion deficit; Motoristé and SPD say they want it lower.",
-              "Vote de la Chambre sur le budget 2027, préparé avec un déficit de 389 milliards de couronnes ; les Motoristé et le SPD disent le vouloir plus bas.",
-              "Votación en la Cámara del presupuesto de 2027, elaborado con un déficit de 389.000 millones de coronas; Motoristé y el SPD dicen quererlo más bajo."), U.budget27],
+    ["2026-12-17", L3("2027 budget: passed by the Chamber of Deputies on 2 December 2026 (104 to 88) with a deficit of CZK 386 billion, and signed by President Petr Pavel, who announced it on 17 December. He says he does not consider it a good budget, citing defence, science and a public deficit rising to 3.5% of GDP.",
+                      "Budget 2027 : adopté par la Chambre des députés le 2 décembre 2026 (104 voix contre 88), avec un déficit de 386 milliards de couronnes, et signé par le président Petr Pavel, qui l'a annoncé le 17 décembre. Il dit ne pas le juger bon, en citant la défense, la science et un déficit public qui monte à 3,5 % du PIB.",
+                      "Presupuesto 2027: aprobado por la Cámara de Diputados el 2 de diciembre de 2026 (104 votos contra 88), con un déficit de 386.000 millones de coronas, y firmado por el presidente Petr Pavel, que lo anunció el 17 de diciembre. Dice que no lo considera bueno, y cita la defensa, la ciencia y un déficit público que sube al 3,5 % del PIB."), "https://www.seznamzpravy.cz/clanek/323248"],
     [null, L3("Parliament's decision on the government bill (June 2026) to abolish TV and radio licence fees and fund ČT and ČRo from the state budget, with CZK 1.4 billion less.",
               "Décision du Parlement sur le projet du gouvernement (juin 2026) supprimant la redevance et finançant ČT et ČRo par le budget de l'État, avec 1,4 milliard de couronnes en moins.",
               "Decisión del Parlamento sobre el proyecto del Gobierno (junio de 2026) que suprime la tasa y financia ČT y ČRo con el presupuesto del Estado, con 1.400 millones de coronas menos."), U.feesBill],

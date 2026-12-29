@@ -25,11 +25,11 @@ BAROTICO.add("uk", {
     short: L3("By Aug. 2029", "Avant août 2029", "Antes de ago. 2029"),
     src: { t: "Dissolution and Calling of Parliament Act 2022", u: "https://legislation.gov.uk/ukpga/2022/11" } },
 
-  val: { life: 81.3, school: 17.8, hdi: [13, 0.946], hom: [0.86, 2025], rsf: [18, 79.45], fh: [92, "F"], cpi: [70, 20] },
+  val: { life: 81.6, school: 17.7, hdi: [15, 0.948], hom: [0.86, 2025], rsf: [18, 79.45], fh: [92, "F"], cpi: [70, 20] },
   valSrc: {
-    life:   { t: "UNDP, Human Development Report 2025, Table 1", u: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf" },
-    school: { t: "UNDP, Human Development Report 2025, Table 1", u: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf" },
-    hdi:    { t: "UNDP, Human Development Report 2025, Table 1", u: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf" },
+    life:   { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf" },
+    school: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf" },
+    hdi:    { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf" },
     hom:    { t: "ONS, Homicide in England and Wales, year ending March 2025 (8.6 per million)", u: "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/homicideinenglandandwales/yearendingmarch2025" },
     rsf:    { t: "RSF, World Press Freedom Index 2026: United Kingdom", u: "https://rsf.org/en/country/united-kingdom" },
     fh:     { t: "Freedom House, Freedom in the World 2026: United Kingdom", u: "https://freedomhouse.org/country/united-kingdom/freedom-world/2026" },
@@ -101,10 +101,10 @@ BAROTICO.add("uk", {
     ] },
 
   watch: [
-    [null, L3("Government review of the BBC Charter due to conclude by December 2026.",
-              "La révision de la charte de la BBC par le gouvernement doit s'achever d'ici décembre 2026.",
-              "La revisión gubernamental de la carta de la BBC debe concluir en diciembre de 2026."),
-     "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/united-kingdom"],
+    [null, L3("BBC Charter: the government published its White Paper on 16 December 2026. It proposes replacing the TV licence with a £150 'national media licence' paid by all households from 2028, with a possible £100 basic tier, a Charter with no end date reviewed every ten years, and fewer government appointments to the BBC Board. The current Charter expires on 31 December 2027; a draft Charter will go before Parliament, and the new licence needs primary legislation.",
+              "Charte de la BBC : le gouvernement a publié son livre blanc le 16 décembre 2026. Il propose de remplacer la redevance télé par une « licence médias nationale » de 150 £ payée par tous les foyers dès 2028, avec un tarif réduit possible de 100 £, une charte sans date de fin revue tous les dix ans, et moins de nominations gouvernementales au conseil de la BBC. La charte actuelle expire le 31 décembre 2027 ; un projet de charte sera soumis au Parlement, et la nouvelle licence exige une loi.",
+              "Carta de la BBC: el Gobierno publicó su libro blanco el 16 de diciembre de 2026. Propone sustituir el canon televisivo por una «licencia nacional de medios» de 150 £ que pagarían todos los hogares desde 2028, con una posible tarifa reducida de 100 £, una Carta sin fecha de fin revisada cada diez años y menos nombramientos gubernamentales en el consejo de la BBC. La Carta actual vence el 31 de diciembre de 2027; un proyecto de Carta irá al Parlamento, y la nueva licencia requiere una ley."),
+     "https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper"],
     [null, L3("Next year's Spending Review is due to set out how defence reaches NATO's 3.5% of GDP by 2035, with a 3% milestone in 2030.",
               "La prochaine revue des dépenses doit préciser comment la défense atteindra 3,5 % du PIB (objectif OTAN) d'ici 2035, avec une étape à 3 % en 2030.",
               "La próxima revisión del gasto debe detallar cómo la defensa alcanzará el 3,5 % del PIB (objetivo OTAN) en 2035, con un hito del 3 % en 2030."),

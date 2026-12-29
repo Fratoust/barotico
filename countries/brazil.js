@@ -17,11 +17,11 @@ BAROTICO.add("brazil", {
     short: L3("5 Jan. 2027", "5 janv. 2027", "5 ene. 2027"),
     src: { t: "Diário do Nordeste: when Lula takes office, transition dates", u: "https://diariodonordeste.verdesmares.com.br/pontopoder/quando-lula-toma-posse-veja-data-da-transicao-do-governo-1.3800550" } },
 
-  val: { life: 75.8, school: 15.8, hdi: [84, 0.786], hom: [20.1, 2024], rsf: [52, 66.37], fh: [73, "F"], cpi: [35, 107] },
+  val: { life: 76.2, school: 16.1, hdi: [83, 0.798], hom: [20.1, 2024], rsf: [52, 66.37], fh: [73, "F"], cpi: [35, 107] },
   valSrc: {
-    life:   { t: "UNDP, Human Development Report 2025, Table 1", u: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf" },
-    school: { t: "UNDP, Human Development Report 2025, Table 1 (expected years of schooling)", u: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf" },
-    hdi:    { t: "UNDP, Human Development Report 2025, Table 1", u: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf" },
+    life:   { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf" },
+    school: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf" },
+    hdi:    { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf" },
     hom:    { t: "Ipea / FBSP, Atlas da Violência 2026: 42,590 homicides in 2024, 20.1 per 100,000", u: "https://www.ipea.gov.br/portal/categorias/45-todas-as-noticias/noticias/16394-atlas-da-violencia-brasil-registrou-42-590-homicidios-em-2024-menor-resultado-da-serie-historica-mas-subnotificacao-preocupa" },
     rsf:    { t: "RSF, World Press Freedom Index 2026: Brazil", u: "https://rsf.org/en/country/brazil" },
     fh:     { t: "Freedom House, Freedom in the World 2026: Brazil", u: "https://freedomhouse.org/country/brazil/freedom-world/2026" },
@@ -143,10 +143,6 @@ BAROTICO.add("brazil", {
     ] },
 
   watch: [
-    ["2026-12-18", L3("Deadline for the electoral courts to certify (diplomação) all winners of the 2026 election.",
-                      "Date limite pour la proclamation officielle (diplomação) de tous les élus de 2026.",
-                      "Fecha límite para la proclamación oficial (diplomação) de todos los electos de 2026."),
-     "https://diariodonordeste.verdesmares.com.br/pontopoder/quando-lula-toma-posse-veja-data-da-transicao-do-governo-1.3800550"],
     ["2027-01-05", L3("Lula and Vice-President Alckmin sworn in for the 2027-2030 term; governors take office the next day.",
                       "Investiture de Lula et du vice-président Alckmin pour le mandat 2027-2030 ; les gouverneurs prennent leurs fonctions le lendemain.",
                       "Toma de posesión de Lula y del vicepresidente Alckmin para el mandato 2027-2030; los gobernadores asumen al día siguiente."),
@@ -155,10 +151,10 @@ BAROTICO.add("brazil", {
               "Février 2027 : le nouveau Congrès entre en fonctions, avec le PL premier groupe dans les deux chambres ; élection des présidents de la Chambre et du Sénat.",
               "Febrero de 2027: el nuevo Congreso toma posesión, con el PL como primer grupo en ambas cámaras; elección de los presidentes de la Cámara y del Senado."),
      "https://timesbrasil.com.br/brasil/decisao-2026-como-ficam-as-bancadas-partidarias-apos-as-eleicoes/"],
-    [null, L3("Supreme Court rulings on the challenges to the 'Dosimetria' law, which can reduce sentences for the 8 January 2023 riots and the coup plot.",
-              "Décisions de la Cour suprême sur les recours contre la loi « Dosimetria », qui peut réduire les peines liées aux émeutes du 8 janvier 2023 et au complot putschiste.",
-              "Decisiones del Supremo sobre los recursos contra la ley de la «Dosimetria», que puede reducir las penas por los disturbios del 8 de enero de 2023 y la trama golpista."),
-     "https://mais.opovo.com.br/jornal/politica/2026/05/09/dosimetria-e-promulgada-e-no-mesmo-dia-vira-alvo-de-questionamentos-no-stf.html"],
+    ["2026-12-15", L3("On 15 December 2026 the Supreme Court finished its virtual session and upheld the 'Dosimetria' law by a majority, rejecting the four challenges (ADIs 7966 to 7969). Luiz Fux upheld it with a different reading; Edson Fachin found part of it formally unconstitutional. The Court says the law changes how sentences are calculated and is not an amnesty. Convicts of the 8 January 2023 riots and the coup plot must each apply for a recalculation; according to Agência Brasil, Jair Bolsonaro's sentence of 27 years and 3 months could fall to about 22 years.",
+               "Le 15 décembre 2026, la Cour suprême a terminé son jugement en séance virtuelle et validé à la majorité la loi « Dosimetria », en rejetant les quatre recours (ADI 7966 à 7969). Luiz Fux l'a validée avec une interprétation différente ; Edson Fachin en a jugé une partie formellement inconstitutionnelle. La Cour estime que la loi modifie le calcul des peines et n'est pas une amnistie. Chaque condamné des émeutes du 8 janvier 2023 et du complot putschiste doit demander un nouveau calcul ; selon l'Agência Brasil, la peine de Jair Bolsonaro, 27 ans et 3 mois, pourrait passer à environ 22 ans.",
+               "El 15 de diciembre de 2026, el Supremo Tribunal Federal terminó su sesión virtual y validó por mayoría la ley «Dosimetria», al rechazar los cuatro recursos (ADI 7966 a 7969). Luiz Fux la validó con otra interpretación; Edson Fachin consideró que una parte es formalmente inconstitucional. El tribunal sostiene que la ley cambia el cálculo de las penas y no es una amnistía. Cada condenado por los disturbios del 8 de enero de 2023 y por la trama golpista debe pedir un nuevo cálculo; según Agência Brasil, la pena de Jair Bolsonaro, 27 años y 3 meses, podría bajar a unos 22 años."),
+     "https://sul21.com.br/noticias/politica/2026/12/ao-validar-lei-da-dosimetria-stf-abre-caminho-para-reducoes-de-pena/"],
     [null, L3("Jair Bolsonaro's humanitarian house arrest: no date was set for his return to the Papudinha cell in Brasília.",
               "Résidence surveillée humanitaire de Jair Bolsonaro : aucune date n'a été fixée pour son retour en cellule à la Papudinha, à Brasília.",
               "Prisión domiciliaria humanitaria de Jair Bolsonaro: no se fijó fecha para su regreso a la celda de la Papudinha, en Brasilia."),
@@ -167,10 +163,10 @@ BAROTICO.add("brazil", {
               "Enquête Banco Master (opération Compliance Zero), dans laquelle la Cour suprême a autorisé en mai 2026 des perquisitions visant le président du PP, Ciro Nogueira.",
               "Investigación del Banco Master (operación Compliance Zero), en la que el Supremo autorizó en mayo de 2026 registros contra el presidente del PP, Ciro Nogueira."),
      "https://www.tnh1.com.br/noticia/nid/presidente-do-pp-ciro-nogueira-e-alvo-de-buscas-em-operacao-da-pf-sobre-o-caso-master/"],
-    [null, L3("Extradition of former PL deputy Carla Zambelli, approved by an Italian appeal court in March 2026; the final decision rests with the Italian government.",
-              "Extradition de l'ex-députée PL Carla Zambelli, approuvée par une cour d'appel italienne en mars 2026 ; la décision finale revient au gouvernement italien.",
-              "Extradición de la exdiputada del PL Carla Zambelli, aprobada por un tribunal de apelación italiano en marzo de 2026; la decisión final corresponde al Gobierno italiano."),
-     "https://oimparcial.com.br/noticias/2026/03/italia-aprova-extradicao-de-carla-zambelli-que-pode-retornar-ao-brasil-nas-proximas-semanas/"]
+    ["2027-02-02", L3("Extradition of former PL congresswoman Carla Zambelli, who left for Italy after being convicted by the Supreme Court (ten years for hacking the CNJ's systems; five years and three months for illegal possession of a firearm and unlawful coercion with a weapon, a conviction that is final): in May 2026 Italy's Court of Cassation rejected a first request (CNJ case) and she was released; on 1 July it annulled the authorisation to extradite her in the firearm case and ordered a new hearing. On 24 November the Rome Court of Appeal postponed that hearing to 2 February 2027, citing a strike by criminal lawyers. She is awaiting the decision at liberty in Rome; her defence opposes extradition.",
+               "Extradition de l'ex-députée PL Carla Zambelli, partie en Italie après ses condamnations par le STF (dix ans pour l'intrusion dans les systèmes du CNJ ; cinq ans et trois mois, condamnation définitive, pour port illégal d'arme et contrainte illégale avec arme) : en mai 2026, la Cour de cassation italienne a rejeté une première demande (affaire du CNJ) et elle a été libérée ; le 1er juillet, elle a annulé l'autorisation d'extradition dans l'affaire de l'arme et ordonné un nouveau jugement. Le 24 novembre, la cour d'appel de Rome a reporté ce jugement au 2 février 2027, en invoquant une grève des avocats pénalistes. Elle attend la décision en liberté à Rome ; sa défense s'oppose à l'extradition.",
+               "Extradición de la exdiputada del PL Carla Zambelli, que se marchó a Italia tras ser condenada por el STF (diez años por la intrusión en los sistemas del CNJ; cinco años y tres meses, condena firme, por porte ilegal de arma y coacción ilegal con arma): en mayo de 2026, el Tribunal de Casación italiano rechazó una primera solicitud (caso CNJ) y fue liberada; el 1 de julio anuló la autorización de extradición en el caso del arma y ordenó un nuevo juicio. El 24 de noviembre, el Tribunal de Apelación de Roma aplazó ese juicio al 2 de febrero de 2027, alegando una huelga de abogados penalistas. Espera la decisión en libertad en Roma; su defensa se opone a la extradición."),
+     "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/julgamento-de-extraditcao-de-zambelli-e-adiado-novamente-na-italia"]
   ],
 
   turnout: {

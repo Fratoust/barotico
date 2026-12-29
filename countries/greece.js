@@ -1,6 +1,6 @@
 BAROTICO.add("greece", {
   iso: "GR", continent: "europe", region: "eu",
-  updated: "2026-11-15",
+  updated: "2026-12-29",
   name: L3("Greece","Grèce","Grecia"),
   sub: L3("Parliamentary republic · single-chamber Parliament of 300 seats",
           "République parlementaire · Parlement monocaméral de 300 sièges",
@@ -14,11 +14,11 @@ BAROTICO.add("greece", {
     short: L3("Spring 2027 (expected)","Printemps 2027 (prévu)","Primavera de 2027 (prevista)"),
     src: {t:"ERT News, 30 July 2026", u:"https://www.ertnews.gr/eidiseis/ellada/politiki/mitsotakis-sto-telos-tou-ypourgikou-ekloges-tin-anoiksi-tou-2027-o-xronos-douleyei-yper-mas-anadeiknyetai-i-gymnia-ton-antipalon-mas/"} },
 
-  val: { life: 81.9, school: 20.8, hdi: [34, 0.908], hom: [0.8, 2022], rsf: [86, 55.05], fh: [85, "F"], cpi: [50, 56] },
+  val: { life: 82.2, school: 20.9, hdi: [33, 0.917], hom: [0.8, 2022], rsf: [86, 55.05], fh: [85, "F"], cpi: [50, 56] },
   valSrc: {
-    life:   {t:"UNDP HDR 2025", u:"https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf"},
-    school: {t:"UNDP HDR 2025", u:"https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf"},
-    hdi:    {t:"UNDP HDR 2025", u:"https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf"},
+    life:   {t:"UNDP HDR 2025", u:"https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf"},
+    school: {t:"UNDP HDR 2025", u:"https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf"},
+    hdi:    {t:"UNDP HDR 2025", u:"https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf"},
     hom:    {t:"Hellenic Police annual figures (via ERT News): 79 homicides in 2022; rate computed on ELSTAT population of 10.46 M (1 Jan 2022)", u:"https://www.ertnews.gr/eidiseis/ellada/el-as-apologismos-drastiriotitas-etoys-2022-se-vasikoys-deiktes-egklimatikotitas-gia-tin-asfaleia-ton-politon/"},
     rsf:    {t:"RSF 2026", u:"https://rsf.org/en/country/greece"},
     fh:     {t:"Freedom House 2026", u:"https://freedomhouse.org/country/greece/freedom-world/2026"},
@@ -156,7 +156,9 @@ BAROTICO.add("greece", {
     [null, L3("Tempi trial in Larissa: 36 defendants (rail companies, regulator and ministry staff), hearings continuing.", "Procès de Tempé à Larissa : 36 accusés (cadres des sociétés ferroviaires, du régulateur et du ministère), audiences en cours.", "Juicio de Tempi en Larisa: 36 acusados (directivos de las empresas ferroviarias, del regulador y del ministerio), audiencias en curso."), "https://www.ertnews.gr/eidiseis/diki-gia-ta-tempi-okto-martyres-katathetoun-ayti-tin-evdomada-anamenontai-eisaggelikes-protaseis-gia-nea-aitimata/"],
     [null, L3("Special Court trial of former deputy minister Christos Triantopoulos and four others over the alteration of the Tempi crash site (referred in September 2026).", "Procès devant la Cour spéciale de l'ex-vice-ministre Christos Triantopoulos et de quatre autres personnes pour l'altération du site de Tempé (renvoi de septembre 2026).", "Juicio ante el Tribunal Especial del exviceministro Christos Triantopoulos y otras cuatro personas por la alteración del lugar del accidente de Tempi (remisión de septiembre de 2026)."), "https://www.ertnews.gr/roi-idiseon/tempi-sto-eidiko-dikastirio-o-triantopoulos-kai-akomi-tesseris-gia-tin-alloiosi-tou-xorou/"],
     [null, L3("OPEKEPE: European Public Prosecutor's case on farm subsidies; immunity of 13 New Democracy MPs lifted in April 2026, prosecutions of 22 people, four sitting ND MPs among them, announced in July 2026.","OPEKEPE : dossier du Parquet européen sur les subventions agricoles ; immunité de 13 députés de Nouvelle Démocratie levée en avril 2026, poursuites contre 22 personnes, dont quatre députés ND en exercice, annoncées en juillet 2026.","OPEKEPE: causa de la Fiscalía Europea sobre subvenciones agrarias; inmunidad de 13 diputados de Nueva Democracia levantada en abril de 2026, acciones penales contra 22 personas, entre ellas cuatro diputados de ND en ejercicio, anunciadas en julio de 2026."), "https://www.ertnews.gr/roi-idiseon/opekepe-yperpsifistike-i-arsi-asylias-ton-13-vouleyton-tis-neas-dimokratias/"],
-    [null, L3("2027 state budget before Parliament (draft tabled on 5 October 2026).", "Budget de l'État 2027 devant le Parlement (projet déposé le 5 octobre 2026).", "Presupuesto del Estado de 2027 ante el Parlamento (proyecto presentado el 5 de octubre de 2026)."), "https://www.ertnews.gr/eidiseis/katatethike-sti-vouli-to-prosxedio-tou-kratikou-proypologismou-2027/"],
+    ["2026-12-15", L3("2027 state budget passed by Parliament on 15 December 2026 after five days of debate, by 158 votes to 137: the 156 New Democracy MPs and two independents voted in favour.",
+                      "Budget de l'État 2027 adopté par le Parlement le 15 décembre 2026, après cinq jours de débat, par 158 voix contre 137 : les 156 députés de Nouvelle Démocratie et deux indépendants ont voté pour.",
+                      "Presupuesto del Estado 2027 aprobado por el Parlamento el 15 de diciembre de 2026, tras cinco días de debate, por 158 votos contra 137: votaron a favor los 156 diputados de Nueva Democracia y dos independientes."), "https://www.forin.gr/articles/article/93741/boulh-proupologismos-2027-me-158-nai-enanti-137-oxi-kurwthhke-o-kratikos-proupologismos-2027"],
     [null, L3("Constitutional revision: the current Parliament voted its proposals (more than 30 provisions, Article 86 on ministers' liability among them) in July and September 2026; the Parliament elected in 2027 decides the final text.","Révision constitutionnelle : le Parlement actuel a voté ses propositions (plus de 30 dispositions, dont l'article 86 sur la responsabilité des ministres) en juillet et septembre 2026 ; le Parlement élu en 2027 arrêtera le texte final.","Reforma constitucional: el Parlamento actual votó sus propuestas (más de 30 disposiciones, entre ellas el artículo 86 sobre la responsabilidad de los ministros) en julio y septiembre de 2026; el Parlamento elegido en 2027 decidirá el texto final."), "https://www.ertnews.gr/eidiseis/live-skliri-kontra-sti-vouli-gia-ti-syntagmatiki-anatheorisi-simera-i-deyteri-psifoforia/"],
     ["2027-04-01", L3("Parliamentary election (spring 2027, date to be set by decree).","Élections législatives (printemps 2027, date à fixer par décret).","Elecciones legislativas (primavera de 2027, fecha por fijar por decreto)."), "https://www.ertnews.gr/eidiseis/ellada/politiki/mitsotakis-sto-telos-tou-ypourgikou-ekloges-tin-anoiksi-tou-2027-o-xronos-douleyei-yper-mas-anadeiknyetai-i-gymnia-ton-antipalon-mas/"]
   ],

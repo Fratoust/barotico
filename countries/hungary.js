@@ -41,7 +41,7 @@ var U = {
   campFin: "https://444.hu/2026/06/11/a-tisza-part-tobb-penzbol-kampanyolt-mint-a-dk-es-a-mi-hazank-osszesen-pedig-ok-is-kaptak-1-1-milliardot-az-allamtol",
   idea: "https://hvg.hu/itthon/20260710_magyar-peter-kormany-elegedettseg-kozvelemeny-kutatas-idea-intezet",
   publicus: "https://www.portfolio.hu/gazdasag/20260903/javult-orban-viktor-megitelese-de-tovabbra-is-hatalmas-a-tisza-elonye-860176",
-  hdr: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf",
+  hdr: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf",
   crime: "https://www.ksh.hu/evkonyvek/2024/magyar-statisztikai-evkonyv-2024/pdf/statevk2024_3_8.pdf",
   rsf: "https://rsf.org/zh-hans/pays/hongrie",
   rsfHu: "https://telex.hu/belfold/2026/04/30/riporterek-hatarok-nelkul-magyarorszag-sajtoszabadsag-rangsor",
@@ -56,7 +56,7 @@ var U = {
 
 BAROTICO.add("hungary", {
   iso: "HU", continent: "europe", region: "eu",
-  updated: "2026-10-31",
+  updated: "2026-12-29",
   name: L3("Hungary","Hongrie","Hungría"),
   sub: L3("Parliamentary republic · 9.49 million people (KSH estimate, end of 2025)",
           "République parlementaire · 9,49 millions d'habitants (estimation KSH, fin 2025)",
@@ -72,11 +72,11 @@ BAROTICO.add("hungary", {
     short: L3("April 2030 (date not set)","Avril 2030 (date non fixée)","Abril de 2030 (sin fecha)"),
     src: { t: "HVG, term limit for MPs and the 2030 election (22 June 2026)", u: U.termLimit } },
 
-  val: { life: 77.0, school: 15.5, hdi: [46, 0.870], hom: [0.7, 2024], rsf: [74, 59.85], fh: [65, "PF"], cpi: [40, 84] },
+  val: { life: 77.3, school: 16.0, hdi: [47, 0.878], hom: [0.7, 2024], rsf: [74, 59.85], fh: [65, "PF"], cpi: [40, 84] },
   valSrc: {
-    life: { t: "UNDP, Human Development Report 2025", u: U.hdr },
-    school: { t: "UNDP, Human Development Report 2025 (expected years of schooling)", u: U.hdr },
-    hdi: { t: "UNDP, Human Development Report 2025", u: U.hdr },
+    life: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
+    school: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
+    hdi: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
     hom: { t: "KSH Statistical Yearbook 2024: 67 completed intentional homicides recorded in 2024, divided by about 9.6 million inhabitants (own calculation)", u: U.crime },
     rsf: { t: "RSF 2026 World Press Freedom Index, Hungary page (74th, 59.85); Telex report in Hungarian", u: U.rsf },
     fh: { t: "Freedom House, Freedom in the World 2026: Hungary", u: U.fh },
@@ -315,9 +315,12 @@ BAROTICO.add("hungary", {
     ] },
 
   watch: [
-    [null, L3("Parliament's vote on the 2027 budget: 9% income tax on the minimum wage, a wealth tax on about 15,000 billionaires, and a 4.9% deficit.",
-              "Vote du Parlement sur le budget 2027 : impôt sur le revenu de 9 % au salaire minimum, impôt sur la fortune d'environ 15 000 milliardaires et déficit de 4,9 %.",
-              "Votación del presupuesto de 2027: IRPF del 9 % para el salario mínimo, impuesto sobre el patrimonio de unos 15.000 milmillonarios y déficit del 4,9 %."), U.budget27],
+    ["2026-12-14", L3("2027 budget passed by Parliament on 14 December 2026 by 137 votes to 48: deficit of 4.9% of GDP, growth forecast at 2.4%, inflation at 3%, and public debt expected to fall from 77.5% to 77.2% of GDP by the end of 2027.",
+                      "Budget 2027 adopté par le Parlement le 14 décembre 2026 par 137 voix contre 48 : déficit de 4,9 % du PIB, croissance prévue de 2,4 %, inflation de 3 % et dette publique attendue en baisse de 77,5 % à 77,2 % du PIB à la fin de 2027.",
+                      "Presupuesto 2027 aprobado por el Parlamento el 14 de diciembre de 2026 por 137 votos contra 48: déficit del 4,9 % del PIB, crecimiento previsto del 2,4 %, inflación del 3 % y deuda pública que bajaría del 77,5 % al 77,2 % del PIB a finales de 2027."), "https://444.hu/2026/12/14/elfogadtak-a-2027-es-koltsegvetest"],
+    [null, L3("Law on state-linked investment funds (MBH Bank, 4iG): President András Baka refused to sign it on 9 November 2026 and referred it to the Constitutional Court, citing minority shareholders' rights and the haste of the vote. In a decision published on 3 December, the Court struck down parts of it: it accepted the public interest in recovering control of state assets but objected to the rewriting of signed contracts, the short notice for fund managers and the lack of compensation. A new bill, limited to closed-end funds in which the State holds most units, went to the Legislative Committee on 8 December; Péter Magyar promises a 'considerably stronger' law.",
+              "Loi sur les fonds d'investissement liés à l'État (MBH Bank, 4iG) : le président András Baka a refusé de la signer le 9 novembre 2026 et l'a renvoyée à la Cour constitutionnelle, en invoquant les droits des actionnaires minoritaires et la précipitation du vote. Dans une décision publiée le 3 décembre, la Cour en a censuré une partie : elle admet l'intérêt public à reprendre le contrôle des actifs de l'État, mais refuse la réécriture de contrats signés, le délai trop court laissé aux gestionnaires et l'absence d'indemnisation. Un nouveau texte, limité aux fonds fermés dont l'État détient la majorité des parts, est passé en commission législative le 8 décembre ; Péter Magyar promet une loi « bien plus forte ».",
+              "Ley sobre los fondos de inversión vinculados al Estado (MBH Bank, 4iG): el presidente András Baka se negó a firmarla el 9 de noviembre de 2026 y la remitió al Tribunal Constitucional, alegando los derechos de los accionistas minoritarios y la precipitación de la votación. En una decisión publicada el 3 de diciembre, el Tribunal anuló parte de ella: admite el interés público en recuperar el control de los activos del Estado, pero rechaza la reescritura de contratos firmados, el plazo demasiado corto para los gestores y la falta de compensación. Un nuevo texto, limitado a los fondos cerrados en los que el Estado tiene la mayoría de las participaciones, pasó a la comisión legislativa el 8 de diciembre; Péter Magyar promete una ley «mucho más fuerte»."), "https://444.hu/2026/12/08/atirtak-az-alkotmanybirosagon-elbukott-az-mbh-es-a-4ig-atvetelet-is-megkonnyito-torvenyt"],
     [null, L3("Prosecutors' decision on whether to indict Prime Minister Péter Magyar or close the theft investigation (phone, June 2024). He asked for his immunity to be lifted and denies the offence.",
               "Décision du parquet de renvoyer ou non le Premier ministre Péter Magyar en procès, ou de classer l'enquête pour vol (téléphone, juin 2024). Il a demandé la levée de son immunité et conteste l'infraction.",
               "Decisión de la fiscalía sobre si acusar al primer ministro Péter Magyar o archivar la investigación por robo (teléfono, junio de 2024). Él pidió que se levantara su inmunidad y niega el delito."), U.furcht],

@@ -8,7 +8,7 @@ var U = {
   rsf: "https://rsf.org/en/country/russia",
   rsfMed: "https://meduza.io/news/2026/04/30/rossiya-esche-nizhe-opustilas-v-reytinge-svobody-pressy-na-172-e-iz-180-ti-mest-za-ney-iran-kitay-i-kndr",
   cpi: "https://meduza.io/news/2026/02/10/rossiya-povtorila-hudshiy-v-svoey-istorii-rezultat-v-indekse-vospriyatiya-korruptsii",
-  hdr: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf",
+  hdr: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf",
   hom: "https://statbase.ru/data/rus-intentional-homicides-count/",
   wciom: "https://wciom.ru/analytical-reviews/analiticheskii-obzor/reitingi-prezidenta-pravitelstva-i-politicheskikh-partii-11092026",
   decree: "https://ru.themoscowtimes.com/2024/05/08/putin-potreboval-chtobi-rossiyane-rozhali-detei-izhili-do80-let-a130176",
@@ -71,7 +71,7 @@ var U = {
 BAROTICO.add("russia", {
   iso: "RU", continent: "europe",
   region: "eeca",
-  updated: "2026-11-01",
+  updated: "2026-12-29",
   name: L3("Russia", "Russie", "Rusia"),
   sub: L3("Federal semi-presidential republic · about 146 million people (Rosstat count, which includes Crimea)",
           "République fédérale semi-présidentielle · environ 146 millions d'habitants (décompte de Rosstat, Crimée incluse)",
@@ -87,11 +87,11 @@ BAROTICO.add("russia", {
     short: L3("March 2030 (est.)", "Mars 2030 (est.)", "Marzo de 2030 (est.)"),
     src: { t: "Meduza: Путин подписал закон об обнулении своих президентских сроков (5 апр. 2021)", u: U.reset } },
 
-  val: { life: 73.2, school: 13.2, hdi: [64, 0.832], hom: [7.8, 2024], rsf: [172, 23.15], fh: [12, "NF"], cpi: [22, 157] },
+  val: { life: 73.5, school: 14.9, hdi: [58, 0.853], hom: [7.8, 2024], rsf: [172, 23.15], fh: [12, "NF"], cpi: [22, 157] },
   valSrc: {
-    life:   { t: "UNDP, Human Development Report 2025, statistical annex (life expectancy 73.2)", u: U.hdr },
-    school: { t: "UNDP, Human Development Report 2025, statistical annex (13.2 expected years of schooling)", u: U.hdr },
-    hdi:    { t: "UNDP, Human Development Report 2025: rank 64, HDI 0.832", u: U.hdr },
+    life:   { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
+    school: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
+    hdi:    { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
     hom:    { t: "UNODC count via Statbase: 11,327 intentional homicides in 2024; rate computed on about 146 million people. The Interior Ministry stopped publishing deaths from crime in mid-2025", u: U.hom },
     rsf:    { t: "RSF, World Press Freedom Index 2026: Russia 172nd, 23.15", u: U.rsf },
     fh:     { t: "Freedom House, Freedom in the World 2026: Russia (12/100, Not Free)", u: U.fh },
@@ -166,9 +166,9 @@ BAROTICO.add("russia", {
           "La Constitución de 1993 se aprobó por referéndum tras un enfrentamiento violento entre el presidente Borís Yeltsin y el Parlamento, y dio a la presidencia amplios poderes frente a un legislativo más débil. Vladímir Putin, nombrado primer ministro en 1999, dirige el país desde 2000 como presidente o primer ministro. Los mandatos se alargaron en 2008 (seis años para el presidente, cinco para la Duma), y las enmiendas constitucionales de 2020, seguidas de una ley de 2021, reiniciaron su cuenta para que pudiera presentarse en 2024 y 2030."),
 
   gov: {
-    who: L3("President Vladimir Putin and Prime Minister Mikhail Mishustin's government, backed by United Russia, which holds 349 of 450 Duma seats since September 2026. Putin ran as an independent but the party presents his national goals as its programme.",
-            "Le président Vladimir Poutine et le gouvernement du Premier ministre Mikhaïl Michoustine, soutenus par Russie unie, qui détient 349 sièges sur 450 à la Douma depuis septembre 2026. Poutine s'est présenté en indépendant, mais le parti présente ses objectifs nationaux comme son programme.",
-            "El presidente Vladímir Putin y el Gobierno del primer ministro Mijaíl Mishustin, respaldados por Rusia Unida, que tiene 349 de los 450 escaños de la Duma desde septiembre de 2026. Putin se presentó como independiente, pero el partido presenta sus objetivos nacionales como su programa."),
+    who: L3("President Vladimir Putin and Prime Minister Mikhail Mishustin's government, backed by United Russia, which holds 349 of 450 Duma seats since September 2026. Putin ran as an independent but the party presents his national goals as its programme. In the reshuffle of 22 October 2026, Anton Siluanov became Deputy Prime Minister in charge of the financial bloc while keeping the Finance Ministry; Irina Okladnikova (chief of the government staff), Oleg Kozhemyako (also presidential envoy to the Far East) and Andrei Nikitin (transport) were appointed Deputy Prime Ministers, and Dmitry Yadrov became Transport Minister.",
+            "Le président Vladimir Poutine et le gouvernement du Premier ministre Mikhaïl Michoustine, soutenus par Russie unie, qui détient 349 sièges sur 450 à la Douma depuis septembre 2026. Poutine s'est présenté en indépendant, mais le parti présente ses objectifs nationaux comme son programme. Lors du remaniement du 22 octobre 2026, Anton Silouanov est devenu vice-Premier ministre chargé du bloc financier tout en gardant les Finances ; Irina Okladnikova (chef de l'appareil du gouvernement), Oleg Kojemiako (aussi représentant présidentiel en Extrême-Orient) et Andreï Nikitine (transports) ont été nommés vice-Premiers ministres, et Dmitri Iadrov est devenu ministre des Transports.",
+            "El presidente Vladímir Putin y el Gobierno del primer ministro Mijaíl Mishustin, respaldados por Rusia Unida, que tiene 349 de los 450 escaños de la Duma desde septiembre de 2026. Putin se presentó como independiente, pero el partido presenta sus objetivos nacionales como su programa. En la remodelación del 22 de octubre de 2026, Antón Siluánov pasó a ser viceprimer ministro a cargo del bloque financiero sin dejar Finanzas; Irina Okládnikova (jefa del aparato del Gobierno), Oleg Kozhemiako (también enviado presidencial en el Lejano Oriente) y Andréi Nikitin (transporte) fueron nombrados viceprimeros ministros, y Dmitri Yadrov pasó a ser ministro de Transportes."),
     how: L3("Through elections that independent observers do not consider free: Putin was credited with 87.3% in 2024, and United Russia won 209 of 225 single-member districts in 2026 plus 140 list seats.",
             "Par des élections que les observateurs indépendants ne jugent pas libres : Poutine a été crédité de 87,3 % en 2024, et Russie unie a remporté en 2026 209 des 225 circonscriptions uninominales plus 140 sièges de liste.",
             "Mediante elecciones que los observadores independientes no consideran libres: a Putin se le atribuyó el 87,3 % en 2024, y Rusia Unida ganó en 2026 209 de los 225 distritos uninominales más 140 escaños de lista."),
@@ -217,9 +217,12 @@ BAROTICO.add("russia", {
     [null, L3("Telegram: restricted by the regulator Roskomnadzor since February 2026; for most users it works only with a VPN, yet 49% of Russians still read Telegram channels (Levada, March 2026).",
               "Telegram : restreint par le régulateur Roskomnadzor depuis février 2026 ; pour la plupart des utilisateurs il ne fonctionne qu'avec un VPN, mais 49 % des Russes lisent encore des chaînes Telegram (Levada, mars 2026).",
               "Telegram: restringido por el regulador Roskomnadzor desde febrero de 2026; para la mayoría solo funciona con VPN, pero el 49 % de los rusos aún lee canales de Telegram (Levada, marzo de 2026)."), U.tg],
-    [null, L3("Central Bank: next key-rate decisions; it forecasts inflation of 7.1-7.6% at the end of 2026.",
-              "Banque centrale : prochaines décisions sur le taux directeur ; elle prévoit une inflation de 7,1 à 7,6 % fin 2026.",
-              "Banco Central: próximas decisiones sobre el tipo clave; prevé una inflación del 7,1-7,6 % a fines de 2026."), U.cbr],
+    [null, L3("Central Bank: on 18 December 2026 it kept the key rate at 14% and said a rise was possible at its next meetings; prices rose at an annualised 9.2% in October-November. It had forecast inflation of 7.1-7.6% at the end of 2026.",
+              "Banque centrale : le 18 décembre 2026, elle a maintenu le taux directeur à 14 % et jugé une hausse possible lors de ses prochaines réunions ; les prix ont augmenté de 9,2 % en rythme annualisé en octobre-novembre. Elle prévoyait une inflation de 7,1 à 7,6 % fin 2026.",
+              "Banco Central: el 18 de diciembre de 2026 mantuvo el tipo clave en el 14 % y consideró posible una subida en sus próximas reuniones; los precios subieron a un ritmo anualizado del 9,2 % en octubre-noviembre. Preveía una inflación del 7,1-7,6 % a fines de 2026."), "https://istories.media/news/2026/12/18/tsb-sokhranil-klyuchevuyu-stavku-na-urovne-14-godovikh/"],
+    ["2027-01-23", L3("Andrei Chibis, governor of the Murmansk region, was arrested on 23 November 2026 on embezzlement and corruption charges and dismissed by Putin on 24 November; he is held in custody until 23 January 2027. He denies the charges and is presumed innocent.",
+                      "Andreï Tchibis, gouverneur de la région de Mourmansk, a été arrêté le 23 novembre 2026 pour détournement et corruption, puis démis par Poutine le 24 novembre ; il est détenu jusqu'au 23 janvier 2027. Il nie les faits et est présumé innocent.",
+                      "Andréi Chibis, gobernador de la región de Múrmansk, fue detenido el 23 de noviembre de 2026 por malversación y corrupción y destituido por Putin el 24 de noviembre; está en prisión preventiva hasta el 23 de enero de 2027. Niega los cargos y goza de la presunción de inocencia."), "https://www.kommersant.ru/doc/9130726"],
     ["2030-03-17", L3("Presidential election (date estimated): Vladimir Putin is allowed to run again under the 2021 law.",
                       "Élection présidentielle (date estimée) : Vladimir Poutine peut se représenter en vertu de la loi de 2021.",
                       "Elección presidencial (fecha estimada): Vladímir Putin puede volver a presentarse según la ley de 2021."), U.reset]
@@ -324,6 +327,10 @@ BAROTICO.add("russia", {
         "https://freedomhouse.org/country/russia/freedom-world/2026"]
     ],
     gov: [
+      [L3("Rossiyskaya Gazeta: Putin signed decrees on new government appointments (22 Oct 2026)",
+          "Rossiïskaïa Gazeta : Poutine a signé les décrets de nouvelles nominations au gouvernement (22 oct. 2026)",
+          "Rossíiskaya Gazeta: Putin firmó los decretos de nuevos nombramientos en el Gobierno (22 oct. 2026)"),
+        "https://rg.ru/2026/10/22/putin-podpisal-ukazy-o-novyh-naznacheniiah-v-pravitelstve.html"],
       [L3("Asafov.ru: CEC final results: United Russia 349 seats, 140 from the list and 209 of the 225 single-member districts (25 Sep 2026)",
           "Asafov.ru : résultats définitifs de la Commission électorale centrale : Russie unie 349 sièges, 140 de liste et 209 des 225 circonscriptions (25 sept. 2026)",
           "Asafov.ru: resultados definitivos de la Comisión Electoral Central: Rusia Unida 349 escaños, 140 de lista y 209 de los 225 distritos (25 sep. 2026)"),

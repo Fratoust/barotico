@@ -3,7 +3,7 @@ BAROTICO.add("poland", {
   iso: "PL",
   continent: "europe",
   region: "eu",
-  updated: "2026-11-15",
+  updated: "2026-12-29",
   name: L3("Poland",
     "Pologne",
     "Polonia"),
@@ -25,19 +25,16 @@ BAROTICO.add("poland", {
       "Otoño de 2027"),
     src: { t: "Konstytucja RP, art. 98 (lexlege.pl)", u: "https://lexlege.pl/konstytucja-rzeczypospolitej-polskiej/art-98/" }
   },
-  val: {
-    life: 78.6,
-    school: 16.7,
-    hdi: [35, 0.906],
+  val: { life: 79.0, school: 17.1, hdi: [32, 0.918],
     hom: [0.8, 2023],
     rsf: [27, 75.52],
     fh: [82, "F"],
     cpi: [53, 52]
   },
   valSrc: {
-    life: { t: "UNDP, Human Development Report 2025, statistical annex (life expectancy 78.6)", u: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf" },
-    school: { t: "UNDP, Human Development Report 2025, statistical annex (16.7 expected years of schooling)", u: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf" },
-    hdi: { t: "UNDP, Human Development Report 2025: rank 35, HDI 0.906", u: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf" },
+    life: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf" },
+    school: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf" },
+    hdi: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf" },
     hom: { t: "UNODC data via World Bank WDI (statisticsoftheworld.com): 0.8 intentional homicides per 100,000 in 2023", u: "https://statisticsoftheworld.com/country/poland/homicide-rate" },
     rsf: { t: "RSF, World Press Freedom Index 2026: Poland 27th, 75.52 (31st in 2025)", u: "https://rsf.org/en/country/poland" },
     fh: { t: "Freedom House, Freedom in the World 2026: Poland 82/100, Free", u: "https://freedomhouse.org/country/poland/freedom-world/2026" },
@@ -450,11 +447,11 @@ BAROTICO.add("poland", {
       "https://tvn24.pl/polska/gdzie-jest-marcin-romanowski-lokal-w-budapeszcie-wyczyszczony-st9040454?source=rss"
     ],
     [
-      "2026-11-17",
-      L3("Constitutional Tribunal: plenary assembly of judges on the requests to lift the immunity of its suspended president Bogdan Święczkowski, including consent to his temporary arrest, and of vice-president Bartłomiej Sochański.",
-        "Tribunal constitutionnel : assemblée plénière des juges sur les demandes de levée d'immunité de son président suspendu, Bogdan Święczkowski, y compris l'accord à sa détention provisoire, et du vice-président Bartłomiej Sochański.",
-        "Tribunal Constitucional: asamblea plenaria de jueces sobre las peticiones de levantar la inmunidad de su presidente suspendido, Bogdan Święczkowski, incluido el permiso para su detención provisional, y del vicepresidente Bartłomiej Sochański."),
-      "https://tvn24.pl/polska/nowe-oswiadczenie-sedzi-korwin-piotrowskiej-tak-dziala-trybunal-konstytucyjny-st9337984"
+      null,
+      L3("On 17 November 2026 the general assembly of Constitutional Tribunal judges lifted the immunity of its president Bogdan Święczkowski (alleged abuse of power as National Prosecutor and then as Tribunal president, alleged violation of a judge's physical integrity) and of vice-president Bartłomiej Sochański (alleged failure to perform his duties), which suspends them. It refused pre-trial detention for Święczkowski. Prosecutors can now charge them. Święczkowski disputes the assembly's legitimacy and says he is not suspended. On 25 November the four resolutions were sent to the Prosecutor General, and prosecutors announced that both would be charged and questioned as suspects, with no date set. The two judges appealed to the Supreme Court's Professional Liability Chamber; according to Judge Korwin-Piotrowska (26 November), the law provides for no appeal and that chamber has no jurisdiction. On 17 December the assembly again consented to criminal proceedings against Święczkowski and suspended him, according to TVP Info and OKO.press, which link this further case to the Pegasus spyware investigation; no charges had been brought by 18 December. Both are presumed innocent.",
+        "Le 17 novembre 2026, l'assemblée générale des juges du Tribunal constitutionnel a levé l'immunité de son président Bogdan Święczkowski (abus de pouvoir présumés comme procureur national puis président du TK, atteinte présumée à l'intégrité physique d'un juge) et du vice-président Bartłomiej Sochański (manquement présumé à ses obligations), ce qui les suspend. Elle a refusé la détention provisoire de Święczkowski. Le parquet peut maintenant les inculper. Święczkowski conteste la légitimité de l'assemblée et dit ne pas être suspendu. Le 25 novembre, les quatre résolutions ont été transmises au procureur général, et le parquet a annoncé leur inculpation et leur audition comme suspects, sans date. Les deux juges ont saisi la chambre de responsabilité professionnelle de la Cour suprême ; selon la juge Korwin-Piotrowska (26 novembre), la loi ne prévoit aucun recours et cette chambre n'est pas compétente. Le 17 décembre, l'assemblée a de nouveau autorisé des poursuites pénales contre Święczkowski et l'a suspendu, selon TVP Info et OKO.press, qui rattachent ce nouveau dossier à l'enquête sur le logiciel espion Pegasus ; aucune inculpation au 18 décembre. Tous deux sont présumés innocents.",
+        "El 17 de noviembre de 2026, la asamblea general de jueces del Tribunal Constitucional levantó la inmunidad de su presidente, Bogdan Święczkowski (presunto abuso de poder como fiscal nacional y luego como presidente del Tribunal, presunto atentado contra la integridad física de un juez), y del vicepresidente Bartłomiej Sochański (presunto incumplimiento de sus obligaciones), lo que los suspende. Denegó la prisión provisional de Święczkowski. La fiscalía ya puede imputarlos. Święczkowski cuestiona la legitimidad de la asamblea y afirma no estar suspendido. El 25 de noviembre, las cuatro resoluciones se remitieron al fiscal general, y la fiscalía anunció que ambos serán imputados e interrogados como sospechosos, sin fecha. Los dos jueces recurrieron a la Sala de Responsabilidad Profesional del Tribunal Supremo; según la jueza Korwin-Piotrowska (26 de noviembre), la ley no prevé recurso y esa sala no es competente. El 17 de diciembre, la asamblea volvió a autorizar un proceso penal contra Święczkowski y lo suspendió, según TVP Info y OKO.press, que vinculan esta nueva causa a la investigación sobre el programa espía Pegasus; no había imputación a 18 de diciembre. Ambos gozan de la presunción de inocencia."),
+      "https://rmf24.pl/fakty/polska/news-jest-decyzja-ws-immunitetu-swieczkowskiego-i-sochanskiego-pi,nIdn,1026567"
     ],
     [
       null,
@@ -1551,7 +1548,7 @@ BAROTICO.add("poland", {
       born: { y: 2020, m: 9, gov: "partner", u: "https://www.rmf24.pl/fakty/polska/news-holownia-zaklada-partie-nie-bedzie-jej-szefem,nId,4762140" },
       name: "Polska 2050",
       full: "Polska 2050",
-      leader: "Katarzyna Pełczyńska-Nałęcz",
+      leader: "Paweł Śliz",
       seats: L3("15 of 460 MPs (2026), down from 33 before the February 2026 split · elected on the Trzecia Droga list (14.40% with PSL)",
         "15 députés sur 460 (2026), contre 33 avant la scission de février 2026 · élus sur la liste Trzecia Droga (14,40 % avec le PSL)",
         "15 de 460 diputados (2026), frente a 33 antes de la escisión de febrero de 2026 · elegidos en la lista Trzecia Droga (14,40 % con el PSL)"),

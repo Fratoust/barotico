@@ -33,7 +33,7 @@ var U = {
   fh: "https://freedomhouse.org/country/vietnam/freedom-world/2026",
   cpi: "https://ti-bih.org/wp-content/uploads/2022/04/CPI-2025-Report.pdf",
   cpiAP: "https://www.tinepal.org/wp-content/uploads/2026/02/CPI-2025-Asia-Pacific-press-release-English-2.pdf",
-  hdr: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf",
+  hdr: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf",
   undp: "https://www.undp.org/vietnam/news/viet-nam-stands-out-human-development-amid-global-slowdown-says-undp",
   hom: "https://statisticsoftheworld.com/country/vietnam/homicide-rate",
   hom11: "https://worldstats.io/crime/vn",
@@ -113,11 +113,11 @@ BAROTICO.add("vietnam", {
     short: L3("2031 (est.)", "2031 (estim.)", "2031 (est.)"),
     src: { t: "Đại biểu Nhân dân: Thông cáo báo chí số 03, Kỳ họp thứ Nhất, Quốc hội khóa XVI (nhiệm kỳ 2026-2031), 7/4/2026", u: U.pm } },
 
-  val: { life: 74.6, school: 15.5, hdi: [93, 0.766], hom: [1.5, 2011], rsf: [174, 21.15], fh: [20, "NF"], cpi: [41, 81] },
+  val: { life: 74.9, school: 14.6, hdi: [96, 0.769], hom: [1.5, 2011], rsf: [174, 21.15], fh: [20, "NF"], cpi: [41, 81] },
   valSrc: {
-    life:   { t: "UNDP, Human Development Report 2025, statistical annex (life expectancy 74.6, 2023)", u: U.hdr },
-    school: { t: "UNDP, Human Development Report 2025, statistical annex (15.5 expected years of schooling, 2023)", u: U.hdr },
-    hdi:    { t: "UNDP, Human Development Report 2025: rank 93, HDI 0.766", u: U.hdr },
+    life:   { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
+    school: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
+    hdi:    { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
     hom:    { t: "UNODC via World Bank WDI: 1.5 intentional homicides per 100,000 (2011, latest available national figure), as relayed by Statistics of the World", u: U.hom },
     rsf:    { t: "RSF, Classement mondial de la liberté de la presse 2026 : Viêt Nam 174e sur 180, 21,15", u: U.rsf },
     fh:     { t: "Freedom House, Freedom in the World 2026: Vietnam 20/100, Not Free", u: U.fh },
@@ -220,9 +220,6 @@ BAROTICO.add("vietnam", {
     ] },
 
   watch: [
-    ["2026-11-20", L3("Close of the National Assembly's second session (opened 17 October): about 43 laws and resolutions, including revised Criminal Code, Criminal Procedure Code, Land Law, Housing Law and Labour Code.",
-                      "Clôture de la deuxième session de l'Assemblée nationale (ouverte le 17 octobre) : environ 43 lois et résolutions, dont des révisions du Code pénal, du Code de procédure pénale, de la loi foncière, de la loi sur le logement et du Code du travail.",
-                      "Clausura de la segunda sesión de la Asamblea Nacional (abierta el 17 de octubre): unas 43 leyes y resoluciones, entre ellas reformas del Código Penal, del Código Procesal Penal, de la Ley de Tierras, de la Ley de Vivienda y del Código Laboral."), U.sess2],
     [null, L3("Early January 2027: the Statistics Office publishes full-year 2026 growth, to be compared with the double-digit target (9.01% over the first nine months).",
               "Début janvier 2027 : l'Office des statistiques publie la croissance de l'année 2026, à comparer avec l'objectif à deux chiffres (9,01 % sur les neuf premiers mois).",
               "Principios de enero de 2027: la Oficina de Estadística publica el crecimiento de todo 2026, que se comparará con la meta de dos dígitos (9,01 % en los primeros nueve meses)."), U.nso26],

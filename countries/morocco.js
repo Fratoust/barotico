@@ -64,7 +64,7 @@ var U = {
   inscription: "https://fr.hespress.com/476896-le-delai-dinscription-sur-les-listes-electorales-expire-le-13-juin-a-minuit.html",
   genz2480: "https://telquel.ma/instant-t/2025/10/29/genz-212-2480-personnes-poursuivies-des-jugements-rendus-dans-un-delai-raisonnable-selon-le-ministere-public_1958046/",
   leqliaa: "https://medias24.com/2025/10/02/le-bilan-de-lattaque-contre-la-brigade-de-la-gendarmerie-royale-a-leqliaa-porte-a-3-morts/",
-  hdr: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf",
+  hdr: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf",
   hom: "https://fr.hespress.com/83749-etude-de-lonudc-761-de-cas-dhomicide-enregistre-au-maroc-en-2017.html",
   rsf: "https://fr.hespress.com/471708-liberte-de-la-presse-le-maroc-remonte-dans-le-classement-rsf-2026.html",
   fh: "https://freedomhouse.org/country/morocco/freedom-world/2026",
@@ -116,11 +116,11 @@ BAROTICO.add("morocco", {
     short: L3("Sept. 2031 (est.)", "Sept. 2031 (est.)", "Sept. 2031 (est.)"),
     src: { t: "Constitution du Royaume du Maroc (2011), art. 62, Ministère de la Justice", u: U.constitution } },
 
-  val: { life: 75.3, school: 15.1, hdi: [120, 0.710], hom: [2.1, 2017], rsf: [105, 50.55], fh: [37, "PF"], cpi: [39, 91] },
+  val: { life: 75.7, school: 15.2, hdi: [120, 0.722], hom: [2.1, 2017], rsf: [105, 50.55], fh: [37, "PF"], cpi: [39, 91] },
   valSrc: {
-    life:   { t: "UNDP, Human Development Report 2025, statistical annex (life expectancy 75.3)", u: U.hdr },
-    school: { t: "UNDP, Human Development Report 2025, statistical annex (15.1 expected years of schooling)", u: U.hdr },
-    hdi:    { t: "UNDP, Human Development Report 2025: rank 120, HDI 0.710", u: U.hdr },
+    life:   { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
+    school: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
+    hdi:    { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
     hom:    { t: "ONUDC via Hespress: 761 homicides en 2017, 2,1 pour 100 000 (dernier taux national trouvé)", u: U.hom },
     rsf:    { t: "RSF, Classement 2026: Maroc 105e, 50,55 (Hespress)", u: U.rsf },
     fh:     { t: "Freedom House, Freedom in the World 2026: Morocco (37/100, Partly Free)", u: U.fh },
@@ -389,6 +389,9 @@ BAROTICO.add("morocco", {
   },
 
   watch: [
+    ["2026-12-11", L3("2027 Finance Law (no. 60.26), the first of the El Mansouri government: passed by the House of Representatives on 14 November 2026 (179 for, 126 against), then by the House of Councillors in plenary on 3 December (47 for, 15 against, 2 abstentions). On 7 December 2026 the House of Representatives passed it at second reading, as adopted by the House of Councillors (191 for, 128 against, 8 abstentions), completing the parliamentary procedure. It was promulgated by dahir No. 1.26.95 of 10 December 2026 and published in Official Bulletin No. 7568 bis of 11 December. Most tax and customs measures apply from 1 January 2027, including a rise in the income-tax exemption threshold from 40,000 to 60,000 dirhams.",
+              "Loi de finances 2027 (n° 60.26), la première du gouvernement El Mansouri : adoptée par la Chambre des représentants le 14 novembre 2026 (179 pour, 126 contre), puis par la Chambre des conseillers en séance plénière le 3 décembre (47 pour, 15 contre, 2 abstentions). Le 7 décembre 2026, la Chambre des représentants l'a adoptée en seconde lecture, telle que votée par la Chambre des conseillers (191 pour, 128 contre, 8 abstentions), ce qui clôt la procédure parlementaire. Elle a été promulguée par le dahir n° 1.26.95 du 10 décembre 2026 et publiée au Bulletin officiel n° 7568 bis du 11 décembre. La plupart des mesures fiscales et douanières s'appliquent dès le 1er janvier 2027, dont le relèvement du seuil d'exonération de l'impôt sur le revenu de 40 000 à 60 000 dirhams.",
+              "Ley de finanzas 2027 (n.º 60.26), la primera del gobierno El Mansouri: aprobada por la Cámara de Representantes el 14 de noviembre de 2026 (179 a favor, 126 en contra) y después por la Cámara de Consejeros en sesión plenaria el 3 de diciembre (47 a favor, 15 en contra, 2 abstenciones). El 7 de diciembre de 2026, la Cámara de Representantes la aprobó en segunda lectura, tal como la votó la Cámara de Consejeros (191 a favor, 128 en contra, 8 abstenciones), lo que cierra el procedimiento parlamentario. Fue promulgada por el dahir n.º 1.26.95 del 10 de diciembre de 2026 y publicada en el Boletín Oficial n.º 7568 bis del 11 de diciembre. La mayoría de las medidas fiscales y aduaneras se aplican desde el 1 de enero de 2027, entre ellas la subida del umbral exento del impuesto sobre la renta de 40.000 a 60.000 dírhams."), "https://fr.hespress.com/500496-la-loi-de-finances-2027-publiee-au-bulletin-officiel.html"],
     [null, L3("'Escobar du Sahara' appeal in Casablanca: Saïd Naciri and Abdenbi Bioui (PAM members, membership suspended) appeal their 10- and 12-year first-instance sentences.",
               "Appel de l'affaire « Escobar du Sahara » à Casablanca : Saïd Naciri et Abdenbi Bioui (membres du PAM, adhésion suspendue) contestent leurs peines de 10 et 12 ans en première instance.",
               "Apelación del caso «Escobar del Sáhara» en Casablanca: Saïd Naciri y Abdenbi Bioui (miembros del PAM, militancia suspendida) recurren sus condenas de 10 y 12 años en primera instancia."),

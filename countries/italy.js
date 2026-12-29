@@ -25,7 +25,7 @@ var U = {
   manovra: "https://www.lasicilia.it/news/politica/3081434/manovra-in-standby-odg-non-aggiornato-per-un-errore-materiale-decisione-rimandata-all-eurogruppo-del-9-novembre.html",
   ipsos: "https://www.ipsos.com/it-it/node/1065221",
   longevo: "https://tg24.sky.it/politica/2026/09/04/governo-meloni-durata",
-  hdr: "https://hdr.undp.org/sites/default/files/2025_HDR/HDR25_Statistical_Annex_HDI_Table.pdf",
+  hdr: "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_HDI_Table.pdf",
   istatHom: "https://www.istat.it/storage/rapporti-tematici/sdgs/2026/Goal16-2026.pdf",
   rsf: "https://pagellapolitica.it/articoli/italia-liberta-stampa-europa-2026",
   fh: "https://freedomhouse.org/country/italy/freedom-world/2026",
@@ -89,11 +89,11 @@ BAROTICO.add("italy", {
     short: L3("2027 (date not set)","2027 (date non fixée)","2027 (fecha sin fijar)"),
     src: { t: "Pagella Politica, 8 Sept 2026", u: U.dataVoto } },
 
-  val: { life: 83.7, school: 16.7, hdi: [29, 0.915], hom: [0.56, 2024], rsf: [56, 65.16], fh: [87, "F"], cpi: [53, 52] },
+  val: { life: 84.0, school: 16.8, hdi: [31, 0.921], hom: [0.56, 2024], rsf: [56, 65.16], fh: [87, "F"], cpi: [53, 52] },
   valSrc: {
-    life: { t: "UNDP, Human Development Report 2025", u: U.hdr },
-    school: { t: "UNDP, Human Development Report 2025", u: U.hdr },
-    hdi: { t: "UNDP, Human Development Report 2025", u: U.hdr },
+    life: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
+    school: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
+    hdi: { t: "UNDP, Human Development Report 2026 (2025 data), Table 1", u: U.hdr },
     hom: { t: "ISTAT, SDGs report 2026, Goal 16", u: U.istatHom },
     rsf: { t: "RSF 2026 index, via Pagella Politica", u: U.rsf },
     fh: { t: "Freedom House, Freedom in the World 2026", u: U.fh },
@@ -174,9 +174,9 @@ BAROTICO.add("italy", {
     ] },
 
   watch: [
-    ["2026-12-31", L3("Parliament must pass the 2027 budget by the end of the year. On 9 November 2026 the EU's Ecofin Council approved the activation of Italy's national escape clause for energy and defence spending.",
-                      "Le Parlement doit adopter le budget 2027 avant la fin de l'année. Le 9 novembre 2026, le Conseil Ecofin de l'UE a approuvé l'activation de la clause de sauvegarde nationale de l'Italie pour les dépenses d'énergie et de défense.",
-                      "El Parlamento debe aprobar el presupuesto de 2027 antes de fin de año. El 9 de noviembre de 2026 el Consejo Ecofin de la UE aprobó la activación de la cláusula de escape nacional de Italia para el gasto en energía y defensa."), U.ansaEcofin],
+    ["2026-12-31", L3("Parliament must pass the 2027 budget by the end of the year. On 9 November 2026 the EU's Ecofin Council approved the activation of Italy's national escape clause for energy and defence spending. The budget bill (C. 3174-bis) went first to the Chamber of Deputies, where more than 6,600 amendments were tabled in the Budget Committee before the 17 November deadline. The Chamber passed it on 22 December by 210 votes to 139, after a confidence vote; the Senate's final vote, with a confidence vote, was expected on 29 December.",
+                      "Le Parlement doit adopter le budget 2027 avant la fin de l'année. Le 9 novembre 2026, le Conseil Ecofin de l'UE a approuvé l'activation de la clause de sauvegarde nationale de l'Italie pour les dépenses d'énergie et de défense. Le projet de budget (C. 3174-bis) a d'abord été examiné par la Chambre des députés, où plus de 6 600 amendements ont été déposés en commission du Budget avant la clôture du 17 novembre. La Chambre l'a adopté le 22 décembre par 210 voix contre 139, après un vote de confiance ; le vote final du Sénat, avec vote de confiance, était attendu le 29 décembre.",
+                      "El Parlamento debe aprobar el presupuesto de 2027 antes de fin de año. El 9 de noviembre de 2026 el Consejo Ecofin de la UE aprobó la activación de la cláusula de escape nacional de Italia para el gasto en energía y defensa. El proyecto de presupuestos (C. 3174-bis) pasó primero por la Cámara de Diputados, donde se presentaron más de 6.600 enmiendas en la comisión de Presupuestos antes del cierre del 17 de noviembre. La Cámara lo aprobó el 22 de diciembre por 210 votos contra 139, tras una cuestión de confianza; la votación final del Senado, con cuestión de confianza, estaba prevista el 29 de diciembre."), "https://www.dire.it/22-12-2026/1302236-manovra-il-voto-finale-in-aula-conte-indegno-titolo-di-coda-restituiremo-dignita-allitalia/"],
     [null, L3("Milan court verdict in the Visibilia false-accounting trial of former minister Daniela Santanchè, announced for autumn 2026; none had been reported by 15 November 2026.",
               "Jugement du tribunal de Milan dans le procès Visibilia pour faux bilans de l'ex-ministre Daniela Santanchè, annoncé pour l'automne 2026 ; aucun n'avait été rendu public au 15 novembre 2026.",
               "Sentencia del tribunal de Milán en el juicio Visibilia por falsedad contable de la exministra Daniela Santanchè, anunciada para el otoño de 2026; a 15 de noviembre de 2026 no se había informado de ninguna."), U.visibilia],
